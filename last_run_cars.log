@@ -1,249 +1,199 @@
-[19:31:10 +0s] Старт авто-монитора. База: /home/runner/work/car-monitor-bot/car-monitor-bot/cars_seen.db
-[19:31:10 +0s] Модели Gemini (доступные ключу): gemini-3.1-flash-lite, gemini-3.1-flash-lite-preview, gemini-3.5-flash-lite, gemini-3-flash-preview, gemini-flash-latest, gemini-2.5-flash-lite, gemini-2.5-flash
-[19:31:10 +0s] Категория Bazoš [стр.1]: https://auto.bazos.cz/?hledat=Toyota+Camry
-[19:31:13 +3s]   карточек: 40, подходит по цене: 10, новых: 6
-[19:31:13 +3s]   × prodám nová al kola 17 5x114,3 na TOYOTA: отдельная деталь в заголовке: «al kola»
-[19:31:13 +3s]   × Zimní sada alu orig. Toyota Camry 235/45R18 98T: запчасти/аренда: «zimní sada»
-[19:31:13 +3s]   × Zimní nepoužité alu kola Toyota Camry 235/45R18 98: отдельная деталь в заголовке: «alu kola»
-[19:31:13 +3s]   × Letní Sada Alu 5x114.3 225/45 R17 Toyota Auris: запчасти/аренда: «letní sada»
-[19:31:13 +3s]   × Alu kola originál Toyota Camry 5x114,3 R17 NOVÁ SA: отдельная деталь в заголовке: «Alu kola»
-[19:31:13 +3s]   × Originální Alu kola Toyota 225/45/17 letní: отдельная деталь в заголовке: «Alu kola»
-[19:31:13 +3s] Категория Bazoš [стр.2]: https://auto.bazos.cz/?hledat=Toyota+Camry&start=40
-[19:31:17 +6s]   карточек: 40, подходит по цене: 10, новых: 0
-[19:31:17 +6s] Категория Bazoš [стр.1]: https://auto.bazos.cz/?hledat=Honda
-[19:31:19 +9s]   карточек: 40, подходит по цене: 23, новых: 0
-[19:31:19 +9s] Категория Bazoš [стр.2]: https://auto.bazos.cz/?hledat=Honda&start=40
-[19:31:22 +12s]   карточек: 40, подходит по цене: 23, новых: 0
-[19:31:22 +12s] Категория Bazoš [стр.1]: https://auto.bazos.cz/?hledat=Honda+Civic
-[19:31:25 +15s]   карточек: 40, подходит по цене: 17, новых: 13
-[19:31:25 +15s]   → открываю лот: Honda Civic IX tourer 2016 (139999 Kč)
-[19:31:34 +24s]   ответила модель: gemini-3.1-flash-lite (deal_score=7)
-[19:31:34 +24s]   Gemini: {"is_target_item": true, "is_broken": false, "is_liquid": true, "detected_make": "Honda", "detected_model": "Civic IX Tourer", "detected_year": 2016, "detected_mileage_km": 248700, "detected_engine": "1.6 i-DTEC 88kW", "condition_note": "Technically well-maintained with recent clutch, brakes, and suspension work; cosmetic damage to the front bumper.", "estimated_market_used_czk": 165000, "deal_score": 7, "summary_ru": "Honda Civic IX Tourer 2016 с пробегом 248к км в хорошем техническом состоянии. Цена ниже рынка на ~15%, что оставляет пространство для косметического ремонта и заработка.", "check_and_bargain": "Проверить состояние кузова, убедиться в отсутствии течей масла после сервиса, торговаться на 5-10 тыс. Kč из-за царапин на бампере."}
-[19:31:34 +24s]   — не проходит критерии: price_ratio=0.85>0.75
-[19:31:34 +24s]   → открываю лот: Honda Civic 1.8 VTEC SPORT AUTOMAT  BEZ KOROZE (129000 Kč)
-[19:32:01 +51s]   модель gemini-3.1-flash-lite: таймаут 25 с
-[19:32:02 +52s]   ответила модель: gemini-3.1-flash-lite-preview (deal_score=7)
-[19:32:02 +52s]   Gemini: {"is_target_item": true, "is_broken": false, "is_liquid": true, "detected_make": "Honda", "detected_model": "Civic", "detected_year": 2006, "detected_mileage_km": 122000, "detected_engine": "1.8 VTEC 103kW", "condition_note": "Very good, no rust, complete service history, automatic transmission.", "estimated_market_used_czk": 145000, "deal_score": 7, "summary_ru": "Honda Civic 2006 года с подтвержденным небольшим пробегом 122 тыс. км в хорошем состоянии. Цена ниже рыночной на 15-20%, что обеспечивает неплохую маржу для перепродажи.", "check_and_bargain": "Проверить работу АКПП на всех режимах и состояние задних арок/порогов; просить торг до 115 000 - 120 000 CZK."}
-[19:32:02 +52s]   — не проходит критерии: price_ratio=0.89>0.75
-[19:32:02 +52s]   → открываю лот: Honda Civic 1.6 VTEC Sport Unlimited (99000 Kč)
-[19:32:06 +56s]   модель gemini-3.1-flash-lite-preview: HTTP 503
-[19:32:11 +60s]   ответила модель: gemini-3.5-flash-lite (deal_score=5)
-[19:32:11 +60s]   Gemini: {"is_target_item": true, "is_broken": false, "is_liquid": true, "detected_make": "Honda", "detected_model": "Civic", "detected_year": 2005, "detected_mileage_km": 202000, "detected_engine": "1.6 VTEC 81kW", "condition_note": "Vozidlo bez koroze, výbava Sport Unlimited, najeto 202 tis. km.", "estimated_market_used_czk": 95000, "deal_score": 5, "summary_ru": "Honda Civic 1.6 VTEC 2005 года с пробегом 202 тыс. км продается по цене, близкой к рыночной медиане (99 тыс. крон). Состояние без коррозии, но пробег выше среднего по базе.", "check_and_bargain": "Проверить состояние подвески и работу VTEC, попробовать скинуть 5-10 тысяч на оформление."}
-[19:32:11 +60s]   — не проходит критерии: score=5<7, price_ratio=1.04>0.75, saving=-4000<15000
-[19:32:11 +60s]   → открываю лот: Honda Civic, PĚKNÁ,77TKM,SERVISKA,1MAJ62LET (69800 Kč)
-[19:32:15 +64s]   ответила модель: gemini-3.5-flash-lite (deal_score=8)
-[19:32:15 +64s]   Gemini: {"is_target_item": true, "is_broken": false, "is_liquid": true, "detected_make": "Honda", "detected_model": "Civic", "detected_year": 2007, "detected_mileage_km": 77000, "detected_engine": "1.339 ccm 61 kW", "condition_note": "Отличное состояние для своих лет, минимальный подтвержденный пробег 77 тыс. км, один владелец (62 года), новая STK.", "estimated_market_used_czk": 110000, "deal_score": 8, "summary_ru": "Honda Civic 2007 года с редким для этого возраста маленьким пробегом 77 тыс. км и новой STK. Цена 69 800 Kč значительно ниже рынка, что обеспечивает отличную маржу при перепродаже.", "check_and_bargain": "Проверить состояние кузова на скрытую коррозию и работу коробки передач, торг минимальный из-за привлекательной цены."}
-[19:32:15 +64s]   ✅ ВЫГОДНАЯ НАХОДКА — отправляю в Telegram
-[19:32:17 +67s]   → открываю лот: Big Brake Kit Ksport - Honda (18000 Kč)
-[19:32:21 +70s]   модель gemini-3.5-flash-lite: HTTP 503
-[19:32:30 +79s]   ответила модель: gemini-3-flash-preview (deal_score=1)
-[19:32:30 +79s]   Gemini: {"is_target_item": false, "is_broken": true, "is_liquid": false, "detected_make": "Honda", "detected_model": "Ksport BBK (S2000/Civic/Accord)", "detected_year": 0, "detected_mileage_km": 0, "detected_engine": "N/A", "condition_note": "Продаются только усиленные тормоза (BBK), требующие реставрации, а не целый автомобиль.", "estimated_market_used_czk": 18000, "deal_score": 1, "summary_ru": "Это объявление о продаже комплекта тюнингованных тормозов Ksport, а не автомобиля. Товар требует обслуживания и интересен только узкому кругу тюнеров.", "check_and_bargain": "Для перекупщика авто лот не представляет интереса; проверка состояния поршней и дисков обязательна."}
-[19:32:30 +79s]   — не проходит критерии: not_target_item, is_broken=true, not_liquid, score=1<7, price_ratio=1.00>0.75, saving=0<15000
-[19:32:31 +80s]   → открываю лот: Honda Civic Type-R EP3 (135000 Kč)
-[19:32:35 +84s]   ответила модель: gemini-3.1-flash-lite (deal_score=6)
-[19:32:35 +84s]   Gemini: {"is_target_item": true, "is_broken": false, "is_liquid": true, "detected_make": "Honda", "detected_model": "Civic Type-R EP3", "detected_year": 2001, "detected_mileage_km": 285667, "detected_engine": "2.0 i-VTEC K20A2", "condition_note": "Автомобиль технически обслужен, мотор K20A2, но требует внимания по кузову (коррозия порогов).", "estimated_market_used_czk": 175000, "deal_score": 6, "summary_ru": "Легендарный Type-R EP3 с редким мотором K20A2, цена 135 000 CZK выглядит адекватно с учетом коррозии порогов и высокого пробега. Потенциал для перепродажи есть при условии подтверждения отсутствия критической ржавчины на силовых элементах кузова.", "check_and_bargain": "Обязательно проверить лонжероны на наличие гнили, состояние КПП (синхронизаторы 2-й передачи) и просить скидку до 120 000 CZK на ремонт кузова."}
-[19:32:35 +84s]   — не проходит критерии: score=6<7, price_ratio=0.77>0.75
-[19:32:35 +84s]   → открываю лот: Honda Civic  61kW ČR, 1maj. pouze 66tis km.-- TOP STAV-- (109900 Kč)
-[19:32:40 +89s]   ответила модель: gemini-3.1-flash-lite (deal_score=7)
-[19:32:40 +89s]   Gemini: {"is_target_item": true, "is_broken": false, "is_liquid": true, "detected_make": "Honda", "detected_model": "Civic", "detected_year": 2017, "detected_mileage_km": 66000, "detected_engine": "1.4 benzín 61kW", "condition_note": "TOP stav, 1. majitel, koupeno v ČR, doložitelná historie Cebia, STK do 2027.", "estimated_market_used_czk": 135000, "deal_score": 7, "summary_ru": "Honda Civic v perfektním stavu s velmi nízkým nájezdem a jasnou historií v ČR. Nabídková cena 109 900 Kč je pod tržním průměrem pro tento stav, což dává dobrý prostor pro ziskovou přeprodejní marži.", "check_and_bargain": "Prověřit funkčnost digitální klimatizace a stav podvozku kvůli korozi; zkusit smlouvat na 100 000 Kč s ohledem na nutnost přepisu."}
-[19:32:40 +89s]   — не проходит критерии: price_ratio=0.81>0.75
-[19:32:40 +89s]   × ALU KOLA 5X114.3 R18  HONDA 7J ET50: отдельная деталь в заголовке: «ALU KOLA»
-[19:32:40 +89s]   → открываю лот: Hyundai i30 1,4i benzin, M6, naj. 111222km (155000 Kč)
-[19:32:45 +94s]   ответила модель: gemini-3.1-flash-lite (deal_score=5)
-[19:32:45 +94s]   Gemini: {"is_target_item": true, "is_broken": false, "is_liquid": true, "detected_make": "Hyundai", "detected_model": "i30", "detected_year": 2012, "detected_mileage_km": 111222, "detected_engine": "1.4i benzin", "condition_note": "Nehavarované, pôvodny lak, dovoz z Rakúska, doložené kilometre.", "estimated_market_used_czk": 165000, "deal_score": 5, "summary_ru": "Hyundai i30 2012 года с умеренным пробегом из Австрии в хорошем состоянии. Цена в 155 000 CZK близка к рыночной, покупка интересна только при условии подтвержденной сервисной истории и отсутствия коррозии.", "check_and_bargain": "Проверить состояние кузова на предмет скрытой коррозии после Австрии, подтвердить историю STK, просить скидку до 135 000 CZK с учетом затрат на регистрацию."}
-[19:32:45 +94s]   — не проходит критерии: score=5<7, price_ratio=0.94>0.75, saving=10000<15000
-[19:32:45 +94s]   → открываю лот: Japan Racing JR10 (10000 Kč)
-[19:33:12 +122s]   модель gemini-3.1-flash-lite: таймаут 25 с
-[19:33:13 +123s]   ответила модель: gemini-3.1-flash-lite-preview (deal_score=0)
-[19:33:13 +123s]   Gemini: {"is_target_item": false, "is_broken": false, "is_liquid": false, "detected_make": "None", "detected_model": "None", "detected_year": 0, "detected_mileage_km": 0, "detected_engine": "None", "condition_note": "Продаются только колесные диски Japan Racing JR10 с шинами Nankang, автомобиль не продается.", "estimated_market_used_czk": 0, "deal_score": 0, "summary_ru": "В объявлении предлагаются тюнинг-диски, а не автомобиль. Это не является целевым товаром для перепродажи авто.", "check_and_bargain": "Объект не является автомобилем, сделка невозможна."}
-[19:33:13 +123s]   — не проходит критерии: not_target_item, not_liquid, score=0<7, no_market
-[19:33:13 +123s]   → открываю лот: Honda Civic 1.6 i-Dtec 2015 (145000 Kč)
-[19:33:34 +143s]   ответила модель: gemini-3.1-flash-lite-preview (deal_score=6)
-[19:33:34 +143s]   Gemini: {"is_target_item": true, "is_broken": false, "is_liquid": true, "detected_make": "Honda", "detected_model": "Civic", "detected_year": 2015, "detected_mileage_km": 241000, "detected_engine": "1.6 i-Dtec 88kw", "condition_note": "Двигатель без AdBlue, пробег высокий (241к), но авто обслуживалось, технически исправно, есть косметические недостатки.", "estimated_market_used_czk": 165000, "deal_score": 6, "summary_ru": "Honda Civic 2015 года с дизельным двигателем 1.6 i-Dtec. Цена ниже рынка, потенциал для перепродажи есть, несмотря на пробег выше среднего.", "check_and_bargain": "Проверить DPF и сцепление, осмотреть кузов на скрытую коррозию, пробовать торговаться до 135-138к с учетом расходов на дорогу и переоформление."}
-[19:33:34 +143s]   — не проходит критерии: score=6<7, price_ratio=0.88>0.75
-[19:33:34 +143s]   → открываю лот: Honda Civic 1.4 i-Vtec ELEGANCE (109000 Kč)
-[19:33:38 +147s]   ответила модель: gemini-3.1-flash-lite (deal_score=7)
-[19:33:38 +147s]   Gemini: {"is_target_item": true, "is_broken": false, "is_liquid": true, "detected_make": "Honda", "detected_model": "Civic", "detected_year": 2011, "detected_mileage_km": 198447, "detected_engine": "1.4 i-VTEC", "condition_note": "Dovezeno z Itálie, bez koroze, STK platná do 10/2028.", "estimated_market_used_czk": 135000, "deal_score": 7, "summary_ru": "Надежная Honda Civic 2011 года с пробегом 198 тыс. км в хорошем состоянии из Италии. Цена 109 000 Kč ниже рыночной, что оставляет неплохой потенциал для маржи после предпродажной подготовки.", "check_and_bargain": "Проверить историю обслуживания из Италии, состояние сцепления и работу VTEC системы; просить скидку до 95 000 Kč на косметические работы."}
-[19:33:38 +147s]   — не проходит критерии: price_ratio=0.81>0.75
-[19:33:38 +147s]   → открываю лот: Honda Civic 6g ej9 Hatchback (40999 Kč)
-[19:33:42 +151s]   ответила модель: gemini-3.1-flash-lite (deal_score=7)
-[19:33:42 +151s]   Gemini: {"is_target_item": true, "is_broken": false, "is_liquid": true, "detected_make": "Honda", "detected_model": "Civic 6g", "detected_year": 1997, "detected_mileage_km": 212000, "detected_engine": "1.4 55kw", "condition_note": "Plně pojízdné, kosmetické vady, nutná dovozová STK, pravidelný servis.", "estimated_market_used_czk": 55000, "deal_score": 7, "summary_ru": "Honda Civic 6g v hatchbacku za zajímavou cenu. I přes nutnost řešit dovozovou STK má auto solidní servisní historii a je pojízdné, což z něj dělá dobrou investici pro další prodej.", "check_and_bargain": "Prověřit korozi zadních lemů a podvozku, chtít slevu na náklady spojené s dovozovou STK a přihlášením."}
-[19:33:42 +151s]   — не проходит критерии: saving=14001<15000
-[19:33:42 +151s] Категория Bazoš [стр.2]: https://auto.bazos.cz/?hledat=Honda+Civic&start=40
-[19:33:44 +153s]   карточек: 40, подходит по цене: 17, новых: 0
-[19:33:44 +153s] Категория Bazoš [стр.1]: https://auto.bazos.cz/?hledat=Honda+Accord
-[19:33:47 +156s]   карточек: 40, подходит по цене: 17, новых: 12
-[19:33:47 +156s]   → открываю лот: Honda Accord 2.0 114 KW (130000 Kč)
-[19:33:52 +162s]   ответила модель: gemini-3.1-flash-lite (deal_score=6)
-[19:33:52 +162s]   Gemini: {"is_target_item": true, "is_broken": false, "is_liquid": true, "detected_make": "Honda", "detected_model": "Accord", "detected_year": 0, "detected_mileage_km": 207000, "detected_engine": "2.0 114 kW", "condition_note": "Автомобиль выглядит ухоженным, кузов обработан воском, без коррозии, новая АКБ, два комплекта колес.", "estimated_market_used_czk": 145000, "deal_score": 6, "summary_ru": "Honda Accord 2.0 в хорошем техническом состоянии с прозрачной историей обслуживания. Цена 130 000 Kč адекватна, покупка перспективна для перепродажи с небольшой маржой.", "check_and_bargain": "Проверить отсутствие коррозии порогов и арок, работу VTEC системы и наличие сервисной книги; торговаться до 120 000 Kč."}
-[19:33:52 +162s]   — не проходит критерии: score=6<7, price_ratio=0.90>0.75
-[19:33:52 +162s]   → открываю лот: Honda Accord 2.2i-DTEC 110kW Top Executive (128000 Kč)
-[19:33:58 +168s]   ответила модель: gemini-3.1-flash-lite (deal_score=7)
-[19:33:58 +168s]   Gemini: {"is_target_item": true, "is_broken": false, "is_liquid": true, "detected_make": "Honda", "detected_model": "Accord", "detected_year": 2009, "detected_mileage_km": 208000, "detected_engine": "2.2i-DTEC 110kW", "condition_note": "Хорошее состояние, полная комплектация Top Executive, подтвержденный сервис, два комплекта колес.", "estimated_market_used_czk": 155000, "deal_score": 7, "summary_ru": "Honda Accord 2009 года с относительно небольшим пробегом 208 тыс. км и хорошей историей обслуживания. Цена 128 000 Kč ниже рыночной, что оставляет пространство для маржинальной перепродажи.", "check_and_bargain": "Проверить DPF фильтр и состояние сцепления, аргументировать торг возможным обслуживанием подвески, стараться забрать за 115-120 тыс. Kč."}
-[19:33:58 +168s]   — не проходит критерии: price_ratio=0.83>0.75
-[19:33:58 +168s]   → открываю лот: HONDA ACCORD 2.0 i-VTEC ,TOURER,LPG,2xALU,AUT.KLIMA (145000 Kč)
-[19:34:18 +188s]   ответила модель: gemini-3.1-flash-lite (deal_score=6)
-[19:34:18 +188s]   Gemini: {"is_target_item": true, "is_broken": false, "is_liquid": true, "detected_make": "Honda", "detected_model": "Accord", "detected_year": 2011, "detected_mileage_km": 164500, "detected_engine": "2.0 i-VTEC", "condition_note": "Хорошее состояние, кузов универсал, ГБО до 2035 года, чешское происхождение, новые тормоза.", "estimated_market_used_czk": 165000, "deal_score": 6, "summary_ru": "Honda Accord 2011 года с честной историей и небольшим для такого возраста пробегом. Цена продавца ниже рынка на 15-20%, что делает машину интересной для перепродажи.", "check_and_bargain": "Проверить состояние кузова на предмет коррозии (задние арки/пороги) и работу LPG системы; просить торг до 130 000 Kč."}
-[19:34:18 +188s]   — не проходит критерии: score=6<7, price_ratio=0.88>0.75
-[19:34:18 +188s]   × 4x al kola 5x114.3 + pneu zimní 225/50 R17: запчасти/аренда: «zimní sada»
-[19:34:19 +188s]   → открываю лот: Honda Accord Tourer 2.2 i-Dtec Type S (190000 Kč)
-[19:34:28 +198s]   ответила модель: gemini-3.1-flash-lite (deal_score=3)
-[19:34:28 +198s]   Gemini: {"is_target_item": true, "is_broken": false, "is_liquid": true, "detected_make": "Honda", "detected_model": "Accord", "detected_year": 2011, "detected_mileage_km": 214000, "detected_engine": "2.2 i-Dtec 132kW", "condition_note": "Ojeté vozidlo s běžnými známkami opotřebení, funkční, STK platná do 2028.", "estimated_market_used_czk": 175000, "deal_score": 3, "summary_ru": "Honda Accord Tourer 2.2 i-Dtec 2011 года с пробегом 214 тыс. км. Цена продавца 190 000 крон завышена для текущего рынка, так как модель требует обслуживания DPF и подвески, а ликвидность дизельных моторов Honda снижается.", "check_and_bargain": "Проверить состояние DPF фильтра, форсунок и наличие коррозии на задних арках; торговаться до 160 000 крон."}
-[19:34:28 +198s]   — не проходит критерии: score=3<7, price_ratio=1.09>0.75, saving=-15000<15000
-[19:34:28 +198s]   → открываю лот: Honda Accord V - 2.0. ls 96kW - Street edition (40000 Kč)
-[19:34:35 +204s]   ответила модель: gemini-3.1-flash-lite (deal_score=6)
-[19:34:35 +204s]   Gemini: {"is_target_item": true, "is_broken": false, "is_liquid": true, "detected_make": "Honda", "detected_model": "Accord", "detected_year": 1996, "detected_mileage_km": 0, "detected_engine": "2.0i 96kW", "condition_note": "Car used for 'Gumbalkan' rally, heavily modified (painted, new suspension parts, brakes, radio). Engine mileage unknown, but recently serviced. Body paint is not professional.", "estimated_market_used_czk": 55000, "deal_score": 6, "summary_ru": "Honda Accord 1996 года, технически подготовленная к пробегам, но с сомнительной историей обслуживания и непрофессиональной покраской. Автомобиль интересен для перепродажи как фановый проект, маржа умеренная.", "check_and_bargain": "Проверить скрытую коррозию под лакокрасочным покрытием и состояние порогов, требовать скидку до 35 000 Kč из-за неизвестного общего пробега."}
-[19:34:35 +204s]   — не проходит критерии: score=6<7
-[19:34:35 +204s]   → открываю лот: Honda Accord 2.2 ctdi (39000 Kč)
-[19:34:41 +211s]   ответила модель: gemini-3.1-flash-lite (deal_score=6)
-[19:34:41 +211s]   Gemini: {"is_target_item": true, "is_broken": false, "is_liquid": true, "detected_make": "Honda", "detected_model": "Accord", "detected_year": 2006, "detected_mileage_km": 343000, "detected_engine": "2.2 i-CTDi", "condition_note": "Требует замены турбины и сцепления, присутствуют следы коррозии и вмятина на багажнике, высокая степень износа.", "estimated_market_used_czk": 55000, "deal_score": 6, "summary_ru": "Honda Accord 2006 года с пробегом 343 тыс. км в технически уставшем состоянии. Цена привлекательна, но стоимость ремонта критических узлов значительно снижает потенциальную маржу.", "check_and_bargain": "Проверить состояние турбины и маховика со сцеплением, осмотреть пороги и арки на сквозную коррозию, торговаться до 30-32 тыс. Kč из-за предстоящих вложений."}
-[19:34:41 +211s]   — не проходит критерии: score=6<7
-[19:34:41 +211s]   → открываю лот: Honda Accord Tourer 2.2 i-CTDi 103 kW | 2006 | 295 000 km | (65000 Kč)
-[19:34:46 +215s]   ответила модель: gemini-3.1-flash-lite (deal_score=7)
-[19:34:46 +215s]   Gemini: {"is_target_item": true, "is_broken": false, "is_liquid": true, "detected_make": "Honda", "detected_model": "Accord Tourer", "detected_year": 2006, "detected_mileage_km": 295000, "detected_engine": "2.2 i-CTDi 103 kW", "condition_note": "Автомобиль с большим пробегом, типичным для этой модели. Требует проверки состояния порогов, задних арок (болезнь кузова) и работы турбины/сцепления.", "estimated_market_used_czk": 85000, "deal_score": 7, "summary_ru": "Honda Accord 2006 года с пробегом 295к км продается по цене ниже рынка, что оставляет хорошую маржу для перепродажи. Модель популярна в Чехии как надежный универсал.", "check_and_bargain": "Обязательно проверьте коррозию порогов и работу сцепления; предлагайте 55 000 - 60 000 CZK из-за большого пробега."}
-[19:34:46 +215s]   — не проходит критерии: price_ratio=0.76>0.75
-[19:34:46 +216s]   → открываю лот: Honda Accord EXECUTIV 2.2DTEC,110kw.R.V.8/2008.Km 117 200 (185000 Kč)
-[19:34:51 +221s]   ответила модель: gemini-3.1-flash-lite (deal_score=3)
-[19:34:51 +221s]   Gemini: {"is_target_item": true, "is_broken": false, "is_liquid": true, "detected_make": "Honda", "detected_model": "Accord", "detected_year": 2008, "detected_mileage_km": 117200, "detected_engine": "2.2 i-DTEC 110kW", "condition_note": "Excellent condition based on description, low mileage for 2008, well-maintained with service history and full equipment, STK included.", "estimated_market_used_czk": 165000, "deal_score": 3, "summary_ru": "Honda Accord 2008 с малым пробегом в очень хорошей комплектации, однако цена продавца 185 000 Kč выше рыночной для авто такого года, даже с учетом состояния.", "check_and_bargain": "Проверить историю пробега через Cebia/CarVertical, состояние сажевого фильтра (DPF) и турбины; торговаться до 150-155 тыс. Kč."}
-[19:34:51 +221s]   — не проходит критерии: score=3<7, price_ratio=1.12>0.75, saving=-20000<15000
-[19:34:51 +221s]   → открываю лот: Honda Accord 2.2i V-Tec1996.Benzín,čierna koža. (22500 Kč)
-[19:34:55 +224s]   ответила модель: gemini-3.1-flash-lite (deal_score=5)
-[19:34:55 +224s]   Gemini: {"is_target_item": true, "is_broken": false, "is_liquid": false, "detected_make": "Honda", "detected_model": "Accord", "detected_year": 1996, "detected_mileage_km": 400000, "detected_engine": "2.2i V-Tec", "condition_note": "Высокий пробег, возраст 30 лет, техническое состояние требует проверки на коррозию и работу VTEC.", "estimated_market_used_czk": 35000, "deal_score": 5, "summary_ru": "Honda Accord 1996 года с пробегом 400к км — это автомобиль для энтузиастов, имеющий низкую ликвидность из-за возраста и пробега. Покупка оправдана только при идеальном состоянии кузова и документов.", "check_and_bargain": "Обязательно осмотреть пороги и арки на ржавчину, проверить работу мотора на холодную; торговаться до 18-20 тысяч CZK из-за дороговизны запчастей."}
-[19:34:55 +224s]   — не проходит критерии: not_liquid, score=5<7, saving=12500<15000
-[19:34:55 +224s]   × Honda Accord TYPE-R Disky 17": отдельная деталь в заголовке: «Disky»
-[19:34:55 +224s]   × ALU kola originál Honda Civic R17: отдельная деталь в заголовке: «ALU kola»
-[19:34:55 +224s] Категория Bazoš [стр.2]: https://auto.bazos.cz/?hledat=Honda+Accord&start=40
-[19:34:57 +227s]   карточек: 40, подходит по цене: 17, новых: 0
-[19:34:57 +227s] Категория Bazoš [стр.1]: https://auto.bazos.cz/?hledat=Volkswagen
-[19:35:00 +229s]   карточек: 40, подходит по цене: 0, новых: 0
-[19:35:00 +229s] Категория Bazoš [стр.2]: https://auto.bazos.cz/?hledat=Volkswagen&start=40
-[19:35:02 +232s]   карточек: 40, подходит по цене: 0, новых: 0
-[19:35:02 +232s] Категория Bazoš [стр.1]: https://auto.bazos.cz/?hledat=VW+Golf
-[19:35:05 +235s]   карточек: 40, подходит по цене: 14, новых: 14
-[19:35:05 +235s]   → открываю лот: VW GOLF VI 1,2 Tsi TOP STAV (123000 Kč)
-[19:35:10 +240s]   ответила модель: gemini-3.1-flash-lite (deal_score=7)
-[19:35:10 +240s]   Gemini: {"is_target_item": true, "is_broken": false, "is_liquid": true, "detected_make": "Volkswagen", "detected_model": "Golf VI", "detected_year": 2011, "detected_mileage_km": 132000, "detected_engine": "1.2 TSI 77 kW", "condition_note": "Авто заявлено в отличном состоянии с прозрачной сервисной историей, что редкость для 1.2 TSI этого возраста.", "estimated_market_used_czk": 155000, "deal_score": 7, "summary_ru": "Volkswagen Golf 6 2011 года с пробегом 132 000 км по цене 123 000 Kč — это выгодное предложение, так как цена ниже рыночной примерно на 20-25%. Пробег выглядит привлекательно, но требует обязательной проверки на подлинность и состояния цепи ГРМ.", "check_and_bargain": "Обязательно проверить на шум цепи ГРМ при холодном запуске и через CEBIA подтвердить пробег, торг до 115-118к Kč."}
-[19:35:10 +240s]   — не проходит критерии: price_ratio=0.79>0.75
-[19:35:10 +240s]   → открываю лот: VOLKSWAGEN GOLF VARIANT (199000 Kč)
-[19:35:14 +243s]   ответила модель: gemini-3.1-flash-lite (deal_score=4)
-[19:35:14 +243s]   Gemini: {"is_target_item": true, "is_broken": false, "is_liquid": true, "detected_make": "Volkswagen", "detected_model": "Golf Variant", "detected_year": 2014, "detected_mileage_km": 156000, "detected_engine": "1.2 TSI 77kW", "condition_note": "Хорошая комплектация с панорамой, свежее обслуживание по тормозам и жидкостям, пробег ниже среднего для этого года.", "estimated_market_used_czk": 175000, "deal_score": 4, "summary_ru": "Volkswagen Golf VII Variant 2014 года с пробегом 156 тыс. км продается по цене выше рыночной медианы. Покупка за 199 000 крон не дает маржи для быстрой перепродажи.", "check_and_bargain": "Проверить цепь ГРМ и состояние панорамного люка, торговаться до 160-165 тыс. крон, аргументируя рыночными ценами на 1.2 TSI."}
-[19:35:14 +243s]   — не проходит критерии: score=4<7, price_ratio=1.14>0.75, saving=-24000<15000
-[19:35:14 +243s]   → открываю лот: Volkswagen Golf Sportsvan 1.6TDI MANUÁL SENZORY TEMPOMAT (183000 Kč)
-[19:35:21 +251s]   ответила модель: gemini-3.1-flash-lite (deal_score=4)
-[19:35:21 +251s]   Gemini: {"is_target_item": true, "is_broken": false, "is_liquid": true, "detected_make": "Volkswagen", "detected_model": "Golf Sportsvan", "detected_year": 2014, "detected_mileage_km": 180050, "detected_engine": "1.6 TDI 81kW", "condition_note": "Хорошее техническое состояние, свежее обслуживание ГРМ и масел в августе 2026, STK до 08/2028, происхождение из Италии.", "estimated_market_used_czk": 175000, "deal_score": 4, "summary_ru": "Volkswagen Golf Sportsvan 2014 года с пробегом 180к км. Цена в 183 000 крон завышена для данной модели и года выпуска, учитывая возраст автомобиля.", "check_and_bargain": "Проверить историю по VIN из Италии на предмет коррозии днища и реального пробега; торговаться до 160 000 крон."}
-[19:35:21 +251s]   — не проходит критерии: score=4<7, price_ratio=1.05>0.75, saving=-8000<15000
-[19:35:21 +251s]   → открываю лот: VW GOLF PLUS FACELIFT 1.4 TSi 90 kW HIGHLINE 2011 KLIMA (112999 Kč)
-[19:35:25 +254s]   ответила модель: gemini-3.1-flash-lite (deal_score=6)
-[19:35:25 +254s]   Gemini: {"is_target_item": true, "is_broken": false, "is_liquid": true, "detected_make": "Volkswagen", "detected_model": "Golf Plus", "detected_year": 2010, "detected_mileage_km": 0, "detected_engine": "1.4 TSI 90 kW", "condition_note": "Highline trim, facelift version, engine 1.4 TSI is known for potential timing chain issues, service history needs verification.", "estimated_market_used_czk": 135000, "deal_score": 6, "summary_ru": "Volkswagen Golf Plus 2010 в комплектации Highline по цене 112 999 Kč является привлекательным вариантом. Автомобиль выглядит ухоженным, однако двигатель 1.4 TSI требует обязательной проверки состояния ГРМ и турбины.", "check_and_bargain": "Проверить растяжение цепи ГРМ, работу DSG (если есть) и состояние турбины; торговаться в сторону 100 000 Kč из-за отсутствия указанного пробега."}
-[19:35:25 +254s]   — не проходит критерии: score=6<7, price_ratio=0.84>0.75
-[19:35:26 +255s]   → открываю лот: Golf VII 1.4 TSi ,nehavarované, servisované,155405 KM (187800 Kč)
-[19:35:38 +267s]   ответила модель: gemini-3.1-flash-lite (deal_score=4)
-[19:35:38 +267s]   Gemini: {"is_target_item": true, "is_broken": false, "is_liquid": true, "detected_make": "Volkswagen", "detected_model": "Golf VII", "detected_year": 2013, "detected_mileage_km": 155405, "detected_engine": "1.4 TSI 90kW", "condition_note": "Хорошее состояние, полная сервисная история, новая STK до 2028 года, ременной ГРМ, два комплекта колес.", "estimated_market_used_czk": 175000, "deal_score": 4, "summary_ru": "VW Golf VII 2013 года с подтвержденным пробегом 155 тыс. км в хорошей комплектации. Цена продавца 187 800 Kč рыночная, покупка для перепродажи нецелесообразна из-за отсутствия маржи.", "check_and_bargain": "Проверить состояние турбины и сцепления, торг уместен до 165 000 Kč для минимальной выгоды."}
-[19:35:38 +267s]   — не проходит критерии: score=4<7, price_ratio=1.07>0.75, saving=-12800<15000
-[19:35:38 +267s]   → открываю лот: VW Golf 5 Variant 1.6 MPI 75 kW – velký servis, STK 10/2028 (84999 Kč)
-[19:35:44 +273s]   ответила модель: gemini-3.1-flash-lite (deal_score=6)
-[19:35:44 +273s]   Gemini: {"is_target_item": true, "is_broken": false, "is_liquid": true, "detected_make": "Volkswagen", "detected_model": "Golf V Variant", "detected_year": 2007, "detected_mileage_km": 224000, "detected_engine": "1.6 MPI 75 kW", "condition_note": "Po kompletní GO motoru a rozsáhlém servisu podvozku, dobrý stav.", "estimated_market_used_czk": 95000, "deal_score": 6, "summary_ru": "Volkswagen Golf V Variant 2007 s motorem 1.6 MPI v dobrém stavu po generálce. Auto je díky provedenému servisu a dlouhé STK vysoce likvidní, cena je mírně pod tržním průměrem.", "check_and_bargain": "Prověřit faktury za GO motoru a stav koroze prahů/pátých dveří, zkusit slevit na 75 000 Kč s ohledem na náklady na přepis."}
-[19:35:44 +273s]   — не проходит критерии: score=6<7, price_ratio=0.89>0.75, saving=10001<15000
-[19:35:44 +273s] ⏱ время прогона исчерпано (handle_new_ads) — останавливаю обработку пачки
-[19:35:44 +273s] ⏱ время прогона исчерпано (bazos) — Bazoš завершён
-[19:35:45 +275s]   Sbazar [phrase=Peugeot]: 3 лотов, новых: 3
-[19:35:45 +275s]   → открываю лот: Peugeot 307 1.4 HDi (30000 Kč)
-[19:35:55 +285s]   ответила модель: gemini-3.1-flash-lite (deal_score=1)
-[19:35:55 +285s]   Gemini: {"is_target_item": false, "is_broken": false, "is_liquid": false, "detected_make": "Peugeot", "detected_model": "307", "detected_year": 0, "detected_mileage_km": 0, "detected_engine": "1.4 HDi", "condition_note": "Описание объявления отсутствует, техническая ошибка на стороне сайта Sbazar.", "estimated_market_used_czk": 30000, "deal_score": 1, "summary_ru": "Объявление содержит техническую ошибку парсинга, данные о годе, пробеге и состоянии отсутствуют. Невозможно оценить ликвидность автомобиля без полноценного описания.", "check_and_bargain": "Невозможно оценить. Необходимо запросить у продавца фото техпаспорта, фото состояния кузова и точный пробег перед поездкой."}
-[19:35:55 +285s]   — не проходит критерии: not_target_item, not_liquid, score=1<7, price_ratio=1.00>0.75, saving=0<15000
-[19:35:56 +285s]   → открываю лот: Peugeot Partner Tepee, 1.6HDi 68kW (88800 Kč)
-[19:36:00 +290s]   ответила модель: gemini-3.1-flash-lite (deal_score=4)
-[19:36:00 +290s]   Gemini: {"is_target_item": true, "is_broken": false, "is_liquid": true, "detected_make": "Peugeot", "detected_model": "Partner Tepee", "detected_year": 0, "detected_mileage_km": 0, "detected_engine": "1.6 HDi 68kW", "condition_note": "В тексте объявления отсутствуют ключевые характеристики (год, пробег) из-за ошибки загрузки страницы, состояние кузова и агрегатов неизвестно.", "estimated_market_used_czk": 115000, "deal_score": 4, "summary_ru": "Peugeot Partner Tepee 1.6 HDi по цене 88 800 Kč. Из-за отсутствия данных о пробеге и годе выпуска невозможно адекватно оценить ликвидность, риск скрытых дефектов высокий.", "check_and_bargain": "Обязательно проверить VIN, реальный пробег и состояние DPF/форсунок, торговаться до 75 000 Kč с учетом рисков ремонта."}
-[19:36:00 +290s]   — не проходит критерии: score=4<7, price_ratio=0.77>0.75
-[19:36:00 +290s]   → открываю лот: Peugeot 5008, ALLURE 1.6HDi AT 7míst, ČR (159900 Kč)
-[19:36:08 +297s]   ответила модель: gemini-3.1-flash-lite (deal_score=4)
-[19:36:08 +297s]   Gemini: {"is_target_item": true, "is_broken": false, "is_liquid": true, "detected_make": "Peugeot", "detected_model": "5008", "detected_year": 0, "detected_mileage_km": 0, "detected_engine": "1.6 HDi", "condition_note": "Описание не загрузилось из-за технической ошибки на стороне сайта Sbazar, данных о пробеге и годе нет.", "estimated_market_used_czk": 175000, "deal_score": 4, "summary_ru": "Peugeot 5008 Allure, технические данные недоступны. Без возможности проверить пробег и год, покупка несет высокие риски.", "check_and_bargain": "Требовать VIN для проверки пробега, проверить состояние FAP/DPF и АКПП, торговаться до 140 000 CZK."}
-[19:36:08 +297s]   — не проходит критерии: score=4<7, price_ratio=0.91>0.75
-[19:36:09 +299s]   Sbazar [phrase=Hyundai i30]: 5 лотов, новых: 5
-[19:36:09 +299s]   → открываю лот: HYUNDAI I30 (49000 Kč)
-[19:36:14 +303s]   ответила модель: gemini-3.1-flash-lite (deal_score=1)
-[19:36:14 +303s]   Gemini: {"is_target_item": false, "is_broken": false, "is_liquid": false, "detected_make": "Hyundai", "detected_model": "I30", "detected_year": 0, "detected_mileage_km": 0, "detected_engine": "unknown", "condition_note": "Technical error in ad text, no vehicle data provided.", "estimated_market_used_czk": 0, "deal_score": 1, "summary_ru": "Объявление содержит техническую ошибку загрузки страницы вместо описания автомобиля. Данных для оценки недостаточно, покупка невозможна.", "check_and_bargain": "Объявление не информативно, запрашивать VIN, год и реальные фото."}
-[19:36:14 +303s]   — не проходит критерии: not_target_item, not_liquid, score=1<7, no_market
-[19:36:14 +303s]   → открываю лот: HYUNDAI I30 (44000 Kč)
-[19:36:36 +326s]   ответила модель: gemini-3.1-flash-lite (deal_score=1)
-[19:36:36 +326s]   Gemini: {"is_target_item": false, "is_broken": true, "is_liquid": false, "detected_make": "Hyundai", "detected_model": "I30", "detected_year": 0, "detected_mileage_km": 0, "detected_engine": "unknown", "condition_note": "The provided text does not contain vehicle information, it describes a technical error related to a website loading issue.", "estimated_market_used_czk": 0, "deal_score": 1, "summary_ru": "Объявление не содержит информации об автомобиле, текст состоит из технических сообщений об ошибке загрузки страницы.", "check_and_bargain": "Объявление невалидно, осмотр невозможен."}
-[19:36:36 +326s]   — не проходит критерии: not_target_item, is_broken=true, not_liquid, score=1<7, no_market
-[19:36:37 +327s]   → открываю лот: Hyundai I30 (140000 Kč)
-[19:36:44 +333s]   ответила модель: gemini-3.1-flash-lite (deal_score=1)
-[19:36:44 +333s]   Gemini: {"is_target_item": false, "is_broken": false, "is_liquid": false, "detected_make": "Hyundai", "detected_model": "I30", "detected_year": 0, "detected_mileage_km": 0, "detected_engine": "unknown", "condition_note": "Technical error on the page, no vehicle data provided.", "estimated_market_used_czk": 0, "deal_score": 1, "summary_ru": "⚠️ Возможен скам или технический сбой: в описании отсутствуют данные об автомобиле, только технические ошибки загрузки страницы.", "check_and_bargain": "Не тратьте время на этот лот до получения корректного описания и фото."}
-[19:36:44 +333s]   — не проходит критерии: not_target_item, not_liquid, score=1<7, no_market
-[19:36:44 +333s]   × HYUNDAI I30: дубль по отпечатку
-[19:36:44 +333s]   → открываю лот: HYUNDAI I30 (37000 Kč)
-[19:36:49 +339s]   ответила модель: gemini-3.1-flash-lite (deal_score=1)
-[19:36:49 +339s]   Gemini: {"is_target_item": false, "is_broken": true, "is_liquid": false, "detected_make": "Hyundai", "detected_model": "i30", "detected_year": 0, "detected_mileage_km": 0, "detected_engine": "unknown", "condition_note": "Объявление содержит только техническую ошибку загрузки данных сайта вместо описания автомобиля.", "estimated_market_used_czk": 0, "deal_score": 1, "summary_ru": "⚠️ Возможен скам: Объявление не содержит информации об автомобиле, страница выдает ошибку загрузки скриптов.", "check_and_bargain": "Не тратить время на осмотр, так как объявление не содержит никакой информации об объекте."}
-[19:36:49 +339s]   — не проходит критерии: not_target_item, is_broken=true, not_liquid, score=1<7, no_market
-[19:36:50 +340s]   Sbazar [phrase=Kia Ceed]: 5 лотов, новых: 5
-[19:36:50 +340s]   → открываю лот: PRODÁM KIA CEE'D (74000 Kč)
-[19:36:55 +344s]   ответила модель: gemini-3.1-flash-lite (deal_score=1)
-[19:36:55 +344s]   Gemini: {"is_target_item": false, "is_broken": false, "is_liquid": false, "detected_make": "Kia", "detected_model": "Cee'd", "detected_year": 0, "detected_mileage_km": 0, "detected_engine": "neznámý", "condition_note": "V popisu inzerátu jsou pouze technické chyby načítání webu (chyba skriptů), chybí jakékoli informace o stavu vozidla, roce výroby či nájezdu.", "estimated_market_used_czk": 70000, "deal_score": 1, "summary_ru": "⚠️ Возможен скам или техническая ошибка: описание объявления не содержит информации об автомобиле, только системные ошибки загрузки страницы. Невозможно оценить состояние и ликвидность объекта.", "check_and_bargain": "Не тратить время, пока продавец не добавит реальное описание и фотографии; объявление неинформативно."}
-[19:36:55 +344s]   — не проходит критерии: not_target_item, not_liquid, score=1<7, price_ratio=1.06>0.75, saving=-4000<15000
-[19:36:56 +345s]   → открываю лот: Kia Ceed SW 1.6 GDI (99 kW) , bohatá výbava (159000 Kč)
-[19:37:01 +351s]   ответила модель: gemini-3.1-flash-lite (deal_score=2)
-[19:37:01 +351s]   Gemini: {"is_target_item": true, "is_broken": false, "is_liquid": true, "detected_make": "Kia", "detected_model": "Ceed SW", "detected_year": 0, "detected_mileage_km": 0, "detected_engine": "1.6 GDI 99 kW", "condition_note": "Insufficient data in the advertisement due to a technical error on the page. Vehicle information is incomplete.", "estimated_market_used_czk": 145000, "deal_score": 2, "summary_ru": "⚠️ Внимание: в объявлении отсутствуют данные о годе выпуска и пробеге из-за ошибки загрузки страницы. С текущей информацией покупка не рекомендуется.", "check_and_bargain": "Необходим полный VIN-код для проверки истории пробега и ДТП; торг возможен только после осмотра технического состояния мотора GDI."}
-[19:37:01 +351s]   — не проходит критерии: score=2<7, price_ratio=1.10>0.75, saving=-14000<15000
-[19:37:01 +351s]   → открываю лот: Kia cee'd hatchback (110000 Kč)
-[19:37:07 +356s]   ответила модель: gemini-3.1-flash-lite (deal_score=1)
-[19:37:07 +356s]   Gemini: {"is_target_item": false, "is_broken": false, "is_liquid": false, "detected_make": "Kia", "detected_model": "Cee'd", "detected_year": 0, "detected_mileage_km": 0, "detected_engine": "unknown", "condition_note": "Описание отсутствует, загрузилась техническая ошибка страницы.", "estimated_market_used_czk": 0, "deal_score": 1, "summary_ru": "⚠️ Возможен скам или техническая ошибка: объявление не содержит информации о состоянии, годе выпуска и пробеге автомобиля.", "check_and_bargain": "Невозможно оценить объект из-за отсутствия данных, осмотр нецелесообразен без уточнения деталей."}
-[19:37:07 +356s]   — не проходит критерии: not_target_item, not_liquid, score=1<7, no_market
-[19:37:07 +356s]   × prodám nová al kola 16 5x114,3 na KIA: отдельная деталь в заголовке: «al kola»
-[19:37:07 +356s]   × prodám nová al kola 18 19 5x114,3 na KIA: отдельная деталь в заголовке: «al kola»
-[19:37:08 +357s]   Sbazar [phrase=Škoda Octavia]: 3 лотов, новых: 1
-[19:37:08 +357s]   → открываю лот: Škoda Octavia, 1.6 TDI AMBITION 7DSG (199900 Kč)
-[19:37:11 +360s]   × Škoda Octavia, 1.6 TDI AMBITION 7DSG: выше порога медианы (199900 Kč при медиане 89500 Kč, n=50)
-[19:37:12 +361s]   Sbazar [phrase=Octavia 1.9]: 18 лотов, новых: 1
-[19:37:12 +361s]   → открываю лот: Prodám-Škoda Octavia 2 Combi 1.9.TDI-77kw,BKC,2005 (50000 Kč)
-[19:37:17 +366s]   ответила модель: gemini-3.1-flash-lite (deal_score=5)
-[19:37:17 +366s]   Gemini: {"is_target_item": true, "is_broken": false, "is_liquid": true, "detected_make": "Škoda", "detected_model": "Octavia 2 Combi", "detected_year": 2005, "detected_mileage_km": 0, "detected_engine": "1.9 TDI 77kW BKC", "condition_note": "Данные о пробеге отсутствуют в описании, состояние кузова и технической части неизвестно из-за ошибки загрузки страницы.", "estimated_market_used_czk": 65000, "deal_score": 5, "summary_ru": "Škoda Octavia 2 Combi 1.9 TDI (BKC) 2005 года. Цена 50 000 CZK выглядит привлекательно для легендарного мотора, но требует проверки реального состояния и пробега.", "check_and_bargain": "Проверить состояние турбины, маховика, наличие ржавчины на порогах и крыльях; торговаться до 45 000 CZK при выявлении мелких дефектов."}
-[19:37:17 +366s]   — не проходит критерии: score=5<7, price_ratio=0.77>0.75
-[19:37:18 +368s]   Sbazar [phrase=Octavia 1.6 MPI]: 20 лотов, новых: 0
-[19:37:19 +369s]   Sbazar [phrase=Škoda Fabia]: 8 лотов, новых: 3
-[19:37:19 +369s]   → открываю лот: Škoda Fabia, 1.2TSi PO SERVISU (98800 Kč)
-[19:37:22 +371s]   × Škoda Fabia, 1.2TSi PO SERVISU: выше порога медианы (98800 Kč при медиане 110000 Kč, n=19)
-[19:37:22 +371s]   → открываю лот: Škoda Fabia, 1.6TDi GARANCE KM (85000 Kč)
-[19:37:26 +376s]   ответила модель: gemini-3.1-flash-lite (deal_score=1)
-[19:37:26 +376s]   Gemini: {"is_target_item": false, "is_broken": false, "is_liquid": false, "detected_make": "Škoda", "detected_model": "Fabia", "detected_year": 0, "detected_mileage_km": 0, "detected_engine": "1.6 TDI", "condition_note": "В тексте объявления отсутствуют данные о годе выпуска, пробеге и техническом состоянии из-за ошибки загрузки контента (технический сбой страницы).", "estimated_market_used_czk": 110000, "deal_score": 1, "summary_ru": "⚠️ Технический сбой: описание объявления не загрузилось, отсутствует информация для оценки состояния, года и пробега автомобиля.", "check_and_bargain": "Невозможно оценить; требуется связаться с продавцом и запросить VIN, актуальный протокол STK и сервисный лист."}
-[19:37:26 +376s]   — не проходит критерии: not_target_item, not_liquid, score=1<7, price_ratio=0.77>0.75
-[19:37:27 +377s]   → открываю лот: Škoda Fabia II, 1.4 benzín 63kw, 202tkm, rok 2009 (75000 Kč)
-[19:37:35 +384s]   ответила модель: gemini-3.1-flash-lite (deal_score=5)
-[19:37:35 +384s]   Gemini: {"is_target_item": true, "is_broken": false, "is_liquid": true, "detected_make": "Škoda", "detected_model": "Fabia II", "detected_year": 2009, "detected_mileage_km": 202000, "detected_engine": "1.4 benzín 63kW", "condition_note": "Автомобиль на ходу, пробег выше среднего для модели, техническое состояние требует проверки на месте.", "estimated_market_used_czk": 85000, "deal_score": 5, "summary_ru": "Škoda Fabia II 2009 года с пробегом 202 тыс. км по цене 75 000 Kč — это адекватное рыночное предложение. Машина ликвидная, но маржа при перепродаже будет невелика из-за высокого пробега.", "check_and_bargain": "Проверить состояние цепи/ГРМ и наличие коррозии на порогах, просить торг до 65 000 Kč из-за предстоящего обслуживания."}
-[19:37:35 +384s]   — не проходит критерии: score=5<7, price_ratio=0.88>0.75, saving=10000<15000
-[19:37:35 +385s]   Sbazar [phrase=Škoda Superb]: 3 лотов, новых: 0
-[19:37:36 +386s]   Sbazar [phrase=Toyota]: 7 лотов, новых: 0
-[19:37:38 +387s]   Sbazar [phrase=Toyota Corolla]: 8 лотов, новых: 0
-[19:37:38 +388s]   Sbazar [phrase=Toyota Auris]: 9 лотов, новых: 0
-[19:37:39 +389s]   Sbazar [phrase=Toyota Avensis]: 11 лотов, новых: 0
-[19:37:41 +390s]   Sbazar [phrase=Toyota Yaris]: 8 лотов, новых: 0
-[19:37:42 +391s]   Sbazar [phrase=Toyota Camry]: 4 лотов, новых: 0
-[19:37:43 +392s]   Sbazar [phrase=Honda]: 7 лотов, новых: 0
-[19:37:44 +393s]   Sbazar [phrase=Honda Civic]: 4 лотов, новых: 0
-[19:37:45 +395s]   Sbazar [phrase=Honda Accord]: 5 лотов, новых: 0
-[19:37:46 +396s]   Sbazar [phrase=Volkswagen]: 1 лотов, новых: 0
-[19:37:47 +396s]   Sbazar [phrase=VW Golf]: 4 лотов, новых: 0
-[19:37:48 +397s]   Sbazar [phrase=VW Passat]: 3 лотов, новых: 0
-[19:37:49 +398s]   Sbazar [phrase=BMW]: 3 лотов, новых: 1
-[19:37:49 +398s]   × Alu kola BMW M paket 19" 245/45 R19 + pneu Hankook: отдельная деталь в заголовке: «Alu kola»
-[19:37:50 +399s]   Sbazar [phrase=Audi]: 1 лотов, новых: 0
-[19:37:51 +400s]   Sbazar [phrase=Mercedes]: 1 лотов, новых: 0
-[19:37:52 +401s]   Sbazar [phrase=Ford]: 4 лотов, новых: 0
-[19:37:53 +402s]   Sbazar [phrase=Ford Focus]: 4 лотов, новых: 0
-[19:37:54 +403s]   Sbazar [phrase=Renault]: 7 лотов, новых: 4
-[19:37:54 +403s]   → открываю лот: Dodávka Renault Master (95000 Kč)
-[19:38:03 +413s]   ответила модель: gemini-3.1-flash-lite (deal_score=1)
-[19:38:03 +413s]   Gemini: {"is_target_item": false, "is_broken": true, "is_liquid": false, "detected_make": "Renault", "detected_model": "Master", "detected_year": 0, "detected_mileage_km": 0, "detected_engine": "unknown", "condition_note": "Текст объявления отсутствует, вместо него системная ошибка загрузки страницы (блокировка скриптов/VPN).", "estimated_market_used_czk": 0, "deal_score": 1, "summary_ru": "⚠️ Возможен скам или технический сбой: описание объявления отсутствует, вместо него отображается системная ошибка загрузки сайта Sbazar. Данные для оценки не получены.", "check_and_bargain": "Не тратить время, так как объявление не содержит информации о товаре."}
-[19:38:03 +413s]   — не проходит критерии: not_target_item, is_broken=true, not_liquid, score=1<7, no_market
-[19:38:03 +413s]   → открываю лот: Renault Fluence, 1.5DCi NAVI, GARANCE KM (95500 Kč)
-[19:38:07 +417s]   ответила модель: gemini-3.1-flash-lite (deal_score=4)
-[19:38:07 +417s]   Gemini: {"is_target_item": true, "is_broken": false, "is_liquid": true, "detected_make": "Renault", "detected_model": "Fluence", "detected_year": 0, "detected_mileage_km": 0, "detected_engine": "1.5 dCi", "condition_note": "Недостаточно данных из описания объявления из-за технической ошибки на стороне сайта; состояние неизвестно.", "estimated_market_used_czk": 85000, "deal_score": 4, "summary_ru": "Renault Fluence 1.5 dCi с неизвестным пробегом и годом выпуска. Цена 95 500 Kč завышена относительно рыночной для авто с неопределенным состоянием.", "check_and_bargain": "Проверить историю через Cebia, состояние DPF, форсунок и турбины; торговаться до 75 000 - 80 000 Kč."}
-[19:38:07 +417s]   — не проходит критерии: score=4<7, price_ratio=1.12>0.75, saving=-10500<15000
-[19:38:07 +417s]   → открываю лот: Renault Trafic (40000 Kč)
-[19:38:12 +421s]   ответила модель: gemini-3.1-flash-lite (deal_score=1)
-[19:38:12 +421s]   Gemini: {"is_target_item": false, "is_broken": true, "is_liquid": false, "detected_make": "Renault", "detected_model": "Trafic", "detected_year": 0, "detected_mileage_km": 0, "detected_engine": "unknown", "condition_note": "Technical failure on the website, no vehicle data provided, potentially a broken link or scam.", "estimated_market_used_czk": 0, "deal_score": 1, "summary_ru": "Объявление содержит только техническую ошибку загрузки страницы сайта, информация об автомобиле отсутствует.", "check_and_bargain": "Не тратить время, объявление не информативно или содержит технический сбой."}
-[19:38:12 +421s]   — не проходит критерии: not_target_item, is_broken=true, not_liquid, score=1<7, no_market
-[19:38:12 +421s] ⏱ время прогона исчерпано (handle_new_ads) — останавливаю обработку пачки
-[19:38:12 +421s] Сводка: карточек=1220, не по цене=916, новых=68, дублей=1, стоп-фильтр=13, пустых=0, выше медианы=2, Gemini=43 (ok=43), TG=1
-[19:38:12 +421s] Проход завершён за 421 с
+[19:46:03 +0s] Старт авто-монитора. База: /home/runner/work/car-monitor-bot/car-monitor-bot/cars_seen.db
+[19:46:03 +0s] Модели Gemini (доступные ключу): gemini-3.1-flash-lite, gemini-3.1-flash-lite-preview, gemini-3.5-flash-lite, gemini-3-flash-preview, gemini-flash-latest, gemini-2.5-flash-lite, gemini-2.5-flash
+[19:46:03 +0s] Категория Bazoš [стр.1]: https://auto.bazos.cz/?hledat=VW+Passat
+[19:46:07 +3s]   карточек: 40, подходит по цене: 2, новых: 2
+[19:46:07 +3s]   → открываю лот: VW Passat Variant 1.6TDI 77kW, B7 (120000 Kč)
+[19:46:10 +6s]   ответила модель: gemini-3.1-flash-lite (deal_score=7)
+[19:46:10 +6s]   Gemini: {"is_target_item": true, "is_broken": false, "is_liquid": true, "detected_make": "Volkswagen", "detected_model": "Passat B7 Variant", "detected_year": 2013, "detected_mileage_km": 267122, "detected_engine": "1.6 TDI 77kW", "condition_note": "Good condition, documented service history, DSG transmission repaired at 230k km, timing belt done, no rust.", "estimated_market_used_czk": 145000, "deal_score": 7, "summary_ru": "Volkswagen Passat B7 2013 года с прозрачной историей обслуживания и ремонтом DSG. Цена ниже рыночной на 25 тысяч крон, что делает вариант привлекательным для быстрой перепродажи.", "check_and_bargain": "При осмотре проверить работу DSG на холодную и состояние форсунок, закладывать торг на 5-10 тысяч для покрытия логистики из Остравы."}
+[19:46:10 +6s]   — не проходит критерии: price_ratio=0.83>0.75
+[19:46:10 +6s]   → открываю лот: VW Passat B7 R-Line 2014 rok 2.0 TDI Manuál (169999 Kč)
+[19:46:14 +11s]   ответила модель: gemini-3.1-flash-lite (deal_score=3)
+[19:46:14 +11s]   Gemini: {"is_target_item": true, "is_broken": false, "is_liquid": true, "detected_make": "Volkswagen", "detected_model": "Passat B7", "detected_year": 2014, "detected_mileage_km": 242000, "detected_engine": "2.0 TDI 103 kW", "condition_note": "Good technical and visual state, timing belt done at 234k, includes Webasto.", "estimated_market_used_czk": 155000, "deal_score": 3, "summary_ru": "Volkswagen Passat B7 R-Line 2014 года с пробегом 242 тыс. км в хорошем состоянии. Цена продавца 169 999 Kč выше рыночной для такой спецификации, покупка невыгодна для перепродажи.", "check_and_bargain": "Проверить историю DPF и состояние форсунок; торговаться до 140-145 тыс. Kč, так как цена сейчас завышена."}
+[19:46:14 +11s]   — не проходит критерии: score=3<7, price_ratio=1.10>0.75, saving=-14999<15000
+[19:46:14 +11s] Категория Bazoš [стр.2]: https://auto.bazos.cz/?hledat=VW+Passat&start=40
+[19:46:17 +14s]   карточек: 40, подходит по цене: 2, новых: 0
+[19:46:17 +14s] Категория Bazoš [стр.1]: https://auto.bazos.cz/?hledat=BMW
+[19:46:20 +16s]   карточек: 40, подходит по цене: 9, новых: 0
+[19:46:20 +16s] Категория Bazoš [стр.2]: https://auto.bazos.cz/?hledat=BMW&start=40
+[19:46:22 +18s]   карточек: 40, подходит по цене: 9, новых: 0
+[19:46:22 +18s] Категория Bazoš [стр.1]: https://auto.bazos.cz/?hledat=Audi
+[19:46:25 +22s]   карточек: 40, подходит по цене: 6, новых: 1
+[19:46:25 +22s]   → открываю лот: Audi q7 3.0tdi (115000 Kč)
+[19:46:32 +28s]   ответила модель: gemini-3.1-flash-lite (deal_score=4)
+[19:46:32 +28s]   Gemini: {"is_target_item": true, "is_broken": false, "is_liquid": false, "detected_make": "Audi", "detected_model": "Q7", "detected_year": 2006, "detected_mileage_km": 394000, "detected_engine": "3.0 TDI 171kW", "condition_note": "High mileage, suspension converted to springs, new injectors noted. Long-term reliability of 3.0 TDI with 400k km is questionable.", "estimated_market_used_czk": 130000, "deal_score": 4, "summary_ru": "Audi Q7 2006 года с огромным пробегом почти 400 тыс. км. Модель крайне неликвидна из-за стоимости обслуживания, маржа минимальна.", "check_and_bargain": "Проверить реальность пробега, состояние цепей ГРМ и АКПП, просить скидку до 100 тыс. Kč на возможные ремонты."}
+[19:46:32 +28s]   — не проходит критерии: not_liquid, score=4<7, price_ratio=0.88>0.75
+[19:46:32 +28s] Категория Bazoš [стр.2]: https://auto.bazos.cz/?hledat=Audi&start=40
+[19:46:35 +32s]   карточек: 40, подходит по цене: 6, новых: 0
+[19:46:35 +32s] Категория Bazoš [стр.1]: https://auto.bazos.cz/?hledat=Mercedes
+[19:46:38 +35s]   карточек: 40, подходит по цене: 6, новых: 0
+[19:46:38 +35s] Категория Bazoš [стр.2]: https://auto.bazos.cz/?hledat=Mercedes&start=40
+[19:46:41 +38s]   карточек: 40, подходит по цене: 6, новых: 0
+[19:46:41 +38s] Категория Bazoš [стр.1]: https://auto.bazos.cz/?hledat=Ford
+[19:46:45 +41s]   карточек: 40, подходит по цене: 14, новых: 0
+[19:46:45 +41s] Категория Bazoš [стр.2]: https://auto.bazos.cz/?hledat=Ford&start=40
+[19:46:47 +43s]   карточек: 40, подходит по цене: 14, новых: 0
+[19:46:47 +43s] Категория Bazoš [стр.1]: https://auto.bazos.cz/?hledat=Ford+Focus
+[19:46:49 +46s]   карточек: 40, подходит по цене: 26, новых: 23
+[19:46:49 +46s]   × Focus: не на ходу/битое: «havarované»
+[19:46:49 +46s]   → открываю лот: Ford Focus 1.5 TDCi 88kw Busines po 1.majiteli a servise (200000 Kč)
+[19:46:54 +50s]   ответила модель: gemini-3.1-flash-lite (deal_score=8)
+[19:46:54 +50s]   Gemini: {"is_target_item": true, "is_broken": false, "is_liquid": true, "detected_make": "Ford", "detected_model": "Focus", "detected_year": 2022, "detected_mileage_km": 145700, "detected_engine": "1.5 TDCi 88 kW", "condition_note": "Excellent condition, full service history, new consumables, DPH deductible.", "estimated_market_used_czk": 245000, "deal_score": 8, "summary_ru": "Ford Focus 2022 года с высоким пробегом для своего возраста, но в отличном техническом состоянии и с подтвержденной историей. Цена ниже рынка позволяет рассчитывать на быструю перепродажу с хорошей маржой, особенно учитывая возможность вычета НДС.", "check_and_bargain": "Проверить историю пробега в базе Ford, состояние DPF фильтра и форсунок, просить скидку до 185 000 CZK на расходы по оформлению и возможную полировку/химчистку."}
+[19:46:54 +50s]   — не проходит критерии: price_ratio=0.82>0.75
+[19:46:54 +50s]   → открываю лот: Ford Focus 1.0 164tis VÝBAVA (125000 Kč)
+[19:46:58 +54s]   ответила модель: gemini-3.1-flash-lite (deal_score=5)
+[19:46:58 +54s]   Gemini: {"is_target_item": true, "is_broken": false, "is_liquid": true, "detected_make": "Ford", "detected_model": "Focus", "detected_year": 2012, "detected_mileage_km": 164125, "detected_engine": "1.0 EcoBoost 92kW", "condition_note": "Хорошее состояние, заменен ремень ГРМ и масляный насос, новая STK до 2028 года.", "estimated_market_used_czk": 135000, "deal_score": 5, "summary_ru": "Ford Focus 2012 года с адекватным для возраста пробегом и обслуженным двигателем 1.0 EcoBoost. Цена рыночная, покупка выгодна только при небольшом торге для получения маржи.", "check_and_bargain": "Проверить работу турбины и отсутствие стуков мотора, просить торг до 110-115к CZK."}
+[19:46:58 +54s]   — не проходит критерии: score=5<7, price_ratio=0.93>0.75, saving=10000<15000
+[19:46:58 +54s]   → открываю лот: Nissan Note 2014 pravidelný servis a super maxi výbava (169000 Kč)
+[19:47:02 +59s]   ответила модель: gemini-3.1-flash-lite (deal_score=4)
+[19:47:02 +59s]   Gemini: {"is_target_item": true, "is_broken": false, "is_liquid": true, "detected_make": "Nissan", "detected_model": "Note", "detected_year": 2014, "detected_mileage_km": 131000, "detected_engine": "1.2 (80 hp)", "condition_note": "Excellent, top trim (360 cameras, navigation), documented service history, no rust.", "estimated_market_used_czk": 155000, "deal_score": 4, "summary_ru": "Nissan Note 2014 года в отличной комплектации с прозрачной историей и подтвержденным пробегом. Цена продавца 169 000 крон завышена для этого мотора, рыночная цена для быстрой продажи ближе к 155 000 крон.", "check_and_bargain": "Проверить работу 360-камер и цепь ГРМ, торговаться до 145 000 крон из-за высокой цены входа."}
+[19:47:02 +59s]   — не проходит критерии: score=4<7, price_ratio=1.09>0.75, saving=-14000<15000
+[19:47:02 +59s]   → открываю лот: Ford Focus 2009, 2.0 Duratec + LPG + tažné zařízení (55000 Kč)
+[19:47:22 +79s]   ответила модель: gemini-3.1-flash-lite (deal_score=6)
+[19:47:22 +79s]   Gemini: {"is_target_item": true, "is_broken": false, "is_liquid": true, "detected_make": "Ford", "detected_model": "Focus", "detected_year": 2009, "detected_mileage_km": 0, "detected_engine": "2.0 Duratec + LPG", "condition_note": "Хорошее техническое состояние после вложений (30к крон), но есть коррозия и неисправен задний дворник.", "estimated_market_used_czk": 65000, "deal_score": 6, "summary_ru": "Ford Focus 2009 с ГБО — бюджетный вариант для перепродажи, основные вложения уже сделаны владельцем. Цена ниже рынка, но требует внимания к коррозии и пробегу, который не указан.", "check_and_bargain": "Проверить реальный пробег по VIN, осмотреть пороги на скрытую коррозию, торговаться до 50 000 Kč из-за отсутствия данных о пробеге."}
+[19:47:22 +79s]   — не проходит критерии: score=6<7, price_ratio=0.85>0.75, saving=10000<15000
+[19:47:22 +79s]   → открываю лот: Prodám Ford Focus (45000 Kč)
+[19:47:33 +90s]   модель gemini-3.1-flash-lite: HTTP 503
+[19:47:35 +92s]   ответила модель: gemini-3.1-flash-lite-preview (deal_score=5)
+[19:47:35 +92s]   Gemini: {"is_target_item": true, "is_broken": false, "is_liquid": true, "detected_make": "Ford", "detected_model": "Focus", "detected_year": 2008, "detected_mileage_km": 162000, "detected_engine": "1.6 74kW", "condition_note": "Technical state is functional, but cosmetic condition is poor (corrosion on fenders and hood, damaged sill). ABS warning and timing belt replacement are required.", "estimated_market_used_czk": 55000, "deal_score": 5, "summary_ru": "Ford Focus 2008 с пробегом 162 тыс. км в комплектации Ghia, требует косметических вложений и замены ГРМ. Цена 45 000 Kč адекватна, но учитывая скрытые дефекты (ABS, кузов), маржа будет минимальной.", "check_and_bargain": "Проверить состояние порогов, диагностику ABS и историю ГРМ; торговаться до 35 000 - 38 000 Kč из-за коррозии и необходимости ТО."}
+[19:47:35 +92s]   — не проходит критерии: score=5<7, price_ratio=0.82>0.75, saving=10000<15000
+[19:47:35 +92s]   → открываю лот: Ford Focus 1.0 benzin-47000km,SERVISKA,TOP STAV (199999 Kč)
+[19:47:39 +96s]   ответила модель: gemini-3.1-flash-lite-preview (deal_score=8)
+[19:47:39 +96s]   Gemini: {"is_target_item": true, "is_broken": false, "is_liquid": true, "detected_make": "Ford", "detected_model": "Focus", "detected_year": 2019, "detected_mileage_km": 47000, "detected_engine": "1.0 EcoBoost (B3DA)", "condition_note": "Excellent condition, full dealer service history, new STK 09/2028, timing chain engine (B3DA), wealthy equipment.", "estimated_market_used_czk": 265000, "deal_score": 8, "summary_ru": "Ford Focus 2019 года с минимальным пробегом 47 тыс. км в отличном состоянии. Цена ниже рыночной на 65 000 CZK, что обеспечивает отличную маржу для перепродажи.", "check_and_bargain": "Проверить историю через Cebia, убедиться в отсутствии ДТП, предложить 190 000 CZK на месте с учетом расходов на переоформление."}
+[19:47:39 +96s]   — не проходит критерии: price_ratio=0.75>0.75
+[19:47:39 +96s]   × prodám NOVÁ al kola 19 5x108 na FORD: отдельная деталь в заголовке: «al kola»
+[19:47:39 +96s]   → открываю лот: Ford Focus Combi (19000 Kč)
+[19:47:43 +100s]   ответила модель: gemini-3.1-flash-lite-preview (deal_score=6)
+[19:47:43 +100s]   Gemini: {"is_target_item": true, "is_broken": false, "is_liquid": true, "detected_make": "Ford", "detected_model": "Focus", "detected_year": 2001, "detected_mileage_km": 239000, "detected_engine": "1.6 16V", "condition_note": "Автомобиль старый, с большим пробегом, но на ходу с действующим STK и замененными расходниками.", "estimated_market_used_czk": 28000, "deal_score": 6, "summary_ru": "Ford Focus 2001 года с пробегом 239 тыс. км за 19 000 Kč — это бюджетный вариант с хорошим запасом по STK. При текущей цене есть небольшая маржа, но состояние кузова (коррозия) критично для этой модели.", "check_and_bargain": "Обязательно проверьте пороги и арки на сквозную коррозию; торгуйтесь до 15 000 Kč, ссылаясь на возраст и возможные скрытые дефекты."}
+[19:47:43 +100s]   — не проходит критерии: score=6<7, saving=9000<15000
+[19:47:43 +100s]   → открываю лот: Ford focus 1.0i 92kw 2014 (79000 Kč)
+[19:47:47 +104s]   ответила модель: gemini-3.1-flash-lite-preview (deal_score=4)
+[19:47:47 +104s]   Gemini: {"is_target_item": true, "is_broken": false, "is_liquid": false, "detected_make": "Ford", "detected_model": "Focus", "detected_year": 2014, "detected_mileage_km": 280000, "detected_engine": "1.0 EcoBoost 92kW", "condition_note": "Двигатель 1.0 EcoBoost с таким пробегом крайне рискован, несмотря на ремонт ГБЦ, высокий риск проблем с турбиной и системой охлаждения.", "estimated_market_used_czk": 85000, "deal_score": 4, "summary_ru": "Ford Focus 2014 года с пробегом 280 000 км. Покупка крайне рискованная из-за ненадежности мотора 1.0 EcoBoost на больших пробегах, потенциальная маржа минимальна.", "check_and_bargain": "Проверить компрессию, течи антифриза и работу турбины; торговаться до 65 000 CZK из-за огромного пробега."}
+[19:47:47 +104s]   — не проходит критерии: not_liquid, score=4<7, price_ratio=0.93>0.75, saving=6000<15000
+[19:47:48 +105s]   → открываю лот: Ford Focus 1.6 benzin 77kw, Nove rozvody, tažné (139000 Kč)
+[19:47:52 +109s]   ответила модель: gemini-3.1-flash-lite-preview (deal_score=3)
+[19:47:52 +109s]   Gemini: {"is_target_item": true, "is_broken": false, "is_liquid": true, "detected_make": "Ford", "detected_model": "Focus", "detected_year": 2011, "detected_mileage_km": 138250, "detected_engine": "1.6 Ti-VCT 77kW", "condition_note": "Хорошее техническое состояние, обслужен (ГРМ, масло, фильтры, ходовая), два комплекта резины, новая STK.", "estimated_market_used_czk": 125000, "deal_score": 3, "summary_ru": "Ford Focus 2011 года с низким пробегом и хорошим обслуживанием, но текущая цена 139 000 крон завышена для рынка декабря 2026 года. Автомобиль слишком дорог для перепродажи, так как рыночная цена составляет около 125 000 крон.", "check_and_bargain": "Проверить историю пробега по VIN, наличие коррозии на порогах и работу фазорегуляторов, торговаться до 110-115 тысяч крон."}
+[19:47:52 +109s]   — не проходит критерии: score=3<7, price_ratio=1.11>0.75, saving=-14000<15000
+[19:47:52 +109s]   → открываю лот: Ford Focus 2.0 TDCi 100KW  do provozu 2010 (20000 Kč)
+[19:47:56 +113s]   ответила модель: gemini-3.1-flash-lite (deal_score=9)
+[19:47:56 +113s]   Gemini: {"is_target_item": true, "is_broken": true, "is_liquid": false, "detected_make": "Ford", "detected_model": "Focus", "detected_year": 2010, "detected_mileage_km": 240000, "detected_engine": "2.0 TDCi 100KW", "condition_note": "Auto v nouzovém režimu, vysoký nájezd, stav odpovídá nízké ceně, nutná diagnostika motoru.", "estimated_market_used_czk": 45000, "deal_score": 9, "summary_ru": "Ford Focus 2010 s motorem 2.0 TDCi za 20 000 Kč je extrémně pod cenou, i přes technické problémy s nouzovým režimem. Při nízkých nákladech na opravu motoru jde o vysoký ziskový potenciál.", "check_and_bargain": "Prověřit kód chyby nouzového režimu (vstřiky/DPF/turbo), zkontrolovat korozi podvozku, brát za 15-18 tisíc."}
+[19:47:56 +113s]   — не проходит критерии: is_broken=true, not_liquid
+[19:47:56 +113s]   → открываю лот: Ford Focus Kombi 1.6i 134kW, 10/2011,SERVISNÍ KNIHA,NAVIGACE (95000 Kč)
+[19:48:01 +117s]   ответила модель: gemini-3.1-flash-lite (deal_score=7)
+[19:48:01 +117s]   Gemini: {"is_target_item": true, "is_broken": false, "is_liquid": true, "detected_make": "Ford", "detected_model": "Focus", "detected_year": 2011, "detected_mileage_km": 187000, "detected_engine": "1.6 Ecoboost 134kW", "condition_note": "Хорошая комплектация, обслужен (новые ГРМ), свежая STK, второй комплект колес.", "estimated_market_used_czk": 115000, "deal_score": 7, "summary_ru": "Ford Focus 2011 года с мощным мотором 1.6 Ecoboost по цене ниже рынка. Автомобиль выглядит ухоженным и обслуженным, что делает его отличным вариантом для быстрой перепродажи.", "check_and_bargain": "Проверить турбину и работу двигателя 1.6 Ecoboost, состояние ЛКП; торговаться до 85-90 тыс. Kč."}
+[19:48:01 +117s]   — не проходит критерии: price_ratio=0.83>0.75
+[19:48:01 +117s]   → открываю лот: Ford Focus 1.6TDCi, 66kw, rok 2011,nová STK (34999 Kč)
+[19:48:07 +123s]   ответила модель: gemini-3.1-flash-lite (deal_score=9)
+[19:48:07 +123s]   Gemini: {"is_target_item": true, "is_broken": false, "is_liquid": true, "detected_make": "Ford", "detected_model": "Focus", "detected_year": 2011, "detected_mileage_km": 230000, "detected_engine": "1.6TDCi 66kw", "condition_note": "Автомобиль выглядит обслуженным, наличие свежего STK и одного владельца повышает ликвидность, несмотря на пробег.", "estimated_market_used_czk": 75000, "deal_score": 9, "summary_ru": "Ford Focus 2011 года с пробегом 230 тыс. км по цене 35 тыс. крон — это крайне выгодное предложение, значительно ниже рынка. Автомобиль выглядит как отличный вариант для быстрой перепродажи с высокой маржой.", "check_and_bargain": "Проверить форсунки, состояние DPF и турбины на предмет подтеков масла; закладывать 5000 крон на переоформление."}
+[19:48:07 +123s]   ✅ ВЫГОДНАЯ НАХОДКА — отправляю в Telegram
+[19:48:10 +126s]   → открываю лот: Ford Focus, 1.8 TDCi, klimatizace, tažné (24000 Kč)
+[19:48:14 +130s]   ответила модель: gemini-3.1-flash-lite (deal_score=5)
+[19:48:14 +130s]   Gemini: {"is_target_item": true, "is_broken": false, "is_liquid": true, "detected_make": "Ford", "detected_model": "Focus", "detected_year": 2008, "detected_mileage_km": 310450, "detected_engine": "1.8 TDCi 85kW", "condition_note": "Po faceliftu, servisní historie (rozvody, dvouhmota), kosmetická vada na nárazníku, nutné dokoupit zimní pneu, vysoký nájezd.", "estimated_market_used_czk": 32000, "deal_score": 5, "summary_ru": "Ford Focus MK2 2008 s poctivou historií, ale velmi vysokým nájezdem. Cena 24 000 Kč je pod tržní hodnotou, což dává prostor pro menší marži po drobných opravách.", "check_and_bargain": "Prověřit korozi prahů a funkčnost DPF/vstřiků; vyjednávat slevu na 20 000 Kč kvůli chybějícím zimním pneu."}
+[19:48:14 +130s]   — не проходит критерии: score=5<7, saving=8000<15000
+[19:48:14 +130s]   × Letní alu sada disky - originál Opel GM 5x108 7,5J: отдельная деталь в заголовке: «disky»
+[19:48:14 +130s]   × zimní alu R3 WHEELS 8x18" 5x108 ET45 s pneu 225/40: отдельная деталь в заголовке: «pneu»
+[19:48:14 +130s]   × ORIGINAL ALU KOLA FORD FOCUS ACTIVE 215/55/17: отдельная деталь в заголовке: «ALU KOLA»
+[19:48:14 +130s]   × ORIGINAL ALU KOLA FORD FOCUS ACTIVE 215/55/17: отдельная деталь в заголовке: «ALU KOLA»
+[19:48:14 +130s]   × NOVÉ zimní pneu 205 55 16 + disky 5x108 FORD VOLVO: отдельная деталь в заголовке: «pneu»
+[19:48:14 +130s]   → открываю лот: Ford Focus 1.6.16V 2009 Kombi Hezký Stav (68900 Kč)
+[19:48:42 +158s]   модель gemini-3.1-flash-lite: таймаут 25 с
+[19:48:44 +160s]   ответила модель: gemini-3.1-flash-lite-preview (deal_score=6)
+[19:48:44 +160s]   Gemini: {"is_target_item": true, "is_broken": false, "is_liquid": true, "detected_make": "Ford", "detected_model": "Focus", "detected_year": 2009, "detected_mileage_km": 176526, "detected_engine": "1.6 16V 74kW", "condition_note": "Хорошее состояние, подтвержденный пробег, свежий STK, зимние и летние колеса в комплекте.", "estimated_market_used_czk": 78000, "deal_score": 6, "summary_ru": "Ford Focus 2009 года с честным пробегом 176 тыс. км в хорошей комплектации и с двумя комплектами колес. Цена ниже рыночной на 10-15%, что оставляет небольшую маржу для перепродажи.", "check_and_bargain": "Проверить состояние порогов и задних арок на наличие коррозии, провести диагностику кондиционера; торг уместен до 62 000 CZK."}
+[19:48:44 +160s]   — не проходит критерии: score=6<7, price_ratio=0.88>0.75, saving=9100<15000
+[19:48:44 +160s]   → открываю лот: Ford Focus kombi 1.0i 92kw, r.2013, klima,serviska (99900 Kč)
+[19:48:49 +165s]   ответила модель: gemini-3.1-flash-lite-preview (deal_score=7)
+[19:48:49 +165s]   Gemini: {"is_target_item": true, "is_broken": false, "is_liquid": true, "detected_make": "Ford", "detected_model": "Focus", "detected_year": 2013, "detected_mileage_km": 169658, "detected_engine": "1.0i 92kw", "condition_note": "Автомобиль выглядит ухоженным, есть сервисная книжка, ГРМ заменен на 140к, STK свежий до 2027 года.", "estimated_market_used_czk": 125000, "deal_score": 7, "summary_ru": "Ford Focus 2013 года с хорошей комплектацией и прозрачной историей обслуживания. Цена ниже рынка на 25% позволяет заработать, несмотря на специфичный литровый турбомотор.", "check_and_bargain": "Проверить работу турбины и состояние охлаждающей системы, так как 1.0 Ecoboost склонен к перегреву; аргументировать торг малым объемом двигателя."}
+[19:48:49 +165s]   — не проходит критерии: price_ratio=0.80>0.75
+[19:48:49 +165s]   → открываю лот: Ford focus (44900 Kč)
+[19:48:54 +170s]   ответила модель: gemini-3.1-flash-lite-preview (deal_score=7)
+[19:48:54 +170s]   Gemini: {"is_target_item": true, "is_broken": false, "is_liquid": true, "detected_make": "Ford", "detected_model": "Focus MK2", "detected_year": 2008, "detected_mileage_km": 225000, "detected_engine": "1.6 Duratec", "condition_note": "Хорошее состояние салона, минимальная коррозия, известная проблема с замком багажника.", "estimated_market_used_czk": 55000, "deal_score": 7, "summary_ru": "Ford Focus MK2 2008 года с пробегом 225 000 км в достойном состоянии. Цена ниже рыночной на 10-15 тыс. крон, что позволяет заработать на перепродаже после устранения мелких дефектов.", "check_and_bargain": "Проверить состояние задних арок и порогов, уточнить состояние ГРМ, выторговать дополнительные 2-3 тыс. на устранение багажника."}
+[19:48:54 +170s]   — не проходит критерии: price_ratio=0.82>0.75, saving=10100<15000
+[19:48:54 +170s] Категория Bazoš [стр.2]: https://auto.bazos.cz/?hledat=Ford+Focus&start=40
+[19:48:56 +172s]   карточек: 40, подходит по цене: 26, новых: 0
+[19:48:56 +172s] Категория Bazoš [стр.1]: https://auto.bazos.cz/?hledat=Renault
+[19:48:59 +175s]   карточек: 40, подходит по цене: 18, новых: 0
+[19:48:59 +175s] Категория Bazoš [стр.2]: https://auto.bazos.cz/?hledat=Renault&start=40
+[19:49:01 +178s]   карточек: 40, подходит по цене: 18, новых: 0
+[19:49:01 +178s] Категория Bazoš [стр.1]: https://auto.bazos.cz/?hledat=Peugeot
+[19:49:05 +181s]   карточек: 40, подходит по цене: 26, новых: 0
+[19:49:05 +181s] Категория Bazoš [стр.2]: https://auto.bazos.cz/?hledat=Peugeot&start=40
+[19:49:08 +184s]   карточек: 40, подходит по цене: 26, новых: 0
+[19:49:08 +184s] Категория Bazoš [стр.1]: https://auto.bazos.cz/?hledat=Hyundai+i30
+[19:49:11 +187s]   карточек: 40, подходит по цене: 19, новых: 19
+[19:49:11 +187s]   → открываю лот: HYUNDAI I30 1,6 16V,88 KW,ROK 2013,NAJ 195 TKM,KLIMA,DOHODA (49000 Kč)
+[19:49:15 +191s]   модель gemini-3.1-flash-lite: HTTP 503
+[19:49:20 +197s]   ответила модель: gemini-3.1-flash-lite-preview (deal_score=8)
+[19:49:20 +197s]   Gemini: {"is_target_item": true, "is_broken": true, "is_liquid": true, "detected_make": "Hyundai", "detected_model": "i30", "detected_year": 2013, "detected_mileage_km": 195000, "detected_engine": "1.6 16V 88kW", "condition_note": "Lehce poškozeno zepředu (poškozený nárazník, světlo, držáky), plně pojízdné.", "estimated_market_used_czk": 115000, "deal_score": 8, "summary_ru": "Hyundai i30 2013 s nájezdem 195 tkm je po lehké nehodě na přední část, ale plně pojízdný. Při nízké ceně 49 000 Kč nabízí solidní prostor pro opravu a následný zisk.", "check_and_bargain": "Prověřit nosníky a chladičovou stěnu; žádat slevu na díly z vrakoviště (nárazník, světlo) a cenu stlačit k 40-42 tis. Kč."}
+[19:49:20 +197s]   — не проходит критерии: is_broken=true
+[19:49:20 +197s]   → открываю лот: HYUNDAI I30,1,6 16V,99 KW,ROK 2012,NAJ 134 TKM,DIGI KLIMA (44000 Kč)
+[19:49:25 +201s]   ответила модель: gemini-3.1-flash-lite-preview (deal_score=4)
+[19:49:25 +201s]   Gemini: {"is_target_item": true, "is_broken": true, "is_liquid": false, "detected_make": "Hyundai", "detected_model": "i30", "detected_year": 2012, "detected_mileage_km": 134000, "detected_engine": "1.6 16V 99kW", "condition_note": "Havaráno vrchem, nutná oprava karoserie a pravděpodobně i střechy, i když technika je v pořádku.", "estimated_market_used_czk": 115000, "deal_score": 4, "summary_ru": "Hyundai i30 z roku 2012 s nízkým nájezdem, ale po nehodě přes střechu (havaráno vrchem). I při nízké ceně je auto jako celek nepojízdné pro běžného zákazníka a vyžaduje nákladnou opravu karoserie.", "check_and_bargain": "Prověřte geometrii a integritu sloupků střechy, vyjednávejte o ceně kvůli nákladům na lakýrnické a karosářské práce."}
+[19:49:25 +201s]   — не проходит критерии: is_broken=true, not_liquid, score=4<7
+[19:49:25 +201s]   → открываю лот: Hyundai i30 WG 1.0T-GDi 88kW 1MAJITEL ČR DPH SERVISKA (169900 Kč)
+[19:49:32 +208s]   ответила модель: gemini-3.1-flash-lite-preview (deal_score=6)
+[19:49:32 +208s]   Gemini: {"is_target_item": true, "is_broken": false, "is_liquid": true, "detected_make": "Hyundai", "detected_model": "i30", "detected_year": 2022, "detected_mileage_km": 178109, "detected_engine": "1.0 T-GDi 88kW", "condition_note": "Хорошее техническое состояние, обслужен (новые тормоза), один владелец, полная история обслуживания в Чехии.", "estimated_market_used_czk": 195000, "deal_score": 6, "summary_ru": "Свежий рестайлинговый Hyundai i30 в кузове универсал с прозрачной чешской историей. Пробег высокий для 2022 года, но цена ниже рыночной, что оставляет пространство для маржи при перепродаже.", "check_and_bargain": "Проверить состояние турбины и сцепления при таком пробеге, торговаться на 5-10 тыс. Kč за счет косметических дефектов ЛКП от трассового пробега."}
+[19:49:32 +208s]   — не проходит критерии: score=6<7, price_ratio=0.87>0.75
+[19:49:32 +208s]   × Hyundai i30 WG 1.4CRDi 66kW DRUHÁ SADA KOL PLATNÁ : запчасти/аренда: «sada kol»
+[19:49:32 +208s]   → открываю лот: Hyundai i30 kombi 1.6 benzín 88KW,KOUP.CR,SERVISKA, PO SERVI (139999 Kč)
+[19:49:35 +212s]   ответила модель: gemini-3.1-flash-lite-preview (deal_score=7)
+[19:49:35 +212s]   Gemini: {"is_target_item": true, "is_broken": false, "is_liquid": true, "detected_make": "Hyundai", "detected_model": "i30", "detected_year": 2013, "detected_mileage_km": 135000, "detected_engine": "1.6 MPI 88KW", "condition_note": "Excellent condition, maintained with service history, new timing chain/belt, brakes, and tires; STK valid until 2028.", "estimated_market_used_czk": 165000, "deal_score": 7, "summary_ru": "Надежный универсал Hyundai i30 в хорошем техническом состоянии с прозрачной историей и свежим обслуживанием. Цена ниже рынка позволяет заработать на перепродаже при быстрой реализации.", "check_and_bargain": "Проверить состояние кузова на предмет скрытой коррозии и подтвердить записи в сервисной книжке; просить скидку до 130 000 крон на оформление и дорожные расходы."}
+[19:49:35 +212s]   — не проходит критерии: price_ratio=0.85>0.75
+[19:49:35 +212s]   → открываю лот: HYUNDAI I30 1,6 16v, 88KW, ROK 2012,NAJ 201TKM,KLIMA,DOHODA (37000 Kč)
+[19:49:39 +215s]   ответила модель: gemini-3.1-flash-lite (deal_score=9)
+[19:49:39 +215s]   Gemini: {"is_target_item": true, "is_broken": false, "is_liquid": true, "detected_make": "Hyundai", "detected_model": "i30", "detected_year": 2012, "detected_mileage_km": 201000, "detected_engine": "1.6 16v 88kW", "condition_note": "Автомобиль на ходу, комплектная комплектация, продавец указывает 'dohoda' и цену 37 000 Kč, что значительно ниже рынка.", "estimated_market_used_czk": 85000, "deal_score": 9, "summary_ru": "Hyundai i30 2012 года с пробегом 201 тыс. км по цене 37 000 Kč — это крайне выгодный лот для перепродажи. Состояние агрегатов заявлено как исправное, что обеспечивает высокую ликвидность при марже более 40 000 Kč.", "check_and_bargain": "Проверить наличие коррозии порогов и работу коробки передач, торговаться можно минимально, так как цена уже демпинговая."}
+[19:49:39 +215s]   ✅ ВЫГОДНАЯ НАХОДКА — отправляю в Telegram
+[19:49:42 +218s]   × prodám nová al kola 17 5x114,3 na HYUNDAI: отдельная деталь в заголовке: «al kola»
+[19:49:42 +218s]   → открываю лот: Hyundai i30 kombi (175000 Kč)
+[19:49:45 +221s]   модель gemini-3.1-flash-lite: HTTP 503
+[19:49:54 +230s]   модель gemini-3.1-flash-lite-preview: HTTP 503
+[19:49:55 +231s]   модель gemini-3.5-flash-lite: HTTP 503
+[19:50:05 +241s]   ответила модель: gemini-3-flash-preview (deal_score=8)
+[19:50:05 +241s]   Gemini: {"is_target_item": true, "is_broken": false, "is_liquid": true, "detected_make": "Hyundai", "detected_model": "i30 kombi", "detected_year": 2020, "detected_mileage_km": 71000, "detected_engine": "1.0i 88kW", "condition_note": "Легкое повреждение заднего бампера, импорт из Германии, полная сервисная история, хорошая комплектация (камера, подогревы).", "estimated_market_used_czk": 255000, "deal_score": 8, "summary_ru": "Очень выгодное предложение: свежий 2020 год с пробегом ниже среднего и прозрачной историей, цена на 30% ниже рынка из-за мелкого кузовного дефекта.", "check_and_bargain": "Проверить наличие всех немецких документов (Zulassungsbescheinigung Teil I/II), целостность панели под бампером и работу турбины; торг на оформление довозного авто."}
+[19:50:05 +241s]   ✅ ВЫГОДНАЯ НАХОДКА — отправляю в Telegram
+[19:50:07 +244s]   → открываю лот: Prodám (59000 Kč)
+[19:50:12 +248s]   ответила модель: gemini-3.1-flash-lite (deal_score=6)
+[19:50:12 +248s]   Gemini: {"is_target_item": true, "is_broken": false, "is_liquid": true, "detected_make": "Hyundai", "detected_model": "i30", "detected_year": 2013, "detected_mileage_km": 337000, "detected_engine": "1.4i 73kW", "condition_note": "Пробег высокий, но владелец заявляет о замене сцепления и тормозов, что является плюсом.", "estimated_market_used_czk": 65000, "deal_score": 6, "summary_ru": "Hyundai i30 2013 года с большим пробегом 337 тыс. км по цене ниже рынка. Автомобиль выглядит как надежный бюджетный вариант, если техническое состояние соответствует описанию.", "check_and_bargain": "Проверить состояние двигателя на наличие расхода масла и работу КПП, торговаться до 50-55 тысяч из-за высокого пробега."}
+[19:50:12 +248s]   — не проходит критерии: score=6<7, price_ratio=0.91>0.75, saving=6000<15000
+[19:50:12 +248s]   → открываю лот: Prodej Hyundai i30 (37000 Kč)
+[19:50:39 +275s]   модель gemini-3.1-flash-lite: таймаут 25 с
+[19:50:39 +275s] ⏱ время прогона исчерпано (gemini) — Bazoš завершён
+[19:50:41 +277s]   Sbazar [phrase=Peugeot]: 4 лотов, новых: 1
+[19:50:41 +277s]   → открываю лот: Peugeot 508, 2.0 HDi Allure Navi (199900 Kč)
+[19:50:49 +285s]   ответила модель: gemini-3.1-flash-lite-preview (deal_score=2)
+[19:50:49 +285s]   Gemini: {"is_target_item": true, "is_broken": false, "is_liquid": true, "detected_make": "Peugeot", "detected_model": "508", "detected_year": 0, "detected_mileage_km": 0, "detected_engine": "2.0 HDi", "condition_note": "В объявлении содержится только техническая ошибка загрузки сайта, данные о состоянии отсутствуют.", "estimated_market_used_czk": 135000, "deal_score": 2, "summary_ru": "⚠️ Возможен скам или технический сбой: описание объявления отсутствует, данные о пробеге и годе не получены. Цена в 199 900 Kč выглядит завышенной для этой модели без подтвержденного состояния.", "check_and_bargain": "Требовать VIN для проверки истории, диагностики FAP/AdBlue и АКПП, сбивать цену до 130-140к при выявлении дефектов."}
+[19:50:49 +285s]   — не проходит критерии: score=2<7, price_ratio=1.48>0.75, saving=-64900<15000
+[19:50:50 +286s]   Sbazar [phrase=Hyundai i30]: 5 лотов, новых: 0
+[19:50:51 +288s]   Sbazar [phrase=Kia Ceed]: 5 лотов, новых: 0
+[19:50:52 +289s]   Sbazar [phrase=Škoda Octavia]: 3 лотов, новых: 0
+[19:50:53 +289s]   Sbazar [phrase=Octavia 1.9]: 18 лотов, новых: 0
+[19:50:54 +291s]   Sbazar [phrase=Octavia 1.6 MPI]: 20 лотов, новых: 0
+[19:50:56 +292s]   Sbazar [phrase=Škoda Fabia]: 8 лотов, новых: 0
+[19:50:57 +293s]   Sbazar [phrase=Škoda Superb]: 2 лотов, новых: 0
+[19:50:58 +294s]   Sbazar [phrase=Toyota]: 7 лотов, новых: 0
+[19:50:59 +295s]   Sbazar [phrase=Toyota Corolla]: 8 лотов, новых: 0
+[19:51:00 +297s]   Sbazar [phrase=Toyota Auris]: 9 лотов, новых: 0
+[19:51:01 +297s]   Sbazar [phrase=Toyota Avensis]: 11 лотов, новых: 0
+[19:51:02 +298s]   Sbazar [phrase=Toyota Yaris]: 8 лотов, новых: 0
+[19:51:03 +299s]   Sbazar [phrase=Toyota Camry]: 4 лотов, новых: 0
+[19:51:04 +300s]   Sbazar [phrase=Honda]: 6 лотов, новых: 0
+[19:51:05 +302s]   Sbazar [phrase=Honda Civic]: 4 лотов, новых: 0
+[19:51:06 +303s]   Sbazar [phrase=Honda Accord]: 5 лотов, новых: 0
+[19:51:07 +304s]   Sbazar [phrase=Volkswagen]: 0 лотов, новых: 0
+[19:51:09 +305s]   Sbazar [phrase=VW Golf]: 4 лотов, новых: 0
+[19:51:10 +306s]   Sbazar [phrase=VW Passat]: 2 лотов, новых: 0
+[19:51:11 +307s]   Sbazar [phrase=BMW]: 4 лотов, новых: 1
+[19:51:12 +308s]   × BMW ALU R19 X5 X6 Styling 232 Letní pneu R19: отдельная деталь в заголовке: «pneu»
+[19:51:13 +309s]   Sbazar [phrase=Audi]: 1 лотов, новых: 0
+[19:51:14 +310s]   Sbazar [phrase=Mercedes]: 1 лотов, новых: 0
+[19:51:15 +312s]   Sbazar [phrase=Ford]: 4 лотов, новых: 1
+[19:51:15 +312s]   → открываю лот: Ford Focus (95000 Kč)
+[19:51:20 +316s]   ответила модель: gemini-3.1-flash-lite (deal_score=1)
+[19:51:20 +316s]   Gemini: {"is_target_item": false, "is_broken": false, "is_liquid": false, "detected_make": "Ford", "detected_model": "Focus", "detected_year": 0, "detected_mileage_km": 0, "detected_engine": "unknown", "condition_note": "Описание содержит ошибку загрузки страницы, технические детали веб-сайта вместо информации об авто.", "estimated_market_used_czk": 110000, "deal_score": 1, "summary_ru": "⚠️ Возможен технический сбой или некорректное объявление: в описании отсутствуют данные об автомобиле, только технические ошибки загрузки сайта.", "check_and_bargain": "Объявление не информативно, требуется связаться с продавцом для уточнения данных о машине перед поездкой в Брно."}
+[19:51:20 +316s]   — не проходит критерии: not_target_item, not_liquid, score=1<7, price_ratio=0.86>0.75
+[19:51:21 +317s]   Sbazar [phrase=Ford Focus]: 5 лотов, новых: 0
+[19:51:22 +318s]   Sbazar [phrase=Renault]: 7 лотов, новых: 1
+[19:51:22 +318s]   → открываю лот: Renault 12 (100000 Kč)
+[19:51:26 +322s]   ответила модель: gemini-3.1-flash-lite (deal_score=1)
+[19:51:26 +322s]   Gemini: {"is_target_item": false, "is_broken": true, "is_liquid": false, "detected_make": "Renault", "detected_model": "12", "detected_year": 0, "detected_mileage_km": 0, "detected_engine": "unknown", "condition_note": "The provided text contains only technical error messages from the website and no actual vehicle description or specs.", "estimated_market_used_czk": 0, "deal_score": 1, "summary_ru": "Объявление содержит техническую ошибку загрузки страницы, а не описание автомобиля. Информации для оценки нет.", "check_and_bargain": "Невозможно оценить лот из-за отсутствия данных, требуется уточнение актуальности объявления у продавца."}
+[19:51:26 +322s]   — не проходит критерии: not_target_item, is_broken=true, not_liquid, score=1<7, no_market
+[19:51:26 +322s] Сводка: карточек=1460, не по цене=1072, новых=49, дублей=0, стоп-фильтр=10, пустых=0, выше медианы=0, Gemini=30 (ok=29), TG=3
+[19:51:26 +322s] Проход завершён за 322 с
