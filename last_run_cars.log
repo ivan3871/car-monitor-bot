@@ -1,177 +1,162 @@
-[20:31:02 +0s] Старт авто-монитора. База: /home/runner/work/car-monitor-bot/car-monitor-bot/cars_seen.db
-[20:31:02 +0s] Модели Gemini (доступные ключу): gemini-3.1-flash-lite, gemini-3.1-flash-lite-preview, gemini-3.5-flash-lite, gemini-3-flash-preview, gemini-flash-latest, gemini-2.5-flash-lite, gemini-2.5-flash
-[20:31:02 +0s] Категория Bazoš [стр.1]: https://auto.bazos.cz/?hledat=Toyota+Auris
-[20:31:05 +3s]   карточек: 40, подходит по цене: 19, новых: 0
-[20:31:05 +3s] Категория Bazoš [стр.2]: https://auto.bazos.cz/?hledat=Toyota+Auris&start=40
-[20:31:09 +6s]   карточек: 40, подходит по цене: 19, новых: 0
-[20:31:09 +6s] Категория Bazoš [стр.1]: https://auto.bazos.cz/?hledat=Toyota+Avensis
-[20:31:11 +9s]   карточек: 40, подходит по цене: 20, новых: 0
-[20:31:11 +9s] Категория Bazoš [стр.2]: https://auto.bazos.cz/?hledat=Toyota+Avensis&start=40
-[20:31:14 +11s]   карточек: 40, подходит по цене: 20, новых: 0
-[20:31:14 +11s] Категория Bazoš [стр.1]: https://auto.bazos.cz/?hledat=Toyota+Yaris
-[20:31:17 +14s]   карточек: 40, подходит по цене: 25, новых: 6
-[20:31:17 +14s]   × NOVÉ zimní komplety YARIS s pneu FALKEN 185/65 R15: отдельная деталь в заголовке: «pneu»
-[20:31:17 +14s]   → открываю лот: Prodám Toyota Yaris 1.0i 51KW - KLIMATIZACE (115000 Kč)
-[20:31:21 +18s]   ответила модель: gemini-3.1-flash-lite (deal_score=7)
-[20:31:21 +18s]   Gemini: {"is_target_item": true, "is_broken": false, "is_liquid": true, "detected_make": "Toyota", "detected_model": "Yaris", "detected_year": 2013, "detected_mileage_km": 81478, "detected_engine": "1.0i 51kW", "condition_note": "Good condition, low mileage for age, no rust, valid STK until 11/2028.", "estimated_market_used_czk": 135000, "deal_score": 7, "summary_ru": "Toyota Yaris 2013 года с очень низким пробегом 81 тыс. км и свежим техосмотром. Цена 115 000 Kč привлекательна для перепродажи, так как машина в хорошем состоянии и очень ликвидна на рынке Чехии.", "check_and_bargain": "Проверить сцепление (частая проблема 1.0) и сервисные записи, просить торг до 105-108 тыс. Kč."}
-[20:31:21 +18s]   — не проходит критерии: price_ratio=0.85>0.75
-[20:31:21 +18s]   → открываю лот: Toyota Yaris 1.3 benzin (49000 Kč)
-[20:31:25 +22s]   ответила модель: gemini-3.1-flash-lite (deal_score=8)
-[20:31:25 +22s]   Gemini: {"is_target_item": true, "is_broken": false, "is_liquid": true, "detected_make": "Toyota", "detected_model": "Yaris", "detected_year": 2008, "detected_mileage_km": 78000, "detected_engine": "1.3 benzin 64kW", "condition_note": "Автомобиль из Австрии, заявлен малый пробег 78 тыс. км, требуется постановка на учет (přihlášení).", "estimated_market_used_czk": 85000, "deal_score": 8, "summary_ru": "Toyota Yaris 2008 с очень низким пробегом 78 тыс. км — отличный ликвидный вариант. Цена 49 000 Kč значительно ниже рыночной, что обеспечивает хорошую маржу даже с учетом расходов на регистрацию.", "check_and_bargain": "Проверить аутентичность пробега по австрийским протоколам, осмотреть кузов на скрытую коррозию после Австрии, торговаться на стоимости регистрации и STK."}
-[20:31:25 +22s]   ✅ ВЫГОДНАЯ НАХОДКА — отправляю в Telegram
-[20:31:28 +25s]   → открываю лот: Sprint Filter C-tech karbonove sani Toyota GR Yaris (25000 Kč)
-[20:31:39 +37s]   ответила модель: gemini-3.1-flash-lite (deal_score=0)
-[20:31:39 +37s]   Gemini: {"is_target_item": false, "is_broken": false, "is_liquid": false, "detected_make": "Toyota", "detected_model": "GR Yaris", "detected_year": 0, "detected_mileage_km": 0, "detected_engine": "unknown", "condition_note": "Prodej sportovního karbonového sání, nikoliv automobilu.", "estimated_market_used_czk": 0, "deal_score": 0, "summary_ru": "Это объявление о продаже запчасти (карбоновое впускное устройство) для Toyota GR Yaris, а не автомобиля. Предложение не подходит для перепродажи транспортного средства.", "check_and_bargain": "Товар не является автомобилем, сделка не применима."}
-[20:31:39 +37s]   — не проходит критерии: not_target_item, not_liquid, score=0<7, no_market
-[20:31:39 +37s]   → открываю лот: Toyota Yaris 1.5 VVT-iE (199000 Kč)
-[20:31:43 +40s]   ответила модель: gemini-3.1-flash-lite (deal_score=4)
-[20:31:43 +40s]   Gemini: {"is_target_item": true, "is_broken": false, "is_liquid": true, "detected_make": "Toyota", "detected_model": "Yaris", "detected_year": 2019, "detected_mileage_km": 132523, "detected_engine": "1.5 VVT-iE 82kW", "condition_note": "Хорошее состояние, регулярное обслуживание, импорт из Дании, пройдена новая STK, двухцветный окрас.", "estimated_market_used_czk": 185000, "deal_score": 4, "summary_ru": "Toyota Yaris 2019 года с пробегом 132 тыс. км продается по цене чуть выше рыночной. Автомобиль ликвидный, но при текущей цене 199 000 CZK маржа для перепродажи практически отсутствует.", "check_and_bargain": "Проверить историю обслуживания в Дании (сервисная книжка), состояние тормозов и кузова, торговаться до 170-175 тысяч крон."}
-[20:31:43 +40s]   — не проходит критерии: score=4<7, price_ratio=1.08>0.75, saving=-14000<15000
-[20:31:43 +40s]   → открываю лот: LazerLamps Linear-18 Elite+ (CAN contactless modul) (22000 Kč)
-[20:31:46 +43s]   модель gemini-3.1-flash-lite: HTTP 429 (суточный лимит)
-[20:31:51 +48s]   ответила модель: gemini-3.1-flash-lite-preview (deal_score=0)
-[20:31:51 +48s]   Gemini: {"is_target_item": false, "is_broken": false, "is_liquid": false, "detected_make": "Toyota", "detected_model": "GR Yaris", "detected_year": 0, "detected_mileage_km": 0, "detected_engine": "null", "condition_note": "Продается комплект дополнительной светодиодной оптики (Lazer Lamps), а не автомобиль.", "estimated_market_used_czk": 0, "deal_score": 0, "summary_ru": "Объявление является продажей аксессуара (световой панели) для Toyota GR Yaris, а не самого транспортного средства.", "check_and_bargain": "Предложение не представляет интереса для перепродажи автомобилей."}
-[20:31:51 +48s]   — не проходит критерии: not_target_item, not_liquid, score=0<7, no_market
-[20:31:51 +48s] Категория Bazoš [стр.2]: https://auto.bazos.cz/?hledat=Toyota+Yaris&start=40
-[20:31:53 +51s]   карточек: 40, подходит по цене: 25, новых: 0
-[20:31:53 +51s] Категория Bazoš [стр.1]: https://auto.bazos.cz/?hledat=Toyota+Camry
-[20:31:56 +53s]   карточек: 40, подходит по цене: 10, новых: 0
-[20:31:56 +53s] Категория Bazoš [стр.2]: https://auto.bazos.cz/?hledat=Toyota+Camry&start=40
-[20:31:58 +56s]   карточек: 40, подходит по цене: 10, новых: 0
-[20:31:58 +56s] Категория Bazoš [стр.1]: https://auto.bazos.cz/?hledat=Honda
-[20:32:01 +58s]   карточек: 40, подходит по цене: 23, новых: 0
-[20:32:01 +58s] Категория Bazoš [стр.2]: https://auto.bazos.cz/?hledat=Honda&start=40
-[20:32:04 +61s]   карточек: 40, подходит по цене: 23, новых: 0
-[20:32:04 +61s] Категория Bazoš [стр.1]: https://auto.bazos.cz/?hledat=Honda+Civic
-[20:32:07 +64s]   карточек: 40, подходит по цене: 16, новых: 0
-[20:32:07 +64s] Категория Bazoš [стр.2]: https://auto.bazos.cz/?hledat=Honda+Civic&start=40
-[20:32:10 +67s]   карточек: 40, подходит по цене: 16, новых: 0
-[20:32:10 +67s] Категория Bazoš [стр.1]: https://auto.bazos.cz/?hledat=Honda+Accord
-[20:32:12 +69s]   карточек: 40, подходит по цене: 17, новых: 0
-[20:32:12 +69s] Категория Bazoš [стр.2]: https://auto.bazos.cz/?hledat=Honda+Accord&start=40
-[20:32:15 +72s]   карточек: 40, подходит по цене: 17, новых: 0
-[20:32:15 +72s] Категория Bazoš [стр.1]: https://auto.bazos.cz/?hledat=Volkswagen
-[20:32:17 +75s]   карточек: 40, подходит по цене: 0, новых: 0
-[20:32:17 +75s] Категория Bazoš [стр.2]: https://auto.bazos.cz/?hledat=Volkswagen&start=40
-[20:32:21 +78s]   карточек: 40, подходит по цене: 0, новых: 0
-[20:32:21 +78s] Категория Bazoš [стр.1]: https://auto.bazos.cz/?hledat=VW+Golf
-[20:32:24 +81s]   карточек: 40, подходит по цене: 14, новых: 0
-[20:32:24 +81s] Категория Bazoš [стр.2]: https://auto.bazos.cz/?hledat=VW+Golf&start=40
-[20:32:26 +83s]   карточек: 40, подходит по цене: 14, новых: 0
-[20:32:26 +83s] Категория Bazoš [стр.1]: https://auto.bazos.cz/?hledat=VW+Passat
-[20:32:28 +86s]   карточек: 40, подходит по цене: 2, новых: 0
-[20:32:28 +86s] Категория Bazoš [стр.2]: https://auto.bazos.cz/?hledat=VW+Passat&start=40
-[20:32:30 +88s]   карточек: 40, подходит по цене: 2, новых: 0
-[20:32:30 +88s] Категория Bazoš [стр.1]: https://auto.bazos.cz/?hledat=BMW
-[20:32:34 +91s]   карточек: 40, подходит по цене: 9, новых: 0
-[20:32:34 +91s] Категория Bazoš [стр.2]: https://auto.bazos.cz/?hledat=BMW&start=40
-[20:32:36 +93s]   карточек: 40, подходит по цене: 9, новых: 0
-[20:32:36 +93s] Категория Bazoš [стр.1]: https://auto.bazos.cz/?hledat=Audi
-[20:32:38 +96s]   карточек: 40, подходит по цене: 6, новых: 0
-[20:32:38 +96s] Категория Bazoš [стр.2]: https://auto.bazos.cz/?hledat=Audi&start=40
-[20:32:41 +98s]   карточек: 40, подходит по цене: 6, новых: 0
-[20:32:41 +98s] Категория Bazoš [стр.1]: https://auto.bazos.cz/?hledat=Mercedes
-[20:32:43 +101s]   карточек: 40, подходит по цене: 6, новых: 0
-[20:32:43 +101s] Категория Bazoš [стр.2]: https://auto.bazos.cz/?hledat=Mercedes&start=40
-[20:32:46 +104s]   карточек: 40, подходит по цене: 6, новых: 0
-[20:32:46 +104s] Категория Bazoš [стр.1]: https://auto.bazos.cz/?hledat=Ford
-[20:32:49 +106s]   карточек: 40, подходит по цене: 14, новых: 0
-[20:32:49 +106s] Категория Bazoš [стр.2]: https://auto.bazos.cz/?hledat=Ford&start=40
-[20:32:52 +109s]   карточек: 40, подходит по цене: 14, новых: 0
-[20:32:52 +109s] Категория Bazoš [стр.1]: https://auto.bazos.cz/?hledat=Ford+Focus
-[20:32:55 +112s]   карточек: 40, подходит по цене: 27, новых: 0
-[20:32:55 +112s] Категория Bazoš [стр.2]: https://auto.bazos.cz/?hledat=Ford+Focus&start=40
-[20:32:58 +115s]   карточек: 40, подходит по цене: 27, новых: 0
-[20:32:58 +115s] Категория Bazoš [стр.1]: https://auto.bazos.cz/?hledat=Renault
-[20:33:01 +118s]   карточек: 40, подходит по цене: 19, новых: 0
-[20:33:01 +118s] Категория Bazoš [стр.2]: https://auto.bazos.cz/?hledat=Renault&start=40
-[20:33:04 +121s]   карточек: 40, подходит по цене: 19, новых: 0
-[20:33:04 +121s] Категория Bazoš [стр.1]: https://auto.bazos.cz/?hledat=Peugeot
-[20:33:07 +124s]   карточек: 40, подходит по цене: 26, новых: 0
-[20:33:07 +124s] Категория Bazoš [стр.2]: https://auto.bazos.cz/?hledat=Peugeot&start=40
-[20:33:10 +127s]   карточек: 40, подходит по цене: 26, новых: 0
-[20:33:10 +127s] Категория Bazoš [стр.1]: https://auto.bazos.cz/?hledat=Hyundai+i30
-[20:33:12 +129s]   карточек: 40, подходит по цене: 21, новых: 2
-[20:33:12 +129s]   → открываю лот: Kia Ceed 1,6 CVVT benzín. STK do5/2028 (47000 Kč)
-[20:33:15 +133s]   ответила модель: gemini-3.1-flash-lite-preview (deal_score=8)
-[20:33:15 +133s]   Gemini: {"is_target_item": true, "is_broken": false, "is_liquid": true, "detected_make": "Kia", "detected_model": "Ceed", "detected_year": 2012, "detected_mileage_km": 284000, "detected_engine": "1.6 CVVT", "condition_note": "High mileage but maintained with history; cosmetic damage on rear door; good STK status.", "estimated_market_used_czk": 65000, "deal_score": 8, "summary_ru": "Kia Ceed 2012 года с пробегом 284 тыс. км. Автомобиль в рабочем состоянии с длинным STK, цена значительно ниже рынка, что оставляет хорошую маржу для перепродажи.", "check_and_bargain": "Проверить цепь ГРМ и наличие коррозии на порогах; с учетом мелких косметических дефектов просить скидку до 40-42 тыс. крон."}
-[20:33:15 +133s]   ✅ ВЫГОДНАЯ НАХОДКА — отправляю в Telegram
-[20:33:18 +135s]   → открываю лот: Hyundai i30 Rok2015 (120000 Kč)
-[20:33:21 +138s]   модель gemini-3.1-flash-lite-preview: HTTP 429 (суточный лимит)
-[20:33:32 +150s]   ответила модель: gemini-3.5-flash-lite (deal_score=7)
-[20:33:32 +150s]   Gemini: {"is_target_item": true, "is_broken": false, "is_liquid": true, "detected_make": "Hyundai", "detected_model": "i30", "detected_year": 2015, "detected_mileage_km": 202000, "detected_engine": "1.6 CRDi", "condition_note": "Авто на ходу, в хорошей комплектации, пробег выше среднего, требует проверки состояния дизельной топливной системы и сцепления.", "estimated_market_used_czk": 170000, "deal_score": 7, "summary_ru": "Hyundai i30 2015 года с дизелем 1.6 CRDi и пробегом 202 тыс. км продается ниже рыночной медианы благодаря пробегу. Цена в 120 000 Kč оставляет хороший запас для быстрой перепродажи.", "check_and_bargain": "Проверить турбину, форсунки, сажевый фильтр и историю сервиса; пробовать скинуть еще 5-10 тысяч на мелкие расходники."}
-[20:33:32 +150s]   ✅ ВЫГОДНАЯ НАХОДКА — отправляю в Telegram
-[20:33:35 +152s] Категория Bazoš [стр.2]: https://auto.bazos.cz/?hledat=Hyundai+i30&start=40
-[20:33:38 +156s]   карточек: 40, подходит по цене: 21, новых: 0
-[20:33:38 +156s] Категория Bazoš [стр.1]: https://auto.bazos.cz/?hledat=Kia+Ceed
-[20:33:41 +158s]   карточек: 40, подходит по цене: 10, новых: 0
-[20:33:41 +158s] Категория Bazoš [стр.2]: https://auto.bazos.cz/?hledat=Kia+Ceed&start=40
-[20:33:44 +161s]   карточек: 40, подходит по цене: 10, новых: 0
-[20:33:44 +161s] Категория Bazoš [стр.1]: https://auto.bazos.cz/
-[20:33:47 +164s]   карточек: 40, подходит по цене: 6, новых: 0
-[20:33:47 +164s] Категория Bazoš [стр.2]: https://auto.bazos.cz/40/
-[20:33:49 +167s]   карточек: 40, подходит по цене: 6, новых: 0
-[20:33:49 +167s] Категория Bazoš [стр.1]: https://auto.bazos.cz/?hledat=%C5%A0koda+Octavia
-[20:33:52 +169s]   карточек: 40, подходит по цене: 3, новых: 0
-[20:33:52 +169s] Категория Bazoš [стр.2]: https://auto.bazos.cz/?hledat=%C5%A0koda+Octavia&start=40
-[20:33:54 +171s]   карточек: 40, подходит по цене: 3, новых: 0
-[20:33:54 +171s] Категория Bazoš [стр.1]: https://auto.bazos.cz/?hledat=Octavia+1.9
-[20:33:57 +175s]   карточек: 40, подходит по цене: 33, новых: 0
-[20:33:57 +175s] Категория Bazoš [стр.2]: https://auto.bazos.cz/?hledat=Octavia+1.9&start=40
-[20:34:00 +177s]   карточек: 40, подходит по цене: 33, новых: 0
-[20:34:00 +177s] Категория Bazoš [стр.1]: https://auto.bazos.cz/?hledat=Octavia+1.6+MPI
-[20:34:03 +180s]   карточек: 40, подходит по цене: 27, новых: 0
-[20:34:03 +180s] Категория Bazoš [стр.2]: https://auto.bazos.cz/?hledat=Octavia+1.6+MPI&start=40
-[20:34:05 +182s]   карточек: 40, подходит по цене: 27, новых: 0
-[20:34:05 +182s] Категория Bazoš [стр.1]: https://auto.bazos.cz/?hledat=%C5%A0koda+Fabia
-[20:34:07 +184s]   карточек: 40, подходит по цене: 25, новых: 0
-[20:34:07 +184s] Категория Bazoš [стр.2]: https://auto.bazos.cz/?hledat=%C5%A0koda+Fabia&start=40
-[20:34:10 +187s]   карточек: 40, подходит по цене: 25, новых: 0
-[20:34:10 +187s] Категория Bazoš [стр.1]: https://auto.bazos.cz/?hledat=%C5%A0koda+Superb
-[20:34:12 +189s]   карточек: 40, подходит по цене: 1, новых: 0
-[20:34:12 +189s] Категория Bazoš [стр.2]: https://auto.bazos.cz/?hledat=%C5%A0koda+Superb&start=40
-[20:34:15 +192s]   карточек: 40, подходит по цене: 1, новых: 0
-[20:34:15 +192s] Категория Bazoš [стр.1]: https://auto.bazos.cz/?hledat=Toyota
-[20:34:18 +195s]   карточек: 40, подходит по цене: 13, новых: 0
-[20:34:18 +195s] Категория Bazoš [стр.2]: https://auto.bazos.cz/?hledat=Toyota&start=40
-[20:34:21 +198s]   карточек: 40, подходит по цене: 13, новых: 0
-[20:34:21 +198s] Категория Bazoš [стр.1]: https://auto.bazos.cz/?hledat=Toyota+Corolla
-[20:34:24 +201s]   карточек: 40, подходит по цене: 23, новых: 0
-[20:34:24 +201s] Категория Bazoš [стр.2]: https://auto.bazos.cz/?hledat=Toyota+Corolla&start=40
-[20:34:27 +204s]   карточек: 40, подходит по цене: 23, новых: 0
-[20:34:29 +206s]   Sbazar [phrase=Peugeot]: 4 лотов, новых: 0
-[20:34:30 +207s]   Sbazar [phrase=Hyundai i30]: 5 лотов, новых: 0
-[20:34:31 +208s]   Sbazar [phrase=Kia Ceed]: 6 лотов, новых: 0
-[20:34:32 +209s]   Sbazar [phrase=Škoda Octavia]: 4 лотов, новых: 0
-[20:34:33 +210s]   Sbazar [phrase=Octavia 1.9]: 17 лотов, новых: 0
-[20:34:34 +211s]   Sbazar [phrase=Octavia 1.6 MPI]: 20 лотов, новых: 0
-[20:34:35 +212s]   Sbazar [phrase=Škoda Fabia]: 8 лотов, новых: 0
-[20:34:36 +214s]   Sbazar [phrase=Škoda Superb]: 2 лотов, новых: 0
-[20:34:37 +215s]   Sbazar [phrase=Toyota]: 6 лотов, новых: 0
-[20:34:38 +216s]   Sbazar [phrase=Toyota Corolla]: 9 лотов, новых: 0
-[20:34:39 +217s]   Sbazar [phrase=Toyota Auris]: 9 лотов, новых: 0
-[20:34:40 +218s]   Sbazar [phrase=Toyota Avensis]: 11 лотов, новых: 0
-[20:34:42 +219s]   Sbazar [phrase=Toyota Yaris]: 8 лотов, новых: 0
-[20:34:43 +220s]   Sbazar [phrase=Toyota Camry]: 4 лотов, новых: 0
-[20:34:44 +221s]   Sbazar [phrase=Honda]: 6 лотов, новых: 0
-[20:34:45 +222s]   Sbazar [phrase=Honda Civic]: 4 лотов, новых: 0
-[20:34:46 +223s]   Sbazar [phrase=Honda Accord]: 5 лотов, новых: 0
-[20:34:47 +224s]   Sbazar [phrase=Volkswagen]: 2 лотов, новых: 2
-[20:34:49 +226s]   → открываю лот: 5x112 r19 originál Volkswagen (12990 Kč)
-[20:35:00 +237s]   ответила модель: gemini-3.5-flash-lite (deal_score=1)
-[20:35:00 +237s]   Gemini: {"is_target_item": false, "is_broken": false, "is_liquid": false, "detected_make": "Volkswagen", "detected_model": "R19", "detected_year": 0, "detected_mileage_km": 0, "detected_engine": "", "condition_note": "Продаются только колесные диски R19 5x112, а не автомобиль.", "estimated_market_used_czk": 0, "deal_score": 1, "summary_ru": "В объявлении продаются оригинальные легкосплавные диски Volkswagen R19, а не автомобиль. Покупка машины невозможна.", "check_and_bargain": "Не имеет отношения к покупке автомобилей."}
-[20:35:00 +237s]   — не проходит критерии: not_target_item, not_liquid, score=1<7, no_market
-[20:35:01 +238s]   → открываю лот: Volkswagen golf mk2 1.3cl 1989 (50000 Kč)
-[20:35:10 +247s]   ответила модель: gemini-3.5-flash-lite (deal_score=6)
-[20:35:10 +247s]   Gemini: {"is_target_item": true, "is_broken": false, "is_liquid": true, "detected_make": "Volkswagen", "detected_model": "Golf", "detected_year": 1989, "detected_mileage_km": 0, "detected_engine": "1.3", "condition_note": "Klasický VW Golf Mk2 1.3CL, youngtimer s rostoucí hodnotou. Text inzerátu obsahuje chybovou hlášku překladače/Cloudflare, takže detailní stav a kilometry nejsou z textu zřejmé.", "estimated_market_used_czk": 70000, "deal_score": 6, "summary_ru": "Volkswagen Golf Mk2 1989 года с мотором 1.3CL за 50 000 крон. Описание заблокировано системной ошибкой сайта, поэтому состояние и пробег требуют уточнения по телефону.", "check_and_bargain": "Проверить наличие документов, состояние кузова на предмет коррозии и работу двигателя; торг на месте до 45 000 крон."}
-[20:35:10 +247s]   — не проходит критерии: score=6<7
-[20:35:11 +248s]   Sbazar [phrase=VW Golf]: 4 лотов, новых: 0
-[20:35:12 +249s]   Sbazar [phrase=VW Passat]: 2 лотов, новых: 0
-[20:35:13 +250s]   Sbazar [phrase=BMW]: 0 лотов, новых: 0
-[20:35:14 +251s]   Sbazar [phrase=Audi]: 1 лотов, новых: 0
-[20:35:15 +252s]   Sbazar [phrase=Mercedes]: 2 лотов, новых: 0
-[20:35:16 +254s]   Sbazar [phrase=Ford]: 3 лотов, новых: 0
-[20:35:17 +255s]   Sbazar [phrase=Ford Focus]: 4 лотов, новых: 0
-[20:35:18 +256s]   Sbazar [phrase=Renault]: 6 лотов, новых: 0
-[20:35:18 +256s] Сводка: карточек=2940, не по цене=1958, новых=10, дублей=0, стоп-фильтр=1, пустых=0, выше медианы=0, Gemini=9 (ok=9), TG=3
-[20:35:18 +256s] Проход завершён за 256 с
+[20:45:50 +0s] Старт авто-монитора. База: /home/runner/work/car-monitor-bot/car-monitor-bot/cars_seen.db
+[20:45:50 +0s] Модели Gemini (доступные ключу): gemini-3.1-flash-lite, gemini-3.1-flash-lite-preview, gemini-3.5-flash-lite, gemini-3-flash-preview, gemini-flash-latest, gemini-2.5-flash-lite, gemini-2.5-flash
+[20:45:50 +0s] Категория Bazoš [стр.1]: https://auto.bazos.cz/?hledat=Toyota+Auris
+[20:45:53 +3s]   карточек: 40, подходит по цене: 20, новых: 1
+[20:45:53 +3s]   → открываю лот: Toyota Auris 1.6, 2009, 194 tis. km, 1. majitel, ČR (89000 Kč)
+[20:45:58 +8s]   ответила модель: gemini-3.1-flash-lite (deal_score=7)
+[20:45:58 +8s]   Gemini: {"is_target_item": true, "is_broken": false, "is_liquid": true, "detected_make": "Toyota", "detected_model": "Auris", "detected_year": 2009, "detected_mileage_km": 194000, "detected_engine": "1.6 benzín, 97 kW", "condition_note": "Хорошее состояние, один владелец, своевременное обслуживание, наличие сервисной книжки, действующий STK до 10/2027.", "estimated_market_used_czk": 115000, "deal_score": 7, "summary_ru": "Toyota Auris от первого владельца — это ликвидный вариант с прозрачной историей и надежным атмосферным мотором. Цена 89 000 Kč значительно ниже рыночной, что позволяет получить хорошую маржу при перепродаже.", "check_and_bargain": "Проверить реальное состояние кузова (косметика), наличие сервисных записей и отсутствие посторонних звуков в двигателе; торг на химчистку и мелкие косметические дефекты."}
+[20:45:58 +8s]   — не проходит критерии: price_ratio=0.77>0.75
+[20:45:58 +8s] Категория Bazoš [стр.2]: https://auto.bazos.cz/?hledat=Toyota+Auris&start=40
+[20:46:01 +11s]   карточек: 40, подходит по цене: 20, новых: 0
+[20:46:01 +11s] Категория Bazoš [стр.1]: https://auto.bazos.cz/?hledat=Toyota+Avensis
+[20:46:03 +13s]   карточек: 40, подходит по цене: 21, новых: 1
+[20:46:03 +13s]   → открываю лот: Toyota Avensis 2.0 4D NAFTA 223 000KM BEZ KOROZE TAŽNÉ ČR (89900 Kč)
+[20:46:08 +18s]   ответила модель: gemini-3.1-flash-lite (deal_score=7)
+[20:46:08 +18s]   Gemini: {"is_target_item": true, "is_broken": false, "is_liquid": true, "detected_make": "Toyota", "detected_model": "Avensis", "detected_year": 2010, "detected_mileage_km": 223000, "detected_engine": "2.0 D-4D 93 kW", "condition_note": "Хорошее состояние, без коррозии, чешское происхождение, свежее обслуживание.", "estimated_market_used_czk": 105000, "deal_score": 7, "summary_ru": "Toyota Avensis 2010 года с чешской историей и пробегом 223 000 км по цене ниже рынка на 15%. Автомобиль выглядит ликвидным и технически ухоженным вариантом для перепродажи.", "check_and_bargain": "Проверить состояние DPF фильтра и форсунок, аргументировать торг до 80 000 Kč из-за предстоящего обслуживания."}
+[20:46:08 +18s]   — не проходит критерии: price_ratio=0.86>0.75
+[20:46:08 +18s] Категория Bazoš [стр.2]: https://auto.bazos.cz/?hledat=Toyota+Avensis&start=40
+[20:46:11 +21s]   карточек: 40, подходит по цене: 21, новых: 0
+[20:46:11 +21s] Категория Bazoš [стр.1]: https://auto.bazos.cz/?hledat=Toyota+Yaris
+[20:46:14 +24s]   карточек: 40, подходит по цене: 25, новых: 1
+[20:46:14 +24s]   → открываю лот: Hyundai i20 1.3 BENZIN 125 000KM KLIMATIZACE BEZ KOROZE (64900 Kč)
+[20:46:16 +26s]   модель gemini-3.1-flash-lite: HTTP 429 (суточный лимит)
+[20:46:20 +30s]   модель gemini-3.1-flash-lite-preview: HTTP 429 (суточный лимит)
+[20:46:25 +35s]   ответила модель: gemini-3.5-flash-lite (deal_score=7)
+[20:46:25 +35s]   Gemini: {"is_target_item": true, "is_broken": false, "is_liquid": true, "detected_make": "Hyundai", "detected_model": "i20", "detected_year": 2011, "detected_mileage_km": 125000, "detected_engine": "1.3 benzin 57kW", "condition_note": "Bez koroze, pouze drobná kosmetika, platná STK do 11/2027, druhý majitel.", "estimated_market_used_czk": 85000, "deal_score": 7, "summary_ru": "Hyundai i20 2011 с пробегом 125 000 км в хорошем состоянии без коррозии и с чешским происхождением. Цена 64 900 крон при рынке около 85 000 крон дает отличную маржу для быстрой перепродажи.", "check_and_bargain": "Проверить подвеску и работу двигателя, торговаться чисто символически на оформление из-за хорошей цены."}
+[20:46:25 +35s]   — не проходит критерии: price_ratio=0.76>0.75
+[20:46:25 +35s] Категория Bazoš [стр.2]: https://auto.bazos.cz/?hledat=Toyota+Yaris&start=40
+[20:46:27 +37s]   карточек: 40, подходит по цене: 25, новых: 0
+[20:46:27 +37s] Категория Bazoš [стр.1]: https://auto.bazos.cz/?hledat=Toyota+Camry
+[20:46:30 +40s]   карточек: 40, подходит по цене: 10, новых: 0
+[20:46:30 +40s] Категория Bazoš [стр.2]: https://auto.bazos.cz/?hledat=Toyota+Camry&start=40
+[20:46:33 +43s]   карточек: 40, подходит по цене: 10, новых: 0
+[20:46:33 +43s] Категория Bazoš [стр.1]: https://auto.bazos.cz/?hledat=Honda
+[20:46:36 +46s]   карточек: 40, подходит по цене: 23, новых: 0
+[20:46:36 +46s] Категория Bazoš [стр.2]: https://auto.bazos.cz/?hledat=Honda&start=40
+[20:46:39 +49s]   карточек: 40, подходит по цене: 23, новых: 0
+[20:46:39 +49s] Категория Bazoš [стр.1]: https://auto.bazos.cz/?hledat=Honda+Civic
+[20:46:41 +51s]   карточек: 40, подходит по цене: 16, новых: 0
+[20:46:41 +51s] Категория Bazoš [стр.2]: https://auto.bazos.cz/?hledat=Honda+Civic&start=40
+[20:46:44 +54s]   карточек: 40, подходит по цене: 16, новых: 0
+[20:46:44 +54s] Категория Bazoš [стр.1]: https://auto.bazos.cz/?hledat=Honda+Accord
+[20:46:47 +57s]   карточек: 40, подходит по цене: 17, новых: 0
+[20:46:47 +57s] Категория Bazoš [стр.2]: https://auto.bazos.cz/?hledat=Honda+Accord&start=40
+[20:46:49 +59s]   карточек: 40, подходит по цене: 17, новых: 0
+[20:46:49 +59s] Категория Bazoš [стр.1]: https://auto.bazos.cz/?hledat=Volkswagen
+[20:46:52 +62s]   карточек: 40, подходит по цене: 0, новых: 0
+[20:46:52 +62s] Категория Bazoš [стр.2]: https://auto.bazos.cz/?hledat=Volkswagen&start=40
+[20:46:54 +64s]   карточек: 40, подходит по цене: 0, новых: 0
+[20:46:54 +64s] Категория Bazoš [стр.1]: https://auto.bazos.cz/?hledat=VW+Golf
+[20:46:57 +67s]   карточек: 40, подходит по цене: 14, новых: 0
+[20:46:57 +67s] Категория Bazoš [стр.2]: https://auto.bazos.cz/?hledat=VW+Golf&start=40
+[20:46:58 +68s]   карточек: 40, подходит по цене: 14, новых: 0
+[20:46:58 +68s] Категория Bazoš [стр.1]: https://auto.bazos.cz/?hledat=VW+Passat
+[20:47:01 +71s]   карточек: 40, подходит по цене: 2, новых: 0
+[20:47:01 +71s] Категория Bazoš [стр.2]: https://auto.bazos.cz/?hledat=VW+Passat&start=40
+[20:47:03 +73s]   карточек: 40, подходит по цене: 2, новых: 0
+[20:47:03 +73s] Категория Bazoš [стр.1]: https://auto.bazos.cz/?hledat=BMW
+[20:47:06 +76s]   карточек: 40, подходит по цене: 9, новых: 0
+[20:47:06 +76s] Категория Bazoš [стр.2]: https://auto.bazos.cz/?hledat=BMW&start=40
+[20:47:08 +78s]   карточек: 40, подходит по цене: 9, новых: 0
+[20:47:08 +78s] Категория Bazoš [стр.1]: https://auto.bazos.cz/?hledat=Audi
+[20:47:11 +81s]   карточек: 40, подходит по цене: 6, новых: 0
+[20:47:11 +81s] Категория Bazoš [стр.2]: https://auto.bazos.cz/?hledat=Audi&start=40
+[20:47:14 +84s]   карточек: 40, подходит по цене: 6, новых: 0
+[20:47:14 +84s] Категория Bazoš [стр.1]: https://auto.bazos.cz/?hledat=Mercedes
+[20:47:16 +86s]   карточек: 40, подходит по цене: 6, новых: 0
+[20:47:16 +86s] Категория Bazoš [стр.2]: https://auto.bazos.cz/?hledat=Mercedes&start=40
+[20:47:18 +88s]   карточек: 40, подходит по цене: 6, новых: 0
+[20:47:18 +88s] Категория Bazoš [стр.1]: https://auto.bazos.cz/?hledat=Ford
+[20:47:21 +91s]   карточек: 40, подходит по цене: 14, новых: 0
+[20:47:21 +91s] Категория Bazoš [стр.2]: https://auto.bazos.cz/?hledat=Ford&start=40
+[20:47:24 +94s]   карточек: 40, подходит по цене: 14, новых: 0
+[20:47:24 +94s] Категория Bazoš [стр.1]: https://auto.bazos.cz/?hledat=Ford+Focus
+[20:47:26 +96s]   карточек: 40, подходит по цене: 27, новых: 0
+[20:47:26 +96s] Категория Bazoš [стр.2]: https://auto.bazos.cz/?hledat=Ford+Focus&start=40
+[20:47:29 +99s]   карточек: 40, подходит по цене: 27, новых: 0
+[20:47:29 +99s] Категория Bazoš [стр.1]: https://auto.bazos.cz/?hledat=Renault
+[20:47:32 +102s]   карточек: 40, подходит по цене: 19, новых: 0
+[20:47:32 +102s] Категория Bazoš [стр.2]: https://auto.bazos.cz/?hledat=Renault&start=40
+[20:47:35 +105s]   карточек: 40, подходит по цене: 19, новых: 0
+[20:47:35 +105s] Категория Bazoš [стр.1]: https://auto.bazos.cz/?hledat=Peugeot
+[20:47:38 +108s]   карточек: 40, подходит по цене: 26, новых: 0
+[20:47:38 +108s] Категория Bazoš [стр.2]: https://auto.bazos.cz/?hledat=Peugeot&start=40
+[20:47:40 +110s]   карточек: 40, подходит по цене: 26, новых: 0
+[20:47:40 +110s] Категория Bazoš [стр.1]: https://auto.bazos.cz/?hledat=Hyundai+i30
+[20:47:43 +113s]   карточек: 40, подходит по цене: 21, новых: 0
+[20:47:43 +113s] Категория Bazoš [стр.2]: https://auto.bazos.cz/?hledat=Hyundai+i30&start=40
+[20:47:45 +115s]   карточек: 40, подходит по цене: 21, новых: 0
+[20:47:45 +115s] Категория Bazoš [стр.1]: https://auto.bazos.cz/?hledat=Kia+Ceed
+[20:47:48 +118s]   карточек: 40, подходит по цене: 10, новых: 0
+[20:47:48 +118s] Категория Bazoš [стр.2]: https://auto.bazos.cz/?hledat=Kia+Ceed&start=40
+[20:47:50 +120s]   карточек: 40, подходит по цене: 10, новых: 0
+[20:47:50 +120s] Категория Bazoš [стр.1]: https://auto.bazos.cz/
+[20:47:52 +122s]   карточек: 40, подходит по цене: 6, новых: 0
+[20:47:52 +122s] Категория Bazoš [стр.2]: https://auto.bazos.cz/40/
+[20:47:55 +125s]   карточек: 40, подходит по цене: 6, новых: 0
+[20:47:55 +125s] Категория Bazoš [стр.1]: https://auto.bazos.cz/?hledat=%C5%A0koda+Octavia
+[20:47:58 +128s]   карточек: 40, подходит по цене: 3, новых: 0
+[20:47:58 +128s] Категория Bazoš [стр.2]: https://auto.bazos.cz/?hledat=%C5%A0koda+Octavia&start=40
+[20:48:00 +130s]   карточек: 40, подходит по цене: 3, новых: 0
+[20:48:00 +130s] Категория Bazoš [стр.1]: https://auto.bazos.cz/?hledat=Octavia+1.9
+[20:48:04 +134s]   карточек: 40, подходит по цене: 33, новых: 0
+[20:48:04 +134s] Категория Bazoš [стр.2]: https://auto.bazos.cz/?hledat=Octavia+1.9&start=40
+[20:48:06 +136s]   карточек: 40, подходит по цене: 33, новых: 0
+[20:48:06 +136s] Категория Bazoš [стр.1]: https://auto.bazos.cz/?hledat=Octavia+1.6+MPI
+[20:48:08 +138s]   карточек: 40, подходит по цене: 27, новых: 0
+[20:48:08 +138s] Категория Bazoš [стр.2]: https://auto.bazos.cz/?hledat=Octavia+1.6+MPI&start=40
+[20:48:11 +141s]   карточек: 40, подходит по цене: 27, новых: 0
+[20:48:11 +141s] Категория Bazoš [стр.1]: https://auto.bazos.cz/?hledat=%C5%A0koda+Fabia
+[20:48:13 +143s]   карточек: 40, подходит по цене: 25, новых: 0
+[20:48:13 +143s] Категория Bazoš [стр.2]: https://auto.bazos.cz/?hledat=%C5%A0koda+Fabia&start=40
+[20:48:16 +146s]   карточек: 40, подходит по цене: 25, новых: 0
+[20:48:16 +146s] Категория Bazoš [стр.1]: https://auto.bazos.cz/?hledat=%C5%A0koda+Superb
+[20:48:18 +148s]   карточек: 40, подходит по цене: 1, новых: 0
+[20:48:18 +148s] Категория Bazoš [стр.2]: https://auto.bazos.cz/?hledat=%C5%A0koda+Superb&start=40
+[20:48:20 +150s]   карточек: 40, подходит по цене: 1, новых: 0
+[20:48:20 +150s] Категория Bazoš [стр.1]: https://auto.bazos.cz/?hledat=Toyota
+[20:48:22 +152s]   карточек: 40, подходит по цене: 14, новых: 0
+[20:48:22 +152s] Категория Bazoš [стр.2]: https://auto.bazos.cz/?hledat=Toyota&start=40
+[20:48:25 +155s]   карточек: 40, подходит по цене: 14, новых: 0
+[20:48:25 +155s] Категория Bazoš [стр.1]: https://auto.bazos.cz/?hledat=Toyota+Corolla
+[20:48:28 +158s]   карточек: 40, подходит по цене: 23, новых: 0
+[20:48:28 +158s] Категория Bazoš [стр.2]: https://auto.bazos.cz/?hledat=Toyota+Corolla&start=40
+[20:48:31 +161s]   карточек: 40, подходит по цене: 23, новых: 0
+[20:48:32 +162s]   Sbazar [phrase=Peugeot]: 4 лотов, новых: 0
+[20:48:33 +163s]   Sbazar [phrase=Hyundai i30]: 5 лотов, новых: 0
+[20:48:34 +164s]   Sbazar [phrase=Kia Ceed]: 7 лотов, новых: 1
+[20:48:34 +164s]   → открываю лот: Kia Cee´d (2009) 1.4, benzín (49000 Kč)
+[20:48:39 +169s]   модель gemini-3.5-flash-lite: HTTP 503
+[20:48:52 +182s]   ответила модель: gemini-3-flash-preview (deal_score=4)
+[20:48:52 +182s]   Gemini: {"is_target_item": true, "is_broken": false, "is_liquid": true, "detected_make": "Kia", "detected_model": "Cee'd", "detected_year": 2009, "detected_mileage_km": 0, "detected_engine": "1.4 benzín", "condition_note": "Описание отсутствует из-за технической ошибки загрузки страницы (CMP error), состояние и пробег не определены.", "estimated_market_used_czk": 65000, "deal_score": 4, "summary_ru": "Kia Cee'd 2009 года с простым мотором 1.4. Данных о пробеге нет, а цена 49 000 Kč оставляет мало места для маневра перекупщику с учетом дороги.", "check_and_bargain": "Уточнить пробег и наличие сервисной книжки по телефону, при осмотре искать ржавчину на порогах, торг до 40 000 Kč."}
+[20:48:52 +182s]   — не проходит критерии: score=4<7, price_ratio=0.75>0.75
+[20:48:53 +183s]   Sbazar [phrase=Škoda Octavia]: 8 лотов, новых: 0
+[20:48:54 +184s]   Sbazar [phrase=Octavia 1.9]: 18 лотов, новых: 0
+[20:48:55 +185s]   Sbazar [phrase=Octavia 1.6 MPI]: 20 лотов, новых: 0
+[20:48:56 +186s]   Sbazar [phrase=Škoda Fabia]: 8 лотов, новых: 0
+[20:48:58 +188s]   Sbazar [phrase=Škoda Superb]: 2 лотов, новых: 0
+[20:48:58 +188s]   Sbazar [phrase=Toyota]: 6 лотов, новых: 0
+[20:49:00 +190s]   Sbazar [phrase=Toyota Corolla]: 9 лотов, новых: 0
+[20:49:01 +191s]   Sbazar [phrase=Toyota Auris]: 8 лотов, новых: 0
+[20:49:01 +191s]   Sbazar [phrase=Toyota Avensis]: 11 лотов, новых: 0
+[20:49:03 +193s]   Sbazar [phrase=Toyota Yaris]: 8 лотов, новых: 0
+[20:49:04 +194s]   Sbazar [phrase=Toyota Camry]: 4 лотов, новых: 0
+[20:49:05 +195s]   Sbazar [phrase=Honda]: 6 лотов, новых: 0
+[20:49:06 +196s]   Sbazar [phrase=Honda Civic]: 4 лотов, новых: 0
+[20:49:07 +197s]   Sbazar [phrase=Honda Accord]: 5 лотов, новых: 0
+[20:49:08 +198s]   Sbazar [phrase=Volkswagen]: 3 лотов, новых: 1
+[20:49:08 +198s]   × Letní kola Volkswagen Tiguan Kodiaq Tarraco Q3 17": отдельная деталь в заголовке: «kola»
+[20:49:09 +199s]   Sbazar [phrase=VW Golf]: 4 лотов, новых: 0
+[20:49:10 +200s]   Sbazar [phrase=VW Passat]: 2 лотов, новых: 0
+[20:49:11 +201s]   Sbazar [phrase=BMW]: 0 лотов, новых: 0
+[20:49:11 +201s]   Sbazar [phrase=Audi]: 3 лотов, новых: 0
+[20:49:13 +203s]   Sbazar [phrase=Mercedes]: 3 лотов, новых: 1
+[20:49:13 +203s]   → открываю лот: Mercedes-Benz Třídy C 3,0 300 sedan (199000 Kč)
+[20:49:20 +210s]   ответила модель: gemini-3.5-flash-lite (deal_score=1)
+[20:49:20 +210s]   Gemini: {"is_target_item": false, "is_broken": true, "is_liquid": false, "detected_make": "Mercedes-Benz", "detected_model": "C-Class", "detected_year": 0, "detected_mileage_km": 0, "detected_engine": "3.0", "condition_note": "В тексте объявления содержатся только технические ошибки загрузки страницы (CMP Seznam, блокировка расширений/VPN), информация об автомобиле отсутствует.", "estimated_market_used_czk": 180000, "deal_score": 1, "summary_ru": "⚠️ Объявление не содержит информации об автомобиле из-за технической ошибки загрузки страницы (ошибка скрипта Seznam CMP). Покупать кота в мешке нельзя.", "check_and_bargain": "Дождаться корректной загрузки объявления, проверить состояние кузова, двигателя и документов."}
+[20:49:20 +210s]   — не проходит критерии: not_target_item, is_broken=true, not_liquid, score=1<7, price_ratio=1.11>0.75, saving=-19000<15000
+[20:49:21 +211s]   Sbazar [phrase=Ford]: 3 лотов, новых: 0
+[20:49:22 +212s]   Sbazar [phrase=Ford Focus]: 4 лотов, новых: 0
+[20:49:23 +213s]   Sbazar [phrase=Renault]: 7 лотов, новых: 0
+[20:49:23 +213s] Сводка: карточек=2940, не по цене=1942, новых=6, дублей=0, стоп-фильтр=1, пустых=0, выше медианы=0, Gemini=5 (ok=5), TG=0
+[20:49:23 +213s] Проход завершён за 213 с
