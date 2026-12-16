@@ -1,108 +1,45 @@
-[14:39:29 +0s] Старт авто-монитора. База: /home/runner/work/car-monitor-bot/car-monitor-bot/cars_seen.db
-[14:39:29 +0s] Модели Gemini (доступные ключу): gemini-3.1-flash-lite, gemini-3.1-flash-lite-preview, gemini-3.5-flash-lite, gemini-3-flash-preview, gemini-flash-latest, gemini-2.5-flash-lite, gemini-2.5-flash
-[14:39:29 +0s] Категория Bazoš: https://auto.bazos.cz/
-[14:39:33 +3s]   карточек: 40, подходит по цене: 40, новых: 2
-[14:39:33 +3s]   × Volkswagen Passat 2.0TDI DSG 110Kw: не на ходу/битое: «bourané»
-[14:39:33 +3s]   → открываю лот: Mercedes-Benz E200 CDI (239000 Kč)
-[14:39:39 +9s]   ответила модель: gemini-3.1-flash-lite (deal_score=4)
-[14:39:39 +9s]   Gemini: {"is_target_item": true, "is_broken": false, "is_liquid": true, "detected_make": "Mercedes-Benz", "detected_model": "E200 CDI (W212 Facelift)", "detected_year": 2013, "detected_mileage_km": 199995, "detected_engine": "2.1 CDI 100kW", "condition_note": "Хорошее состояние, оригинальная краска, регулярное обслуживание, богатая комплектация для E200.", "estimated_market_used_czk": 220000, "deal_score": 4, "summary_ru": "Рестайлинговый Mercedes-Benz E200 CDI 2013 года с подтвержденным пробегом около 200 тыс. км. Цена продавца 239 000 CZK немного выше рынка для этой версии двигателя, поэтому сделка не является крайне выгодной.", "check_and_bargain": "Проверьте историю сервиса 7G-Tronic и работу форсунок; требуйте скидку до 210 000 CZK из-за слабого мотора 100kW."}
-[14:39:39 +9s]   — не проходит критерии, пропускаю
-[14:39:39 +9s] Категория Bazoš: https://auto.bazos.cz/?hledat=%C5%A0koda+Octavia
-[14:39:42 +12s]   карточек: 40, подходит по цене: 40, новых: 0
-[14:39:42 +12s] Категория Bazoš: https://auto.bazos.cz/?hledat=Toyota
-[14:39:44 +14s]   карточек: 40, подходит по цене: 39, новых: 0
-[14:39:44 +14s] Категория Bazoš: https://auto.bazos.cz/?hledat=Honda
-[14:39:47 +17s]   карточек: 40, подходит по цене: 30, новых: 0
-[14:39:47 +17s] Категория Bazoš: https://auto.bazos.cz/?hledat=Volkswagen
-[14:39:49 +20s]   карточек: 40, подходит по цене: 39, новых: 0
-[14:39:49 +20s] Категория Bazoš: https://auto.bazos.cz/?hledat=BMW
-[14:39:52 +23s]   карточек: 40, подходит по цене: 32, новых: 0
-[14:39:52 +23s] Категория Bazoš: https://auto.bazos.cz/?hledat=Audi
-[14:39:55 +26s]   карточек: 40, подходит по цене: 37, новых: 0
-[14:39:55 +26s] Категория Bazoš: https://auto.bazos.cz/?hledat=Mercedes
-[14:39:58 +28s]   карточек: 40, подходит по цене: 37, новых: 0
-[14:39:58 +28s] Категория Bazoš: https://auto.bazos.cz/?hledat=Ford
-[14:40:01 +31s]   карточек: 40, подходит по цене: 40, новых: 0
-[14:40:01 +31s] Категория Bazoš: https://auto.bazos.cz/?hledat=Renault
-[14:40:04 +34s]   карточек: 40, подходит по цене: 39, новых: 0
-[14:40:04 +34s] Категория Bazoš: https://auto.bazos.cz/?hledat=Peugeot
-[14:40:07 +37s]   карточек: 40, подходит по цене: 37, новых: 0
-[14:40:08 +39s]   Sbazar [phrase=Škoda Octavia]: 4 лотов, новых: 1
-[14:40:09 +40s]   → открываю лот: Škoda Octavia, 1,5 e-TEC mHEV 110kW DSG*Tažné (449990 Kč)
-[14:40:14 +44s]   × Škoda Octavia, 1,5 e-TEC mHEV 110kW DSG*Tažné: выше порога медианы (449990 Kč при медиане 224990 Kč, n=15)
-[14:40:15 +45s]   Sbazar [phrase=Toyota]: 5 лотов, новых: 2
-[14:40:15 +45s]   → открываю лот: Toyota Proace Verso, L2 2,0D 130kW Aut.*Kůže*8 míst (488888 Kč)
-[14:40:19 +50s]   ответила модель: gemini-3.1-flash-lite (deal_score=4)
-[14:40:19 +50s]   Gemini: {"is_target_item": true, "is_broken": false, "is_liquid": true, "detected_make": "Toyota", "detected_model": "Proace Verso", "detected_year": 0, "detected_mileage_km": 0, "detected_engine": "2.0 D 130kW", "condition_note": "Недостаточно данных для определения года и пробега, состояние неизвестно", "estimated_market_used_czk": 450000, "deal_score": 4, "summary_ru": "Toyota Proace Verso в хорошей комплектации, однако отсутствие года и пробега в описании не позволяет считать цену выгодной. В текущих реалиях рынка цена близка к верхней границе, требуется детальная проверка истории обслуживания.", "check_and_bargain": "Проверить историю через Cebia, состояние сажевого фильтра и АКПП; торговаться до 440-450 тыс. Kč."}
-[14:40:19 +50s]   — не проходит критерии, пропускаю
-[14:40:19 +50s]   → открываю лот: Toyota Corolla (60000 Kč)
-[14:40:28 +58s]   ответила модель: gemini-3.1-flash-lite (deal_score=1)
-[14:40:28 +58s]   Gemini: {"is_target_item": true, "is_broken": true, "is_liquid": false, "detected_make": "Toyota", "detected_model": "Corolla", "detected_year": 0, "detected_mileage_km": 0, "detected_engine": "unknown", "condition_note": "Missing critical data in description and extremely low price suggests either a scam, a non-functional vehicle, or missing documents.", "estimated_market_used_czk": 339900, "deal_score": 1, "summary_ru": "⚠️ Возможен скам: Объявление с нереально низкой ценой 60 000 крон и отсутствием описания для модели, чья медиана рынка превышает 330 000 крон. Скорее всего, автомобиль не на ходу, без документов или является мошенничеством.", "check_and_bargain": "Проверьте наличие ТП (TP), VIN-код, состояние двигателя и готовность продавца к личному осмотру; торг неуместен, риск слишком высок."}
-[14:40:28 +58s]   — не проходит критерии, пропускаю
-[14:40:29 +59s]   Sbazar [phrase=Honda]: 3 лотов, новых: 0
-[14:40:30 +60s]   Sbazar [phrase=Volkswagen]: 8 лотов, новых: 8
-[14:40:30 +60s]   → открываю лот: Volkswagen Passat, Alltrack 2.0TDi DSG 4M*Matrix (399990 Kč)
-[14:40:35 +65s]   ответила модель: gemini-3.1-flash-lite (deal_score=3)
-[14:40:35 +65s]   Gemini: {"is_target_item": true, "is_broken": false, "is_liquid": true, "detected_make": "Volkswagen", "detected_model": "Passat Alltrack", "detected_year": 2016, "detected_mileage_km": 210000, "detected_engine": "2.0 TDI", "condition_note": "Unknown, listing lacks details, assuming average market condition for this trim.", "estimated_market_used_czk": 365000, "deal_score": 3, "summary_ru": "Volkswagen Passat Alltrack 2016 года — востребованная, но цена продавца 399 990 Kč завышена относительно рыночной медианы. Отсутствие описания и данных о пробеге делает покупку рискованной без тщательной проверки.", "check_and_bargain": "Проверить историю DSG и муфты Haldex, аргументировать торг отсутствием данных и пробегом до 330 000 Kč."}
-[14:40:35 +65s]   — не проходит критерии, пропускаю
-[14:40:35 +65s]   → открываю лот: Volkswagen Touran, 1.5TSi 110kW DSG! R-line (389900 Kč)
-[14:40:37 +67s]   × Volkswagen Touran, 1.5TSi 110kW DSG! R-line: выше порога медианы (389900 Kč при медиане 237000 Kč, n=7)
-[14:40:37 +67s]   → открываю лот: Volkswagen Touran, 1,2 TSI 136TKM BT 12mZÁRUKA (279555 Kč)
-[14:40:39 +70s]   × Volkswagen Touran, 1,2 TSI 136TKM BT 12mZÁRUKA: выше порога медианы (279555 Kč при медиане 237000 Kč, n=7)
-[14:40:40 +71s]   → открываю лот: Volkswagen T-Cross, People 1.0 TSI 70 kW 5G (529900 Kč)
-[14:40:45 +76s]   ответила модель: gemini-3.1-flash-lite (deal_score=2)
-[14:40:45 +76s]   Gemini: {"is_target_item": true, "is_broken": false, "is_liquid": true, "detected_make": "Volkswagen", "detected_model": "T-Cross", "detected_year": 2021, "detected_mileage_km": 65000, "detected_engine": "1.0 TSI 70 kW", "condition_note": "Unknown, listing lacks details, assuming standard wear for year.", "estimated_market_used_czk": 435000, "deal_score": 2, "summary_ru": "Volkswagen T-Cross 2021 года — типичный городской кроссовер, но цена в 529 900 Kč значительно выше рыночной для этой комплектации. Покупка невыгодна, так как за эти деньги можно найти более свежие варианты или машины классом выше.", "check_and_bargain": "Проверить историю сервиса в базе VW, историю ДТП по Cebia и просить скидку до 430 000 Kč."}
-[14:40:45 +76s]   — не проходит критерии, пропускаю
-[14:40:45 +76s]   → открываю лот: Volkswagen Polo, People 1,0 TSI 85 kW (579900 Kč)
-[14:40:53 +84s]   ответила модель: gemini-3.1-flash-lite (deal_score=3)
-[14:40:53 +84s]   Gemini: {"is_target_item": true, "is_broken": false, "is_liquid": true, "detected_make": "Volkswagen", "detected_model": "Polo", "detected_year": 2023, "detected_mileage_km": 45000, "detected_engine": "1.0 TSI 85 kW", "condition_note": "Автомобиль в комплектации People, состояние по умолчанию оценивается как хорошее при отсутствии описания повреждений.", "estimated_market_used_czk": 490000, "deal_score": 3, "summary_ru": "Volkswagen Polo 1.0 TSI в версии People 2023 года — типичный городской хэтчбек. Цена продавца 579 900 Kč завышена, так как рыночная цена для этой модели составляет около 490 000 Kč.", "check_and_bargain": "Проверить историю сервиса (Digitální servisní knížka) и состояние турбины; торговаться до 480 000 Kč."}
-[14:40:53 +84s]   — не проходит критерии, пропускаю
-[14:40:53 +84s]   → открываю лот: Volkswagen Tiguan, 2,0TDi D.Klima*ACC*Side*Assist (399990 Kč)
-[14:40:57 +88s]   ответила модель: gemini-3.1-flash-lite (deal_score=3)
-[14:40:57 +88s]   Gemini: {"is_target_item": true, "is_broken": false, "is_liquid": true, "detected_make": "Volkswagen", "detected_model": "Tiguan", "detected_year": 2016, "detected_mileage_km": 185000, "detected_engine": "2.0 TDI", "condition_note": "Описание пустое, состояние неизвестно, предполагается средний пробег для года выпуска.", "estimated_market_used_czk": 360000, "deal_score": 3, "summary_ru": "Volkswagen Tiguan с пробегом около 185 тыс. км, цена продавца 399 990 Kč выше рыночной медианы. Предложение невыгодно, так как стоимость выше рыночных аналогов без подтвержденной истории обслуживания.", "check_and_bargain": "Проверить историю через Cebia, состояние DPF и DSG; торговаться до 350 000 Kč из-за отсутствия описания."}
-[14:40:57 +88s]   — не проходит критерии, пропускаю
-[14:40:58 +89s]   → открываю лот: Volkswagen Passat 2,0 TDI,147KW,4X4,DSG,Elegance (399000 Kč)
-[14:41:03 +93s]   ответила модель: gemini-3.1-flash-lite (deal_score=3)
-[14:41:03 +93s]   Gemini: {"is_target_item": true, "is_broken": false, "is_liquid": true, "detected_make": "Volkswagen", "detected_model": "Passat", "detected_year": 2020, "detected_mileage_km": 180000, "detected_engine": "2.0 TDI 147kW", "condition_note": "Автомобиль комплектации Elegance, точный год и пробег не указаны, что требует проверки по VIN.", "estimated_market_used_czk": 365000, "deal_score": 3, "summary_ru": "Volkswagen Passat в топовой комплектации 147kW 4x4. Цена продавца 399 000 Kč находится на верхней границе рынка, покупка не является выгодной без существенного торга.", "check_and_bargain": "Проверить историю DSG и муфту Haldex по VIN, торговаться до 350 000 Kč из-за отсутствия описания."}
-[14:41:03 +93s]   — не проходит критерии, пропускаю
-[14:41:03 +93s]   → открываю лот: Volkswagen Caddy, 2,0TDi 5míst D.Klima*PDC*Temp. (279990 Kč)
-[14:41:08 +99s]   ответила модель: gemini-3.1-flash-lite (deal_score=4)
-[14:41:08 +99s]   Gemini: {"is_target_item": true, "is_broken": false, "is_liquid": true, "detected_make": "Volkswagen", "detected_model": "Caddy", "detected_year": 2016, "detected_mileage_km": 210000, "detected_engine": "2.0 TDI", "condition_note": "Состояние не указано, требует проверки истории пробега и состояния кузова.", "estimated_market_used_czk": 260000, "deal_score": 4, "summary_ru": "Volkswagen Caddy 2.0 TDI 2016 года — надежный коммерческий транспорт, однако текущая цена продавца находится на уровне верхней границы рынка для данного пробега. Потенциал для выгодной покупки низкий без существенного торга.", "check_and_bargain": "Проверить форсунки и состояние кузова на предмет коррозии, торговаться на 20-30 тыс. крон."}
-[14:41:08 +99s]   — не проходит критерии, пропускаю
-[14:41:09 +100s]   Sbazar [phrase=BMW]: 6 лотов, новых: 4
-[14:41:09 +100s]   → открываю лот: BMW Řada 3, 320d xDrive LED*Live Cockpit (399990 Kč)
-[14:41:27 +117s]   модель gemini-3.1-flash-lite: таймаут 15 с
-[14:41:42 +132s]   модель gemini-3.1-flash-lite-preview: таймаут 15 с
-[14:41:53 +143s]   модель gemini-3.5-flash-lite: HTTP 503
-[14:42:00 +150s]   ответила модель: gemini-3-flash-preview (deal_score=5)
-[14:42:00 +150s]   Gemini: {"is_target_item": true, "is_broken": false, "is_liquid": true, "detected_make": "BMW", "detected_model": "Řada 3 (G20) 320d xDrive", "detected_year": 2019, "detected_mileage_km": 195000, "detected_engine": "2.0 Diesel 140kW", "condition_note": "Модель G20 с Live Cockpit и LED-оптикой, комплектация выше базовой, описание отсутствует.", "estimated_market_used_czk": 470000, "deal_score": 5, "summary_ru": "BMW G20 320d с полным приводом и современным салоном; цена на 15% ниже рынка 2026 года, что выглядит как адекватное предложение от перекупщика.", "check_and_bargain": "Проверить состояние раздатки xDrive и пробег по VIN; при отсутствии истории обслуживания сбивать 30 000 Kč."}
-[14:42:00 +150s]   — не проходит критерии, пропускаю
-[14:42:00 +151s]   × Alu kola 5x112,5x120,5x108 - 18", 19",20", 21",22": запчасти/аренда: «alu kola»
-[14:42:00 +151s]   → открываю лот: BMW X5, xDrive30d, M Paket, Vzduch (2050000 Kč)
-[14:42:08 +158s]   ответила модель: gemini-3.1-flash-lite (deal_score=2)
-[14:42:08 +158s]   Gemini: {"is_target_item": true, "is_broken": false, "is_liquid": true, "detected_make": "BMW", "detected_model": "X5", "detected_year": 2023, "detected_mileage_km": 60000, "detected_engine": "30d", "condition_note": "Неизвестно, описание отсутствует. Цена предполагает топовую комплектацию G05 Facelift.", "estimated_market_used_czk": 1850000, "deal_score": 2, "summary_ru": "BMW X5 30d G05 в комплектации M-Paket. Цена продавца 2,05 млн крон выше рыночной для авто с неизвестным пробегом, сделка невыгодна.", "check_and_bargain": "Проверить историю обслуживания в Cebia, состояние пневмоподвески и ЛКП, торг от 200 000 крон."}
-[14:42:08 +158s]   — не проходит критерии, пропускаю
-[14:42:08 +158s]   → открываю лот: BMW Řada 2, 218d GRAND T. tažné ZÁRUKA DPH (349555 Kč)
-[14:42:15 +165s]   ответила модель: gemini-3.1-flash-lite (deal_score=4)
-[14:42:15 +165s]   Gemini: {"is_target_item": true, "is_broken": false, "is_liquid": true, "detected_make": "BMW", "detected_model": "218d Gran Tourer", "detected_year": 2018, "detected_mileage_km": 175000, "detected_engine": "2.0 diesel", "condition_note": "Автомобиль продается дилером с возможностью вычета НДС (DPH), что характерно для корпоративных или лизинговых машин.", "estimated_market_used_czk": 330000, "deal_score": 4, "summary_ru": "BMW 218d Gran Tourer, типичный семейный минивэн. Цена близка к рыночной, особой выгоды для перепродажи нет, так как маржа съедается налогами и комиссиями площадки.", "check_and_bargain": "Проверить историю обслуживания в системе BMW, состояние турбины и EGR; торговаться на 15-20 тысяч крон."}
-[14:42:15 +165s]   — не проходит критерии, пропускаю
-[14:42:16 +166s]   Sbazar [phrase=Audi]: 5 лотов, новых: 3
-[14:42:20 +170s]   → открываю лот: Audi A6 Avant (950092 Kč)
-[14:42:22 +172s]   × Audi A6 Avant: выше порога медианы (950092 Kč при медиане 699450 Kč, n=6)
-[14:42:22 +172s]   → открываю лот: Audi Q3, 2,0 TDi 6q*Quattro*Navi*Xenony (269990 Kč)
-[14:42:26 +177s]   ответила модель: gemini-3.1-flash-lite (deal_score=3)
-[14:42:26 +177s]   Gemini: {"is_target_item": true, "is_broken": false, "is_liquid": true, "detected_make": "Audi", "detected_model": "Q3", "detected_year": 2013, "detected_mileage_km": 210000, "detected_engine": "2.0 TDI", "condition_note": "Среднее для данного возраста; пробег не указан, принят усредненный по рынку.", "estimated_market_used_czk": 250000, "deal_score": 3, "summary_ru": "Audi Q3 2.0 TDI Quattro продается по цене чуть выше рыночной с учетом возраста и потенциального пробега. Выгода отсутствует, требуется детальная проверка истории обслуживания.", "check_and_bargain": "Проверить состояние муфты Haldex, форсунок и DPF, торговаться на 20-30 тыс. крон."}
-[14:42:26 +177s]   — не проходит критерии, пропускаю
-[14:42:26 +177s]   → открываю лот: Audi A1, TSI DSG LED VIRTUÁL 12mZÁRUKA (349555 Kč)
-[14:42:39 +190s]   ответила модель: gemini-3.1-flash-lite (deal_score=3)
-[14:42:39 +190s]   Gemini: {"is_target_item": true, "is_broken": false, "is_liquid": true, "detected_make": "Audi", "detected_model": "A1", "detected_year": 2019, "detected_mileage_km": 110000, "detected_engine": "TSI", "condition_note": "Среднее состояние по рынку для модели 2019 года, наличие гарантии добавляет ликвидности.", "estimated_market_used_czk": 330000, "deal_score": 3, "summary_ru": "Audi A1 в комплектации с LED и виртуальной панелью продается по цене чуть выше рыночной. Предложение не является выгодным, так как цена превышает среднюю рыночную стоимость аналогичных моделей 2019 года.", "check_and_bargain": "Проверьте историю DSG и сервисную книжку, торгуйтесь до 310 000 - 320 000 CZK."}
-[14:42:39 +190s]   — не проходит критерии, пропускаю
-[14:42:40 +191s]   Sbazar [phrase=Mercedes]: 7 лотов, новых: 3
-[14:42:40 +191s]   → открываю лот: Mercedes-Benz CLA, 180 CDi Aut. Xenon*Navi*Kamera (269990 Kč)
-[14:42:44 +194s]   ответила модель: gemini-3.1-flash-lite (deal_score=4)
-[14:42:44 +194s]   Gemini: {"is_target_item": true, "is_broken": false, "is_liquid": true, "detected_make": "Mercedes-Benz", "detected_model": "CLA 180 CDI", "detected_year": 2014, "detected_mileage_km": 210000, "detected_engine": "1.5 Diesel", "condition_note": "No technical details provided, requires physical inspection for timing chain and transmission health.", "estimated_market_used_czk": 285000, "deal_score": 4, "summary_ru": "Mercedes-Benz CLA 180 CDI 2014 года — это ликвидная модель, однако отсутствие описания не позволяет оценить состояние. Цена находится на нижней границе рынка, существенной выгоды нет.", "check_and_bargain": "Проверить состояние АКПП, наличие сажевого фильтра и реальный пробег; торг уместен при обнаружении дефектов кузова или необходимости обслуживания."}
-[14:42:44 +194s]   — не проходит критерии, пропускаю
-[14:42:44 +194s]   × Mercedes Benz GLE W167 levý blatník: отдельная деталь в заголовке: «blatník»
-[14:42:44 +194s]   × Mercedes Benz W214 AMG 53 levý blatník: отдельная деталь в заголовке: «blatník»
-[14:42:44 +194s] Сводка: карточек=510, не по цене=62, новых=23, дублей=0, стоп-фильтр=4, пустых=0, выше медианы=4, Gemini=15 (ok=15), TG=0
-[14:42:44 +194s] Проход завершён за 194 с
+[14:45:56 +0s] Старт авто-монитора. База: /home/runner/work/car-monitor-bot/car-monitor-bot/cars_seen.db
+[14:45:56 +0s] Модели Gemini (доступные ключу): gemini-3.1-flash-lite, gemini-3.1-flash-lite-preview, gemini-3.5-flash-lite, gemini-3-flash-preview, gemini-flash-latest, gemini-2.5-flash-lite, gemini-2.5-flash
+[14:45:56 +0s] Категория Bazoš: https://auto.bazos.cz/
+[14:45:59 +3s]   карточек: 40, подходит по цене: 40, новых: 0
+[14:45:59 +3s] Категория Bazoš: https://auto.bazos.cz/?hledat=%C5%A0koda+Octavia
+[14:46:02 +5s]   карточек: 40, подходит по цене: 40, новых: 0
+[14:46:02 +5s] Категория Bazoš: https://auto.bazos.cz/?hledat=Toyota
+[14:46:05 +9s]   карточек: 40, подходит по цене: 39, новых: 0
+[14:46:05 +9s] Категория Bazoš: https://auto.bazos.cz/?hledat=Honda
+[14:46:08 +12s]   карточек: 40, подходит по цене: 30, новых: 0
+[14:46:08 +12s] Категория Bazoš: https://auto.bazos.cz/?hledat=Volkswagen
+[14:46:11 +14s]   карточек: 40, подходит по цене: 39, новых: 0
+[14:46:11 +14s] Категория Bazoš: https://auto.bazos.cz/?hledat=BMW
+[14:46:14 +18s]   карточек: 40, подходит по цене: 32, новых: 0
+[14:46:14 +18s] Категория Bazoš: https://auto.bazos.cz/?hledat=Audi
+[14:46:17 +20s]   карточек: 40, подходит по цене: 37, новых: 0
+[14:46:17 +20s] Категория Bazoš: https://auto.bazos.cz/?hledat=Mercedes
+[14:46:20 +23s]   карточек: 40, подходит по цене: 37, новых: 0
+[14:46:20 +23s] Категория Bazoš: https://auto.bazos.cz/?hledat=Ford
+[14:46:23 +27s]   карточек: 40, подходит по цене: 40, новых: 0
+[14:46:23 +27s] Категория Bazoš: https://auto.bazos.cz/?hledat=Renault
+[14:46:25 +29s]   карточек: 40, подходит по цене: 39, новых: 0
+[14:46:25 +29s] Категория Bazoš: https://auto.bazos.cz/?hledat=Peugeot
+[14:46:28 +32s]   карточек: 40, подходит по цене: 37, новых: 0
+[14:46:30 +34s]   Sbazar [phrase=Škoda Octavia]: 5 лотов, новых: 1
+[14:46:31 +35s]   → открываю лот: Škoda Octavia kombi 2 Face, 1.9TDi/77kW r.2009 (128000 Kč)
+[14:46:41 +45s]   ответила модель: gemini-3.1-flash-lite (deal_score=2)
+[14:46:41 +45s]   Gemini: {"is_target_item": true, "is_broken": false, "is_liquid": true, "detected_make": "Škoda", "detected_model": "Octavia Kombi", "detected_year": 2009, "detected_mileage_km": 0, "detected_engine": "1.9 TDI 77kW", "condition_note": "Информации о пробеге и состоянии нет, модель является легендарной, но 2009 год уже требует тщательной проверки кузова на коррозию.", "estimated_market_used_czk": 95000, "deal_score": 2, "summary_ru": "Škoda Octavia 2009 года с надежным двигателем 1.9 TDI. Цена завышена относительно рыночной стоимости декабря 2026 года для данного возраста авто.", "check_and_bargain": "Проверить турбину и состояние сцепления; торговаться до 90-95 тысяч крон из-за отсутствия данных о пробеге."}
+[14:46:41 +45s]   — не проходит критерии, пропускаю
+[14:46:42 +46s]   Sbazar [phrase=Toyota]: 4 лотов, новых: 0
+[14:46:43 +47s]   Sbazar [phrase=Honda]: 3 лотов, новых: 0
+[14:46:44 +48s]   Sbazar [phrase=Volkswagen]: 8 лотов, новых: 3
+[14:46:45 +49s]   × Volkswagen Arteon R19 Originální sada/pneu KO: отдельная деталь в заголовке: «pneu»
+[14:46:45 +49s]   × Škoda Kodiaq R20 Originální zimní sada/pneu 99%: запчасти/аренда: «zimní sada»
+[14:46:45 +49s]   × Superb 3-4 R18 Nová originální zimní sada: запчасти/аренда: «zimní sada»
+[14:46:46 +50s]   Sbazar [phrase=BMW]: 6 лотов, новых: 1
+[14:46:46 +50s]   × Bmw X5 X6 Styl 738 Zánovní zimní/letní sada.: запчасти/аренда: «letní sada»
+[14:46:48 +51s]   Sbazar [phrase=Audi]: 5 лотов, новых: 1
+[14:46:48 +52s]   → открываю лот: Zimní kola Triton pro Karoq 215/55/17 XL, DOT 2025 (24500 Kč)
+[14:46:53 +56s]   ответила модель: gemini-3.1-flash-lite (deal_score=0)
+[14:46:53 +56s]   Gemini: {"is_target_item": false, "is_broken": false, "is_liquid": false, "detected_make": "Skoda", "detected_model": "Karoq (Triton wheels)", "detected_year": 2025, "detected_mileage_km": 0, "detected_engine": "N/A", "condition_note": "Prodej sady zimních kol, nikoliv vozu.", "estimated_market_used_czk": 0, "deal_score": 0, "summary_ru": "Это объявление о продаже комплекта зимних колес Triton для Skoda Karoq, а не самого автомобиля. Объективно не является предложением по продаже транспортного средства.", "check_and_bargain": "Неприменимо для авто."}
+[14:46:53 +56s]   — не проходит критерии, пропускаю
+[14:46:54 +57s]   Sbazar [phrase=Mercedes]: 7 лотов, новых: 0
+[14:46:54 +57s] Сводка: карточек=510, не по цене=62, новых=6, дублей=0, стоп-фильтр=4, пустых=0, выше медианы=0, Gemini=2 (ok=2), TG=0
+[14:46:54 +57s] Проход завершён за 57 с
