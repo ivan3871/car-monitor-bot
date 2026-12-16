@@ -35,7 +35,7 @@ LOG_PATH = os.path.join(BASE_DIR, "last_run_cars.log")
 MAX_RUNTIME_SECONDS = 420
 DRY_RUN = False
 REQUEST_TIMEOUT = 12
-GEMINI_TIMEOUT = 15
+GEMINI_TIMEOUT = 25
 
 # --- Bazoš auto ---
 BAZOS_CATEGORY_URLS = [
@@ -51,12 +51,13 @@ BAZOS_CATEGORY_URLS = [
     "https://auto.bazos.cz/?hledat=Renault",
     "https://auto.bazos.cz/?hledat=Peugeot",
 ]
+BAZOS_PAGES_PER_CATEGORY = 2
 
 # --- Sbazar auto (JSON REST API) ---
 SBAZAR_ENABLED = True
 SBAZAR_API_URL = "https://www.sbazar.cz/api/v1/items/search"
 SBAZAR_BASE = "https://www.sbazar.cz/"
-SBAZAR_CATEGORY_IDS = []  # category_id 114/115 возвращали 0 лотов в API
+SBAZAR_CATEGORY_IDS = []
 SBAZAR_SEARCH_KEYWORDS = [
     "Škoda Octavia",
     "Toyota",
@@ -66,20 +67,19 @@ SBAZAR_SEARCH_KEYWORDS = [
     "Audi",
     "Mercedes",
 ]
-SBAZAR_CATEGORY_LIMIT = 20
-SBAZAR_SEARCH_LIMIT = 10
+SBAZAR_CATEGORY_LIMIT = 30
+SBAZAR_SEARCH_LIMIT = 30
 SBAZAR_DELAY = (0.5, 1.0)
 SBAZAR_MAX_CONSECUTIVE_ERRORS = 2
 SBAZAR_ERR = [0]
 
-# Отсечение совсем пустых карточек без года, пробега и нормального описания
 MIN_EMPTY_DESC_LEN = 25
 SKIP_EMPTY_SBAZAR_CARDS = True
 
 # --- Цены и пороги сделки ---
-MIN_PRICE_CZK = 10000         # ниже — запчасти/приманки/аренда
-MAX_PRICE_CZK = 3000000       # выше — ошибка/нереалистично
-MAX_DISTANCE_KM = None        # None = без жёсткого отсечения по дистанции
+MIN_PRICE_CZK = 10000
+MAX_PRICE_CZK = 3000000
+MAX_DISTANCE_KM = None
 ORIGIN_CITY = "Mladá Boleslav"
 ORIGIN_LAT = 50.4113
 ORIGIN_LON = 14.9032
@@ -87,19 +87,16 @@ NOMINATIM_URL = "https://nominatim.openstreetmap.org/search"
 OSRM_ROUTE_URL = "https://router.project-osrm.org/route/v1/driving/{lon1},{lat1};{lon2},{lat2}"
 GEO_TIMEOUT = 4
 
-MAX_PRICE_RATIO = 0.65        # цена не выше 65% рынка
-MIN_SAVING_CZK = 25000        # чистая потенциальная маржа от 25 000 Kč
-MIN_DEAL_SCORE = 8            # оценка сделки от 8/10
+MAX_PRICE_RATIO = 0.75
+MIN_SAVING_CZK = 15000
+MIN_DEAL_SCORE = 7
 FIRST_RUN_TEST_COUNT = 2
 FINGERPRINT_WINDOW_DAYS = 14
 
-# Умный предфильтр по локальной медиане:
-# Если по модели/году уже есть >= MIN_SAMPLES_FOR_MEDIAN_FILTER цен и цена
-# выше (1 - MEDIAN_DISCOUNT_THRESHOLD) от медианы, не тратим вызов Gemini.
-MIN_SAMPLES_FOR_MEDIAN_FILTER = 6
-MEDIAN_DISCOUNT_THRESHOLD = 0.20  # нужно быть минимум на 20% ниже локальной медианы
+MIN_SAMPLES_FOR_MEDIAN_FILTER = 12
+MEDIAN_DISCOUNT_THRESHOLD = 0.15
 
-# --- Стоп-слова: явные запчасти, аренда, выкуп, не целый автомобиль ---
+# --- Стоп-слова ---
 HARD_STOP_WORDS = [
     "náhradní díly", "nahradni dily", "na díly", "na dily",
     "rozprodám", "rozprodam", "veškeré díly", "veskere dily",
@@ -115,7 +112,6 @@ HARD_STOP_WORDS = [
     "cb 600f", "cb600f", "hornet", "cbr", "gsx-r", "gsxr", "yzf", "mt-07", "mt-09",
 ]
 
-# --- Стоп-слова ТОЛЬКО в заголовке (когда продают отдельную деталь, а не авто) ---
 TITLE_ONLY_STOP_WORDS = [
     "motor", "převodovka", "prevodovka", "kola", "pneumatiky", "pneu",
     "disky", "ráfky", "rafky", "autorádio", "autoradio", "subwoofer",
@@ -138,7 +134,6 @@ CAR_TITLE_MARKERS_RE = re.compile(
     re.I,
 )
 
-# --- Стоп-слова: не на ходу / битые / проблемные документы ---
 STOP_BROKEN = [
     "nepojízdné", "nepojizdne", "není pojízdné", "neni pojizdne",
     "vadný motor", "vadny motor", "vadná převodovka", "vadna prevodovka",
@@ -149,13 +144,43 @@ STOP_BROKEN = [
     "v depozitu", "nejezdí", "nejezdi", "nejede",
 ]
 
-# --- Ликвидные/приоритетные марки ---
 LIQUID_BRANDS = [
     "škoda", "skoda", "toyota", "honda", "volkswagen", "vw", "bmw", "audi",
     "mercedes", "ford", "renault", "peugeot", "citroen", "citroën", "opel",
     "hyundai", "kia", "mazda", "nissan", "seat", "dacia", "volvo", "subaru",
     "suzuki", "fiat", "alfa", "lexus", "porsche", "tesla",
 ]
+
+# Канонические названия марок (для единообразия в БД и статистике)
+BRAND_CANON = {
+    "vw": "Volkswagen", "volkswagen": "Volkswagen",
+    "bmw": "BMW",
+    "audi": "Audi",
+    "mercedes": "Mercedes-Benz", "mercedes-benz": "Mercedes-Benz",
+    "škoda": "Škoda", "skoda": "Škoda",
+    "toyota": "Toyota",
+    "honda": "Honda",
+    "ford": "Ford",
+    "renault": "Renault",
+    "peugeot": "Peugeot",
+    "citroen": "Citroën", "citroën": "Citroën",
+    "opel": "Opel",
+    "hyundai": "Hyundai",
+    "kia": "Kia",
+    "mazda": "Mazda",
+    "nissan": "Nissan",
+    "seat": "Seat",
+    "dacia": "Dacia",
+    "volvo": "Volvo",
+    "subaru": "Subaru",
+    "suzuki": "Suzuki",
+    "fiat": "Fiat",
+    "alfa": "Alfa Romeo",
+    "lexus": "Lexus",
+    "porsche": "Porsche",
+    "tesla": "Tesla",
+}
+
 USE_BRAND_PREFILTER = False
 
 # --- Gemini ---
@@ -213,7 +238,6 @@ RUN_START_TS = time.time()
 CHECKED_THIS_RUN = set()
 _RUN_LOG_LINES = []
 
-# Счётчики сводки за прогон
 STATS = {
     "cards_total": 0,
     "price_filtered": 0,
@@ -465,6 +489,13 @@ def parse_price(text):
 
 
 # ---------------------- ПАРСЕР АВТО-ХАРАКТЕРИСТИК ------------------
+def _canon_brand(raw):
+    if not raw:
+        return None
+    key = raw.lower().strip()
+    return BRAND_CANON.get(key, raw.capitalize())
+
+
 def extract_car_attrs(title, snippet=""):
     text = (title + " " + snippet).lower()
     attrs = {
@@ -474,15 +505,21 @@ def extract_car_attrs(title, snippet=""):
 
     for b in LIQUID_BRANDS:
         if re.search(r"\b" + re.escape(b) + r"\b", text):
-            attrs["make"] = "Volkswagen" if b == "vw" else b.capitalize()
+            attrs["make"] = _canon_brand(b)
             break
     if not attrs["make"]:
         first = title.strip().split()[0] if title.strip() else ""
         if first and first[0].isupper():
-            attrs["make"] = first
+            attrs["make"] = _canon_brand(first)
 
     if attrs["make"]:
-        mk_pat = r"(?:vw|volkswagen)" if attrs["make"] == "Volkswagen" else re.escape(attrs["make"].lower())
+        mk_low = attrs["make"].lower()
+        if mk_low == "volkswagen":
+            mk_pat = r"(?:vw|volkswagen)"
+        elif mk_low == "mercedes-benz":
+            mk_pat = r"(?:mercedes(?:-benz)?)"
+        else:
+            mk_pat = re.escape(mk_low)
         m = re.search(mk_pat + r"\s+([a-z0-9\-]+(?:\s+[a-z0-9\-]+)?)", text)
         if m:
             attrs["model"] = m.group(1).strip().title()
@@ -625,7 +662,6 @@ def _sbazar_extract_items(data):
 
 
 def _collect_sbazar_extra_text(item):
-    """Вытаскивает дополнительные текстовые поля и параметры/атрибуты из JSON Sbazar."""
     chunks = []
     for k in ("description", "premise", "text", "body", "note", "condition"):
         v = item.get(k)
@@ -759,7 +795,7 @@ def parse_sbazar_detail(html):
         m_popis = re.search(r"Popis:\s*(.+)$", od, re.I)
         desc_parts.append(m_popis.group(1).strip() if m_popis else od)
 
-    for el in soup.select("dl dt, dl dd, tr, div[class*=\'param\'], div[class*=\'detail\'], p"):
+    for el in soup.select("dl dt, dl dd, tr, div[class*='param'], div[class*='detail'], p"):
         txt = re.sub(r"\s+", " ", el.get_text(" ", strip=True)).strip()
         if 4 <= len(txt) <= 220 and txt not in desc_parts:
             if any(k in txt.lower() for k in ("km", "rok", "motor", "palivo", "převodovka", "prevodovka", "stk", "výkon", "vykon")):
@@ -783,7 +819,6 @@ _BROKEN_STOP_RE = _compile_word_re(STOP_BROKEN)
 
 
 def is_too_empty_card(ad, desc=""):
-    """Отсекает только совсем пустые/мусорные карточки без признаков авто, года, пробега и нормального текста."""
     if ad.get("source") != "sbazar" or not SKIP_EMPTY_SBAZAR_CARDS:
         return False
     has_year = bool(ad.get("year"))
@@ -887,7 +922,6 @@ def _get_median_and_count(prices, ad):
 
 
 def passes_median_prefilter(prices, ad):
-    """Умный предфильтр по локальной медиане, чтобы не тратить Gemini на явный оверпрайс."""
     med, n = _get_median_and_count(prices, ad)
     if med is None or n < MIN_SAMPLES_FOR_MEDIAN_FILTER or med <= 0:
         return True, ""
@@ -1047,9 +1081,9 @@ PROMPT = """Ты — опытный чешский автодилер и пер�
 3. estimated_market_used_czk — реальная цена быстрой продажи живого б/у авто в Чехии на конец 2026 года (за сколько реально уйдёт за 1–4 недели) с учётом года и пробега.
 4. Оценка сделки (deal_score от 1 до 10):
    - скидка меньше 15% от рынка — 1..4;
-   - скидка 15–30% — 5..7;
-   - скидка 31–44% — 8;
-   - 9 или 10 ставь ТОЛЬКО если цена ниже рынка на 45%+ и чистая выгода от 25 000 Kč.
+   - скидка 15–25% — 5..6;
+   - скидка 25–35% — 7..8;
+   - 9 или 10 ставь ТОЛЬКО если цена ниже рынка на 40%+ и чистая выгода от 25 000 Kč.
 5. СКАМ: если цена нереально низкая (в 3+ раза ниже рынка) и продавец уводит в WhatsApp/Telegram/email, запрещает звонить или просит предоплату — ставь deal_score не выше 3 и начни summary_ru с «⚠️ Возможен скам: ».
 
 Верни СТРОГО JSON без пояснений и без markdown:
@@ -1169,22 +1203,37 @@ def ask_gemini(ad, desc, prices):
     return None
 
 
-def is_good_deal(ad, g):
+def deal_reject_reasons(ad, g):
+    """Возвращает список причин, по которым лот не проходит критерии сделки."""
+    reasons = []
+    if g.get("is_target_item") is not True:
+        reasons.append("not_target_item")
+    if g.get("is_broken") is not False:
+        reasons.append("is_broken=true")
+    if g.get("is_liquid") is not True:
+        reasons.append("not_liquid")
     try:
-        market = int(g.get("estimated_market_used_czk") or 0)
         score = int(g.get("deal_score") or 0)
     except (TypeError, ValueError):
-        return False
-    price = ad["price"]
-    return (
-        g.get("is_target_item") is True
-        and g.get("is_broken") is False
-        and g.get("is_liquid") is True
-        and score >= MIN_DEAL_SCORE
-        and market > 0
-        and price <= market * MAX_PRICE_RATIO
-        and (market - price) >= MIN_SAVING_CZK
-    )
+        score = 0
+    if score < MIN_DEAL_SCORE:
+        reasons.append("score=%s<%s" % (score, MIN_DEAL_SCORE))
+    try:
+        market = int(g.get("estimated_market_used_czk") or 0)
+    except (TypeError, ValueError):
+        market = 0
+    if market <= 0:
+        reasons.append("no_market")
+    else:
+        if ad["price"] > market * MAX_PRICE_RATIO:
+            reasons.append("price_ratio=%.2f>%.2f" % (ad["price"] / market, MAX_PRICE_RATIO))
+        if (market - ad["price"]) < MIN_SAVING_CZK:
+            reasons.append("saving=%s<%s" % (market - ad["price"], MIN_SAVING_CZK))
+    return reasons
+
+
+def is_good_deal(ad, g):
+    return len(deal_reject_reasons(ad, g)) == 0
 
 
 # ---------------------------- TELEGRAM ----------------------------
@@ -1320,11 +1369,12 @@ def evaluate(conn, ad, prices):
         update_prices(prices, ad)
         save_prices(prices)
 
-    if is_good_deal(ad, g):
+    reasons = deal_reject_reasons(ad, g)
+    if not reasons:
         log("  ✅ ВЫГОДНАЯ НАХОДКА — отправляю в Telegram")
         tg_deal(ad, g, photo)
     else:
-        log("  — не проходит критерии, пропускаю")
+        log("  — не проходит критерии: %s" % ", ".join(reasons))
     return True
 
 
@@ -1379,38 +1429,49 @@ def handle_new_ads(conn, new_ads, first_run, counter, prices):
 def run_cycle_bazos(conn, first_run, prices):
     counter = [FIRST_RUN_TEST_COUNT if first_run else 0]
     for cat in BAZOS_CATEGORY_URLS:
-        try:
-            check_time_budget("bazos")
-        except TimeBudgetExceeded as e:
-            log("⏱ %s — Bazoš остановлен" % e)
-            return
+        for page in range(1, BAZOS_PAGES_PER_CATEGORY + 1):
+            try:
+                check_time_budget("bazos")
+            except TimeBudgetExceeded as e:
+                log("⏱ %s — Bazoš остановлен" % e)
+                return
 
-        log("Категория Bazoš: %s" % cat)
-        try:
-            r = fetch(cat)
-            if r.status_code != 200:
-                log("  ⚠ HTTP %s" % r.status_code)
+            if page == 1:
+                page_url = cat
+            else:
+                sep = "&" if "?" in cat else "?"
+                offset = (page - 1) * 40
+                if "/?hledat=" in cat:
+                    page_url = "%s&start=%d" % (cat, offset)
+                else:
+                    page_url = "%s%d/" % (cat.rstrip("/") + "/", offset)
+
+            log("Категория Bazoš [стр.%d]: %s" % (page, page_url))
+            try:
+                r = fetch(page_url)
+                if r.status_code != 200:
+                    log("  ⚠ HTTP %s" % r.status_code)
+                    continue
+                ads, total, _ = parse_bazos_category(r.text, cat)
+                STATS["cards_total"] += total
+                STATS["price_filtered"] += (total - len(ads))
+                if total == 0:
+                    log("  ⚠ лотов: 0")
+                    continue
+            except (RateLimited, TimeBudgetExceeded):
+                raise
+            except Exception as e:
+                log("  ✗ ошибка загрузки категории: %s" % type(e).__name__)
                 continue
-            ads, total, _ = parse_bazos_category(r.text, cat)
-            STATS["cards_total"] += total
-            STATS["price_filtered"] += (total - len(ads))
-            if total == 0:
-                log("  ⚠ лотов: 0")
-                continue
-        except (RateLimited, TimeBudgetExceeded):
-            raise
-        except Exception as e:
-            log("  ✗ ошибка загрузки категории: %s" % type(e).__name__)
-            continue
 
-        for a in ads:
-            update_prices(prices, a)
-        if ads:
-            save_prices(prices)
+            for a in ads:
+                update_prices(prices, a)
+            if ads:
+                save_prices(prices)
 
-        new_ads = [a for a in ads if not db_is_seen(conn, a["id"])]
-        log("  карточек: %d, подходит по цене: %d, новых: %d" % (total, len(ads), len(new_ads)))
-        handle_new_ads(conn, new_ads, first_run, counter, prices)
+            new_ads = [a for a in ads if not db_is_seen(conn, a["id"])]
+            log("  карточек: %d, подходит по цене: %d, новых: %d" % (total, len(ads), len(new_ads)))
+            handle_new_ads(conn, new_ads, first_run, counter, prices)
 
 
 def run_cycle_sbazar(conn, prices):
@@ -1423,7 +1484,7 @@ def run_cycle_sbazar(conn, prices):
         log("Sbazar: первый запуск (%d тестовых проверок)" % FIRST_RUN_TEST_COUNT)
 
     targets = [("category_id=%s" % cid, {"category_id": cid, "limit": SBAZAR_CATEGORY_LIMIT}) for cid in SBAZAR_CATEGORY_IDS]
-    targets += [("phrase=%s" % kw, {"phrase": kw, "limit": SBAZAR_SEARCH_LIMIT}) for kw in SBAZAR_SEARCH_KEYWORDS]
+    targets += [("phrase=%s" % kw, {"phrase": kw, "limit": SBAZAR_SEARCH_LIMIT, "sort": "latest"}) for kw in SBAZAR_SEARCH_KEYWORDS]
 
     for label, params in targets:
         try:
@@ -1501,6 +1562,9 @@ def dry_run():
                                                      "fuel": "benzín", "gearbox": "automat"}),
         ("Honda Civic 1.8 VTEC 2008, 180tis km", {"make": "Honda", "model": "Civic", "year": 2008,
                                                    "engine": "1.8 VTEC"}),
+        ("VW Golf 2.0 TDI 4Motion 2015", {"make": "Volkswagen", "model": "Golf", "year": 2015,
+                                           "engine": "2.0 TDI"}),
+        ("BMW X5 xDrive30d 2018", {"make": "BMW", "model": "X5", "year": 2018}),
     ]
     for title, expected in cases:
         attrs = extract_car_attrs(title)
@@ -1539,14 +1603,32 @@ def dry_run():
         log("  ❌ пустая карточка Sbazar не отсеялась")
         ok = False
 
-    fake_prices = {"škoda|octavia|2010": {"prices": [150000, 160000, 170000, 180000, 190000, 200000], "mileages": [200000]}}
+    fake_prices = {"škoda|octavia|2010": {"prices": [150000, 160000, 170000, 180000, 190000, 200000,
+                                                      155000, 165000, 175000, 185000, 195000, 205000],
+                                            "mileages": [200000]}}
     ok_m, _ = passes_median_prefilter(fake_prices, {"make": "Škoda", "model": "Octavia", "year": 2012, "price": 195000})
     if ok_m:
         log("  ❌ предфильтр по медиане не отсёк дорогой лот")
         ok = False
 
+    # Проверка deal_reject_reasons
+    test_g = {
+        "is_target_item": True, "is_broken": False, "is_liquid": True,
+        "deal_score": 8, "estimated_market_used_czk": 200000,
+    }
+    test_ad = {"price": 120000}
+    rs = deal_reject_reasons(test_ad, test_g)
+    if rs:
+        log("  ❌ deal_reject_reasons неожиданно вернул: %s" % rs)
+        ok = False
+    test_g2 = dict(test_g, deal_score=5)
+    rs2 = deal_reject_reasons(test_ad, test_g2)
+    if not any("score" in r for r in rs2):
+        log("  ❌ deal_reject_reasons не поймал низкий score: %s" % rs2)
+        ok = False
+
     if ok:
-        log("  ✅ фильтры, пустые карточки и медиана работают корректно")
+        log("  ✅ фильтры, пустые карточки, медиана и deal_reject_reasons работают корректно")
 
     log("=== DRY RUN %s ===" % ("УСПЕШНО" if ok else "ЕСТЬ ОШИБКИ"))
     return ok
