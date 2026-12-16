@@ -111,6 +111,8 @@ HARD_STOP_WORDS = [
     "střešní box", "stresni box", "nosič kol", "nosic kol",
     "sada kol", "zimní sada", "zimni sada", "letní sada", "letni sada",
     "alu kola", "al kola", "plechové disky", "plechove disky",
+    "motocykl", "motorka", "skútr", "skutr", "chopper", "enduro", "čtyřkolka", "ctyrkolka",
+    "cb 600f", "cb600f", "hornet", "cbr", "gsx-r", "gsxr", "yzf", "mt-07", "mt-09",
 ]
 
 # --- Стоп-слова ТОЛЬКО в заголовке (когда продают отдельную деталь, а не авто) ---
@@ -159,9 +161,9 @@ USE_BRAND_PREFILTER = False
 # --- Gemini ---
 GEMINI_API_KEY = os.environ.get("GEMINI_API_KEY", "").strip()
 ALLOWED_GEMINI_MODELS = [
-    "gemini-3.5-flash-lite",
     "gemini-3.1-flash-lite",
     "gemini-3.1-flash-lite-preview",
+    "gemini-3.5-flash-lite",
     "gemini-3-flash-preview",
     "gemini-flash-latest",
     "gemini-2.5-flash-lite",
@@ -810,8 +812,19 @@ def passes_prefilter(ad):
         return False, "запчасти/аренда: «%s»" % m.group(0)
 
     m_title = _TITLE_STOP_RE.search(title)
-    if m_title and not CAR_TITLE_MARKERS_RE.search(title):
-        return False, "отдельная деталь в заголовке: «%s»" % m_title.group(0)
+    if m_title:
+        has_real_car_spec = bool(
+            re.search(
+                r"\b(?:tdi|tsi|tfsi|mpi|fsi|cdi|hdi|dci|crdi|vvt|vtec|gdi|d-4d|"
+                r"\d{2,3}\s*kw|\d{1,3}(?:[\s\u00a0.]\d{3})\s*km|19[89]\d|20[0-2]\d|"
+                r"combi|kombi|sedan|suv|hatchback|coupe|coupé|cabrio|avant|touring|variant|"
+                r"automat|dsg|manu[áa]l|4x4|quattro|xdrive|4matic|stk|1\.\s*maj)\b",
+                title,
+                re.I,
+            )
+        )
+        if not has_real_car_spec:
+            return False, "отдельная деталь в заголовке: «%s»" % m_title.group(0)
 
     m_broken = _BROKEN_STOP_RE.search(full_t)
     if m_broken:
