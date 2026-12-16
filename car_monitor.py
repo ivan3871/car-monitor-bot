@@ -127,7 +127,7 @@ TITLE_ONLY_STOP_WORDS = [
 ]
 
 CAR_TITLE_MARKERS_RE = re.compile(
-    r"(?:škoda|skoda|octavia|fabia|superb|kodiaq|karoq|scala|kamiq|yeti|"
+    r"\b(?:škoda|skoda|octavia|fabia|superb|kodiaq|karoq|scala|kamiq|yeti|"
     r"toyota|corolla|auris|avensis|yaris|rav4|camry|hilux|proace|"
     r"honda|civic|accord|cr-v|crv|hr-v|hrv|jazz|"
     r"volkswagen|vw|golf|passat|tiguan|touran|polo|sharan|arteon|transporter|multivan|caddy|"
@@ -135,7 +135,7 @@ CAR_TITLE_MARKERS_RE = re.compile(
     r"renault|megane|mégane|clio|scenic|scénic|laguna|kadjar|trafic|master|kangoo|"
     r"peugeot|206|207|208|307|308|407|508|2008|3008|5008|partner|boxer|"
     r"citroen|citroën|opel|hyundai|kia|mazda|nissan|seat|dacia|volvo|subaru|suzuki|fiat|lexus|"
-    r"tdi|tsi|mpi|fsi|cdi|hdi|dci|crdi|vtec|4x4|quattro|xdrive|4matic|dsg|combi|kombi|sedan|suv)",
+    r"tdi|tsi|mpi|fsi|cdi|hdi|dci|crdi|vtec|4x4|quattro|xdrive|4matic|dsg|combi|kombi|sedan|suv)\b",
     re.I,
 )
 
@@ -199,16 +199,16 @@ session = requests.Session()
 session.headers.update(HEADERS)
 
 AD_HREF_RE = re.compile(r"/inzerat/(\d+)")
-PRICE_RE = re.compile(r"(\d{1,3}(?:[\s .]\d{3})+|\d+)(?:[.,]\d{1,2})?\s*(?:Kč|CZK)", re.I)
+PRICE_RE = re.compile(r"(\d{1,3}(?:[\s\u00a0.]\d{3})+|\d+)(?:[.,]\d{1,2})?\s*(?:Kč|CZK)", re.I)
 
-YEAR_RE = re.compile(r"(19[89]\d|20[0-2]\d)")
-MILEAGE_RE = re.compile(r"(\d{1,3}(?:[\s .]\d{3})+|\d+)\s*(?:tis(?:íc|ic)?\.?\s*)?km", re.I)
+YEAR_RE = re.compile(r"\b(19[89]\d|20[0-2]\d)\b")
+MILEAGE_RE = re.compile(r"(\d{1,3}(?:[\s\u00a0.]\d{3})+|\d+)\s*(?:tis(?:íc|ic)?\.?\s*)?km", re.I)
 ENGINE_RE = re.compile(
-    r"(\d[.,]\d)\s*(TDI|TSI|MPI|FSI|CDI|HDI|DCI|CRDI|VVT|VTEC|GDI|T-GDI|D-4D)",
+    r"\b(\d[.,]\d)\s*(TDI|TSI|MPI|FSI|CDI|HDI|DCI|CRDI|VVT|VTEC|GDI|T-GDI|D-4D)\b",
     re.I,
 )
-FUEL_RE = re.compile(r"(benzin|benzín|nafta|diesel|hybrid|elektro|LPG|CNG)", re.I)
-GEARBOX_RE = re.compile(r"(automat|automatick[áý]|manu[áa]l|DSG|CVT|Tiptronic)", re.I)
+FUEL_RE = re.compile(r"\b(benzin|benzín|nafta|diesel|hybrid|elektro|LPG|CNG)\b", re.I)
+GEARBOX_RE = re.compile(r"\b(automat|automatick[áý]|manu[áa]l|DSG|CVT|Tiptronic)\b", re.I)
 
 RUN_START_TS = time.time()
 CHECKED_THIS_RUN = set()
@@ -250,9 +250,7 @@ def flush_run_log():
     try:
         tmp = LOG_PATH + ".tmp"
         with open(tmp, "w", encoding="utf-8") as f:
-            f.write("
-".join(_RUN_LOG_LINES[-600:]) + "
-")
+            f.write("\n".join(_RUN_LOG_LINES[-600:]) + "\n")
         os.replace(tmp, LOG_PATH)
     except Exception as e:
         print("⚠ не удалось записать %s: %s" % (LOG_PATH, e), flush=True)
@@ -352,8 +350,8 @@ def _clean_city_query(city_raw):
     if not city_raw:
         return ""
     c = city_raw.split("·")[0].strip()
-    c = re.sub(r"\d{3}\s?\d{2}", "", c)
-    c = re.sub(r"(?:okres|kraj|město|mesto).*", "", c, flags=re.I)
+    c = re.sub(r"\b\d{3}\s?\d{2}\b", "", c)
+    c = re.sub(r"\b(?:okres|kraj|město|mesto)\b.*", "", c, flags=re.I)
     c = re.split(r"[,\(\)/]", c)[0]
     c = re.sub(r"\s+-\s+.*$", "", c)
     c = re.sub(r"\s+", " ", c).strip(" -.,")
@@ -476,7 +474,7 @@ def extract_car_attrs(title, snippet=""):
     }
 
     for b in LIQUID_BRANDS:
-        if re.search(r"" + re.escape(b) + r"", text):
+        if re.search(r"\b" + re.escape(b) + r"\b", text):
             attrs["make"] = "Volkswagen" if b == "vw" else b.capitalize()
             break
     if not attrs["make"]:
@@ -505,7 +503,7 @@ def extract_car_attrs(title, snippet=""):
     if em:
         attrs["engine"] = "%s %s" % (em.group(1).replace(",", "."), em.group(2).upper())
     else:
-        em2 = re.search(r"(TDI|TSI|MPI|FSI|CDI|HDI|DCI|CRDI|VVT|VTEC|GDI)", text, re.I)
+        em2 = re.search(r"\b(TDI|TSI|MPI|FSI|CDI|HDI|DCI|CRDI|VVT|VTEC|GDI)\b", text, re.I)
         if em2:
             attrs["engine"] = em2.group(1).upper()
 
@@ -762,8 +760,7 @@ def parse_sbazar_detail(html):
         m_popis = re.search(r"Popis:\s*(.+)$", od, re.I)
         desc_parts.append(m_popis.group(1).strip() if m_popis else od)
 
-    # Дополнительно собираем строки параметров/характеристик со страницы, если они есть
-    for el in soup.select("dl dt, dl dd, tr, div[class*='param'], div[class*='detail'], p"):
+    for el in soup.select("dl dt, dl dd, tr, div[class*=\'param\'], div[class*=\'detail\'], p"):
         txt = re.sub(r"\s+", " ", el.get_text(" ", strip=True)).strip()
         if 4 <= len(txt) <= 220 and txt not in desc_parts:
             if any(k in txt.lower() for k in ("km", "rok", "motor", "palivo", "převodovka", "prevodovka", "stk", "výkon", "vykon")):
@@ -1208,33 +1205,19 @@ def tg_deal(ad, g, photo):
     market = int(g["estimated_market_used_czk"])
     saving = market - ad["price"]
     dist_str = ("%s км от %s" % (ad["dist_km"], ORIGIN_CITY)) if ad.get("dist_km") is not None else "—"
-    bargain_line = ("
-🎯 Осмотр и торг: %s
-" % g["check_and_bargain"]) if g.get("check_and_bargain") else "
-"
+    bargain_line = ("\n🎯 Осмотр и торг: %s\n" % g["check_and_bargain"]) if g.get("check_and_bargain") else "\n"
 
     text = (
-        "🚗 [%s] %s
-
-"
-        "💰 Цена: %s Kč
-"
-        "📊 Рынок (б/у): ~%s Kč
-"
-        "💸 Экономия: ~%s Kč (%d%%)
-"
-        "⭐ Оценка: %s/10
-"
-        "📍 %s (%s)
-"
-        "🔧 %s %s, %s г., %s км, %s
-"
-        "🧾 Состояние: %s
-
-"
+        "🚗 [%s] %s\n\n"
+        "💰 Цена: %s Kč\n"
+        "📊 Рынок (б/у): ~%s Kč\n"
+        "💸 Экономия: ~%s Kč (%d%%)\n"
+        "⭐ Оценка: %s/10\n"
+        "📍 %s (%s)\n"
+        "🔧 %s %s, %s г., %s км, %s\n"
+        "🧾 Состояние: %s\n\n"
         "%s"
-        "%s
-"
+        "%s\n"
         "🔗 %s"
     ) % (
         ad.get("source", "bazos"),
@@ -1304,7 +1287,6 @@ def evaluate(conn, ad, prices):
         log("  × %s: пустая карточка без года/пробега/описания" % ad["title"][:50])
         return True
 
-    # Уточняем атрибуты по полному описанию перед проверкой медианы и промптом
     refined = extract_car_attrs(ad["title"], desc)
     for k in ("make", "model", "year", "mileage_km", "engine", "fuel", "gearbox"):
         if not ad.get(k) and refined.get(k):
