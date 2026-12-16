@@ -56,10 +56,7 @@ BAZOS_CATEGORY_URLS = [
 SBAZAR_ENABLED = True
 SBAZAR_API_URL = "https://www.sbazar.cz/api/v1/items/search"
 SBAZAR_BASE = "https://www.sbazar.cz/"
-SBAZAR_CATEGORY_IDS = [
-    114,  # Auto-moto
-    115,  # Osobní automobily
-]
+SBAZAR_CATEGORY_IDS = []  # category_id 114/115 возвращали 0 лотов в API
 SBAZAR_SEARCH_KEYWORDS = [
     "Škoda Octavia",
     "Toyota",
@@ -784,13 +781,14 @@ _BROKEN_STOP_RE = _compile_word_re(STOP_BROKEN)
 
 
 def is_too_empty_card(ad, desc=""):
-    """Отсекает совсем пустые карточки без года, пробега и нормального описания."""
+    """Отсекает только совсем пустые/мусорные карточки без признаков авто, года, пробега и нормального текста."""
     if ad.get("source") != "sbazar" or not SKIP_EMPTY_SBAZAR_CARDS:
         return False
     has_year = bool(ad.get("year"))
     has_mileage = bool(ad.get("mileage_km"))
+    has_car_marker = bool(CAR_TITLE_MARKERS_RE.search(ad.get("title") or ""))
     clean_desc = (desc or ad.get("snippet") or "").strip()
-    if not has_year and not has_mileage and len(clean_desc) < MIN_EMPTY_DESC_LEN:
+    if not has_year and not has_mileage and not has_car_marker and len(clean_desc) < MIN_EMPTY_DESC_LEN:
         return True
     return False
 
