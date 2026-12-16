@@ -1,60 +1,317 @@
-[18:45:55 +0s] Старт авто-монитора. База: /home/runner/work/car-monitor-bot/car-monitor-bot/cars_seen.db
-[18:45:55 +0s] Модели Gemini (доступные ключу): gemini-3.1-flash-lite, gemini-3.1-flash-lite-preview, gemini-3.5-flash-lite, gemini-3-flash-preview, gemini-flash-latest, gemini-2.5-flash-lite, gemini-2.5-flash
-[18:45:55 +0s] Категория Bazoš [стр.1]: https://auto.bazos.cz/
-[18:45:58 +3s]   карточек: 40, подходит по цене: 40, новых: 1
-[18:45:58 +3s]   → открываю лот: VW T6 MULTIVAN 2.0TDI 110kw DSG, MY2017, HIGHLINE, 1.majitel (599000 Kč)
-[18:46:03 +8s]   ответила модель: gemini-3.1-flash-lite (deal_score=4)
-[18:46:03 +8s]   Gemini: {"is_target_item": true, "is_broken": false, "is_liquid": true, "detected_make": "Volkswagen", "detected_model": "T6 Multivan", "detected_year": 2016, "detected_mileage_km": 190000, "detected_engine": "2.0 TDI 110kW", "condition_note": "Хорошая комплектация Highline, прозрачная история, своевременное обслуживание.", "estimated_market_used_czk": 560000, "deal_score": 4, "summary_ru": "Volkswagen T6 Multivan 2016 года с пробегом 190 000 км в богатой комплектации Highline. Цена 599 000 Kč немного выше рынка для авто с таким пробегом, покупка интересна при небольшом торге.", "check_and_bargain": "Проверить состояние DSG и турбины, работу Webasto; просить торг до 550 000 Kč из-за высокого пробега."}
-[18:46:03 +8s]   — не проходит критерии: score=4<7, price_ratio=1.07>0.75, saving=-39000<15000
-[18:46:03 +8s] Категория Bazoš [стр.2]: https://auto.bazos.cz/40/
-[18:46:05 +10s]   карточек: 40, подходит по цене: 38, новых: 0
-[18:46:05 +10s] Категория Bazoš [стр.1]: https://auto.bazos.cz/?hledat=%C5%A0koda+Octavia
-[18:46:07 +12s]   карточек: 40, подходит по цене: 40, новых: 0
-[18:46:07 +12s] Категория Bazoš [стр.2]: https://auto.bazos.cz/?hledat=%C5%A0koda+Octavia&start=40
-[18:46:10 +14s]   карточек: 40, подходит по цене: 40, новых: 0
-[18:46:10 +14s] Категория Bazoš [стр.1]: https://auto.bazos.cz/?hledat=Toyota
-[18:46:12 +17s]   карточек: 40, подходит по цене: 39, новых: 0
-[18:46:12 +17s] Категория Bazoš [стр.2]: https://auto.bazos.cz/?hledat=Toyota&start=40
-[18:46:15 +20s]   карточек: 40, подходит по цене: 39, новых: 0
-[18:46:15 +20s] Категория Bazoš [стр.1]: https://auto.bazos.cz/?hledat=Honda
-[18:46:18 +22s]   карточек: 40, подходит по цене: 30, новых: 0
-[18:46:18 +22s] Категория Bazoš [стр.2]: https://auto.bazos.cz/?hledat=Honda&start=40
-[18:46:20 +24s]   карточек: 40, подходит по цене: 30, новых: 0
-[18:46:20 +24s] Категория Bazoš [стр.1]: https://auto.bazos.cz/?hledat=Volkswagen
-[18:46:22 +27s]   карточек: 40, подходит по цене: 39, новых: 0
-[18:46:22 +27s] Категория Bazoš [стр.2]: https://auto.bazos.cz/?hledat=Volkswagen&start=40
-[18:46:26 +31s]   карточек: 40, подходит по цене: 39, новых: 0
-[18:46:26 +31s] Категория Bazoš [стр.1]: https://auto.bazos.cz/?hledat=BMW
-[18:46:28 +33s]   карточек: 40, подходит по цене: 32, новых: 0
-[18:46:28 +33s] Категория Bazoš [стр.2]: https://auto.bazos.cz/?hledat=BMW&start=40
-[18:46:32 +37s]   карточек: 40, подходит по цене: 32, новых: 0
-[18:46:32 +37s] Категория Bazoš [стр.1]: https://auto.bazos.cz/?hledat=Audi
-[18:46:35 +40s]   карточек: 40, подходит по цене: 38, новых: 0
-[18:46:35 +40s] Категория Bazoš [стр.2]: https://auto.bazos.cz/?hledat=Audi&start=40
-[18:46:38 +43s]   карточек: 40, подходит по цене: 38, новых: 0
-[18:46:38 +43s] Категория Bazoš [стр.1]: https://auto.bazos.cz/?hledat=Mercedes
-[18:46:41 +46s]   карточек: 40, подходит по цене: 37, новых: 0
-[18:46:41 +46s] Категория Bazoš [стр.2]: https://auto.bazos.cz/?hledat=Mercedes&start=40
-[18:46:44 +48s]   карточек: 40, подходит по цене: 37, новых: 0
-[18:46:44 +48s] Категория Bazoš [стр.1]: https://auto.bazos.cz/?hledat=Ford
-[18:46:46 +51s]   карточек: 40, подходит по цене: 40, новых: 0
-[18:46:46 +51s] Категория Bazoš [стр.2]: https://auto.bazos.cz/?hledat=Ford&start=40
-[18:46:48 +53s]   карточек: 40, подходит по цене: 40, новых: 0
-[18:46:48 +53s] Категория Bazoš [стр.1]: https://auto.bazos.cz/?hledat=Renault
-[18:46:51 +56s]   карточек: 40, подходит по цене: 39, новых: 0
-[18:46:51 +56s] Категория Bazoš [стр.2]: https://auto.bazos.cz/?hledat=Renault&start=40
-[18:46:54 +59s]   карточек: 40, подходит по цене: 39, новых: 0
-[18:46:54 +59s] Категория Bazoš [стр.1]: https://auto.bazos.cz/?hledat=Peugeot
-[18:46:57 +62s]   карточек: 40, подходит по цене: 38, новых: 0
-[18:46:57 +62s] Категория Bazoš [стр.2]: https://auto.bazos.cz/?hledat=Peugeot&start=40
-[18:47:00 +65s]   карточек: 40, подходит по цене: 38, новых: 0
-[18:47:02 +67s]   Sbazar [phrase=Škoda Octavia]: 12 лотов, новых: 0
-[18:47:03 +68s]   Sbazar [phrase=Toyota]: 16 лотов, новых: 1
-[18:47:03 +68s]   × Orig. Toyota Hilux / Letní pneu 265/60/18 - Nové: отдельная деталь в заголовке: «pneu»
-[18:47:04 +69s]   Sbazar [phrase=Honda]: 9 лотов, новых: 0
-[18:47:05 +70s]   Sbazar [phrase=Volkswagen]: 11 лотов, новых: 0
-[18:47:06 +71s]   Sbazar [phrase=BMW]: 11 лотов, новых: 0
-[18:47:08 +73s]   Sbazar [phrase=Audi]: 15 лотов, новых: 0
-[18:47:09 +74s]   Sbazar [phrase=Mercedes]: 12 лотов, новых: 0
-[18:47:09 +74s] Сводка: карточек=1090, не по цене=182, новых=2, дублей=0, стоп-фильтр=1, пустых=0, выше медианы=0, Gemini=1 (ok=1), TG=0
-[18:47:09 +74s] Проход завершён за 74 с
+[19:01:33 +0s] Старт авто-монитора. База: /home/runner/work/car-monitor-bot/car-monitor-bot/cars_seen.db
+[19:01:33 +0s] Модели Gemini (доступные ключу): gemini-3.1-flash-lite, gemini-3.1-flash-lite-preview, gemini-3.5-flash-lite, gemini-3-flash-preview, gemini-flash-latest, gemini-2.5-flash-lite, gemini-2.5-flash
+[19:01:33 +0s] Категория Bazoš [стр.1]: https://auto.bazos.cz/
+[19:01:36 +2s]   карточек: 40, подходит по цене: 6, новых: 0
+[19:01:36 +2s] Категория Bazoš [стр.2]: https://auto.bazos.cz/40/
+[19:01:38 +5s]   карточек: 40, подходит по цене: 6, новых: 0
+[19:01:38 +5s] Категория Bazoš [стр.1]: https://auto.bazos.cz/?hledat=%C5%A0koda+Octavia
+[19:01:40 +7s]   карточек: 40, подходит по цене: 3, новых: 0
+[19:01:40 +7s] Категория Bazoš [стр.2]: https://auto.bazos.cz/?hledat=%C5%A0koda+Octavia&start=40
+[19:01:43 +9s]   карточек: 40, подходит по цене: 3, новых: 0
+[19:01:43 +9s] Категория Bazoš [стр.1]: https://auto.bazos.cz/?hledat=Octavia+1.9
+[19:01:45 +12s]   карточек: 40, подходит по цене: 33, новых: 32
+[19:01:47 +13s]   → открываю лот: ŠKODA OCTAVIA I TOUR 1.9 TDI 74 kW – 11/2010 – ČERSTVÝ DOVOZ (57000 Kč)
+[19:01:51 +18s]   ответила модель: gemini-3.1-flash-lite (deal_score=8)
+[19:01:51 +18s]   Gemini: {"is_target_item": true, "is_broken": false, "is_liquid": true, "detected_make": "Škoda", "detected_model": "Octavia I Tour", "detected_year": 2010, "detected_mileage_km": 257000, "detected_engine": "1.9 TDI 74 kW", "condition_note": "Хорошее состояние, свежий техосмотр (STK) до 2028 года, обслужена, кузов без критической коррозии.", "estimated_market_used_czk": 75000, "deal_score": 8, "summary_ru": "Легендарная Octavia I в хорошем состоянии по цене ниже рынка. Отличный вариант для перепродажи благодаря надежному двигателю и свежему STK.", "check_and_bargain": "Проверить состояние турбины и сцепления, торг до 50-52 тысяч Kč, учитывая косметические дефекты капота."}
+[19:01:51 +18s]   — не проходит критерии: price_ratio=0.76>0.75
+[19:01:51 +18s]   → открываю лот: ŠKODA OCTAVIA 2 ELEGANCE 1.9 TDI, NAJETO JEN 180 000KM (169000 Kč)
+[19:01:55 +22s]   ответила модель: gemini-3.1-flash-lite (deal_score=4)
+[19:01:55 +22s]   Gemini: {"is_target_item": true, "is_broken": false, "is_liquid": true, "detected_make": "Škoda", "detected_model": "Octavia", "detected_year": 2010, "detected_mileage_km": 180000, "detected_engine": "1.9 TDI 77kW", "condition_note": "Хорошее состояние, без DPF, объемный список обслуженных узлов (ГРМ, тормоза, подвеска), чешский Původ.", "estimated_market_used_czk": 155000, "deal_score": 4, "summary_ru": "Škoda Octavia II 1.9 TDI с подтвержденным пробегом 180к км — ликвидный вариант, но цена 169 000 Kč завышена относительно медианы рынка (147 500 Kč).", "check_and_bargain": "Проверить историю пробега по Cebia, обязательно осмотреть пороги и крышку багажника на предмет скрытой коррозии; торговаться до 140 000 Kč."}
+[19:01:55 +22s]   — не проходит критерии: score=4<7, price_ratio=1.09>0.75, saving=-14000<15000
+[19:01:55 +22s]   → открываю лот: Škoda Octavia 1.9 TDi 77kw (60000 Kč)
+[19:01:59 +26s]   ответила модель: gemini-3.1-flash-lite (deal_score=6)
+[19:01:59 +26s]   Gemini: {"is_target_item": true, "is_broken": false, "is_liquid": true, "detected_make": "Škoda", "detected_model": "Octavia", "detected_year": 0, "detected_mileage_km": 0, "detected_engine": "1.9 TDI 77kw", "condition_note": "Подержанный автомобиль, свежая STK, регулярное обслуживание, год и пробег не указаны.", "estimated_market_used_czk": 75000, "deal_score": 6, "summary_ru": "Škoda Octavia с легендарным мотором 1.9 TDI; цена ниже рынка, но состояние кузова и реальный пробег требуют проверки из-за отсутствия данных в объявлении.", "check_and_bargain": "Обязательно проверить состояние кузова на коррозию, работу турбины и наличие сервисной книжки; торговаться до 50 000 CZK."}
+[19:01:59 +26s]   — не проходит критерии: score=6<7, price_ratio=0.80>0.75
+[19:02:00 +27s]   × Octavia 2, 1.9tdi 77kw: запчасти/аренда: «náhradní díly»
+[19:02:04 +31s]   × Škoda Octavia II Combi 1.9 TDI, 77 kW: запчасти/аренда: «zimní sada»
+[19:02:04 +31s]   → открываю лот: Škoda Octavia I combi TOUR 1.9TDi,74kW,manual,1.majitel,2009 (129000 Kč)
+[19:02:13 +40s]   ответила модель: gemini-3.1-flash-lite (deal_score=4)
+[19:02:13 +40s]   Gemini: {"is_target_item": true, "is_broken": false, "is_liquid": true, "detected_make": "Škoda", "detected_model": "Octavia I Tour", "detected_year": 2009, "detected_mileage_km": 215865, "detected_engine": "1.9 TDi 74kW", "condition_note": "Хорошее состояние, кузов без коррозии, регулярное обслуживание в официальном сервисе, 1 владелец.", "estimated_market_used_czk": 110000, "deal_score": 4, "summary_ru": "Škoda Octavia I Tour 2009 года с реальным пробегом 215 тыс. км в хорошем состоянии. Цена продавца 129 000 крон завышена для этого возраста, покупка для перепродажи невыгодна, так как рыночная цена ниже.", "check_and_bargain": "Проверить состояние турбины и сцепления, осмотреть пороги на скрытую коррозию, просить скидку до 100 000 крон."}
+[19:02:13 +40s]   — не проходит критерии: score=4<7, price_ratio=1.17>0.75, saving=-19000<15000
+[19:02:13 +40s]   → открываю лот: Škoda Octavia 1.9 tdi 66 kW (25000 Kč)
+[19:02:17 +43s]   ответила модель: gemini-3.1-flash-lite (deal_score=5)
+[19:02:17 +43s]   Gemini: {"is_target_item": true, "is_broken": false, "is_liquid": true, "detected_make": "Škoda", "detected_model": "Octavia", "detected_year": 2000, "detected_mileage_km": 425000, "detected_engine": "1.9 TDI 66 kW", "condition_note": "Двигатель легендарный, но пробег экстремально высокий. Есть косметические дефекты: облезает лак, провис потолок, ошибка ABS.", "estimated_market_used_czk": 28000, "deal_score": 5, "summary_ru": "Škoda Octavia 2000 года с пробегом 425к км в рабочем состоянии. Цена близка к рыночной для такого состояния, существенной прибыли не ожидается из-за затрат на устранение дефектов.", "check_and_bargain": "Проверить блок ABS на окисление контактов и состояние порогов/дна, предлагать 20000 Kč из-за косметики и ошибки тормозной системы."}
+[19:02:17 +44s]   — не проходит критерии: score=5<7, price_ratio=0.89>0.75, saving=3000<15000
+[19:02:17 +44s]   → открываю лот: octavia  1.9 TDI 77 kw ( velmi pekny stav ) (119999 Kč)
+[19:02:23 +50s]   ответила модель: gemini-3.1-flash-lite (deal_score=6)
+[19:02:23 +50s]   Gemini: {"is_target_item": true, "is_broken": false, "is_liquid": true, "detected_make": "Škoda", "detected_model": "Octavia Combi", "detected_year": 2010, "detected_mileage_km": 270000, "detected_engine": "1.9 TDI 77kW PD", "condition_note": "Good mechanical state, recent maintenance (timing belt, gearbox oil, brakes), no rust, DSG automatic transmission.", "estimated_market_used_czk": 135000, "deal_score": 6, "summary_ru": "Skoda Octavia 2010 года с пробегом 270 000 км в хорошем состоянии и с прозрачной историей обслуживания от единственного владельца. Цена адекватна, покупка для перепродажи возможна с небольшой маржой при условии отсутствия скрытых проблем с DSG.", "check_and_bargain": "Проверить работу DSG на переключениях (рывки) и историю пробега по CEBIA, просить торг до 105-110 тыс. Kč на оформление."}
+[19:02:23 +50s]   — не проходит критерии: score=6<7, price_ratio=0.89>0.75
+[19:02:24 +50s]   → открываю лот: Škoda Octavia II Combi, 1.9 TDi, 77kw, BLS automat (69000 Kč)
+[19:02:28 +55s]   ответила модель: gemini-3.1-flash-lite (deal_score=6)
+[19:02:28 +55s]   Gemini: {"is_target_item": true, "is_broken": false, "is_liquid": true, "detected_make": "Škoda", "detected_model": "Octavia II Combi", "detected_year": 2007, "detected_mileage_km": 236000, "detected_engine": "1.9 TDI 77kW BLS", "condition_note": "Zachovalý, kosmetické vady na kapotě a střeše, servisovaná DSG, nová STK.", "estimated_market_used_czk": 85000, "deal_score": 6, "summary_ru": "Škoda Octavia II Combi 2007 s nájezdem 236 000 km za 69 000 Kč je solidní nabídkou s přiměřeným potenciálem pro zisk. Vzhledem k motoru BLS a DSG převodovce je prodejnost dobrá, i přes drobné kosmetické vady.", "check_and_bargain": "Prověřit stav DSG (trhání při řazení), funkčnost DPF a korozi karoserie; zkusit srazit cenu na 60 000 Kč kvůli kosmetice."}
+[19:02:28 +55s]   — не проходит критерии: score=6<7, price_ratio=0.81>0.75
+[19:02:28 +55s]   → открываю лот: VW golf 5 plus (22000 Kč)
+[19:02:37 +63s]   ответила модель: gemini-3.1-flash-lite (deal_score=6)
+[19:02:37 +63s]   Gemini: {"is_target_item": true, "is_broken": true, "is_liquid": false, "detected_make": "Volkswagen", "detected_model": "Golf Plus", "detected_year": 2006, "detected_mileage_km": 256000, "detected_engine": "1.9 TDI 77 kW", "condition_note": "Havarovaný na levou přední část, poškozené zavěšení, nefunkční DPF filtr, auto není pojízdné.", "estimated_market_used_czk": 65000, "deal_score": 6, "summary_ru": "Volkswagen Golf Plus 2006 s nájezdem 256 tis. km po nehodě na přední část. Vzhledem k rozsahu poškození a nutnosti řešit DPF filtr je ziskovost nejistá, vhodné pouze jako projekt na opravu svépomocí nebo rozprodej na díly.", "check_and_bargain": "Prověřit nosníky a podélníky, odhadnout cenu opravy nápravy a plechařiny, tlačit cenu k 15 000 Kč kvůli nákladům na odtah a opravu DPF."}
+[19:02:37 +63s]   — не проходит критерии: is_broken=true, not_liquid, score=6<7
+[19:02:37 +63s]   → открываю лот: ŠKODA OCTAVIA 3 1.6 TDI 85 kW TAŽNÉ na SPLÁTKY bez REGISTRU (43500 Kč)
+[19:02:42 +69s]   ответила модель: gemini-3.1-flash-lite (deal_score=1)
+[19:02:42 +69s]   Gemini: {"is_target_item": false, "is_broken": false, "is_liquid": false, "detected_make": "Škoda", "detected_model": "Octavia 3", "detected_year": 2018, "detected_mileage_km": 349000, "detected_engine": "1.6 TDI 85 kW", "condition_note": "Автомобиль используется как коммерческий/рабочий («pracant») с очень высоким пробегом, предлагается по мошеннической схеме «авто в рассрочку/лизинг без регистров», что юридически не является прямой продажей.", "estimated_market_used_czk": 185000, "deal_score": 1, "summary_ru": "⚠️ Возможен скам: это объявление о кабальном потребительском кредитовании под видом продажи авто, а не реальная продажа транспортного средства. Цена 43 500 Kč является лишь первым взносом, а не полной стоимостью автомобиля.", "check_and_bargain": "Не связываться: это финансовая ловушка с непрозрачными условиями кредитования, не имеющая отношения к рыночной покупке автомобиля."}
+[19:02:42 +69s]   — не проходит критерии: not_target_item, not_liquid, score=1<7
+[19:02:42 +69s]   → открываю лот: Škoda Octavia 2 facelift 4x4 Combi (100000 Kč)
+[19:02:46 +73s]   ответила модель: gemini-3.1-flash-lite (deal_score=7)
+[19:02:46 +73s]   Gemini: {"is_target_item": true, "is_broken": false, "is_liquid": true, "detected_make": "Škoda", "detected_model": "Octavia II Facelift", "detected_year": 2009, "detected_mileage_km": 0, "detected_engine": "1.9 TDI 77 kW", "condition_note": "Technically sound with recent investments (brakes, alternator, suspension, sills), 4x4 system is a bonus.", "estimated_market_used_czk": 125000, "deal_score": 7, "summary_ru": "Škoda Octavia II Facelift Combi 4x4 2009 года в хорошем техническом состоянии с новыми элементами подвески и тормозов. Цена 100 000 Kč привлекательна, учитывая систему полного привода и свежий техосмотр.", "check_and_bargain": "Проверить работу муфты Haldex, состояние турбины и наличие реального пробега в сервисной книге; пробовать торг до 90 000 Kč."}
+[19:02:46 +73s]   — не проходит критерии: price_ratio=0.80>0.75
+[19:02:46 +73s]   → открываю лот: ŠKODA OCTAVIA I 1,9 TDi TOUR KLIMATRONIC, VÝHŘEVY TOP SERVIS (59999 Kč)
+[19:02:50 +77s]   ответила модель: gemini-3.1-flash-lite (deal_score=7)
+[19:02:50 +77s]   Gemini: {"is_target_item": true, "is_broken": false, "is_liquid": true, "detected_make": "Škoda", "detected_model": "Octavia I", "detected_year": 2007, "detected_mileage_km": 240000, "detected_engine": "1.9 TDI 74 kW", "condition_note": "Good condition, documented service history, recent maintenance (turbo, timing belt, fluids).", "estimated_market_used_czk": 75000, "deal_score": 7, "summary_ru": "Легендарная Skoda Octavia I Tour 2007 года с надежным 1.9 TDI. Автомобиль в хорошем техническом состоянии с подтвержденным обслуживанием, что делает его ликвидным вариантом для быстрой перепродажи.", "check_and_bargain": "Проверить отсутствие коррозии порогов и днища, работоспособность турбины и климатроника; торг уместен до 50-55 тыс. крон."}
+[19:02:50 +77s]   — не проходит критерии: price_ratio=0.80>0.75
+[19:02:51 +78s]   → открываю лот: Škoda Octavia 1.9 TDI 81kw, STK 4/2028, tažné (26000 Kč)
+[19:02:55 +82s]   ответила модель: gemini-3.1-flash-lite (deal_score=5)
+[19:02:55 +82s]   Gemini: {"is_target_item": true, "is_broken": false, "is_liquid": true, "detected_make": "Škoda", "detected_model": "Octavia", "detected_year": 2003, "detected_mileage_km": 427000, "detected_engine": "1.9 TDI 81kW", "condition_note": "High mileage, cosmetic defects, but technically maintained with recent investments in steering, suspension, and clutch.", "estimated_market_used_czk": 32000, "deal_score": 5, "summary_ru": "Škoda Octavia 2003 с пробегом 427 тыс. км — это типичный 'рабочий конь' с легендарным двигателем, состояние технически адекватное цене. Выгода небольшая, около 6000 крон, маржа при перепродаже будет минимальной из-за высокого пробега.", "check_and_bargain": "Проверить на наличие коррозии порогов и днища, оценить реальную дымность мотора при прогреве, торговаться на 2000-3000 CZK на расходы по переоформлению."}
+[19:02:55 +82s]   — не проходит критерии: score=5<7, price_ratio=0.81>0.75, saving=6000<15000
+[19:02:55 +82s]   → открываю лот: Škoda Octavia 1.9 TDi 77Kw Bez DPF BEZ KOROZE (75000 Kč)
+[19:03:00 +87s]   ответила модель: gemini-3.1-flash-lite (deal_score=7)
+[19:03:00 +87s]   Gemini: {"is_target_item": true, "is_broken": false, "is_liquid": true, "detected_make": "Škoda", "detected_model": "Octavia", "detected_year": 2005, "detected_mileage_km": 156000, "detected_engine": "1.9 TDI 77kW", "condition_note": "Без коррозии, после замены ГРМ, мотор BJB (без DPF), выцветший лак на кузове.", "estimated_market_used_czk": 95000, "deal_score": 7, "summary_ru": "Классическая Octavia 1.9 TDI с очень малым для этого года пробегом и отсутствием DPF, что делает её ликвидной на чешском рынке. Несмотря на косметические дефекты лака, цена значительно ниже рыночной для такого состояния.", "check_and_bargain": "Проверить реальность пробега по истории, осмотреть состояние кузова под лаком и работу турбины; торговаться до 70 000 Kč из-за выцветшего ЛКП."}
+[19:03:00 +87s]   — не проходит критерии: price_ratio=0.79>0.75
+[19:03:00 +87s]   → открываю лот: Škoda Octavia 2 1.9TDI 77KW Elegance (40000 Kč)
+[19:03:05 +92s]   ответила модель: gemini-3.1-flash-lite (deal_score=6)
+[19:03:05 +92s]   Gemini: {"is_target_item": true, "is_broken": false, "is_liquid": true, "detected_make": "Škoda", "detected_model": "Octavia 2", "detected_year": 0, "detected_mileage_km": 0, "detected_engine": "1.9 TDI 77kW", "condition_note": "Service performed (clutch, flywheel, springs, oil, glow plugs). High mileage expected, body condition unverified.", "estimated_market_used_czk": 55000, "deal_score": 6, "summary_ru": "Škoda Octavia 2 с надежным двигателем 1.9 TDI и проведенным обслуживанием сцепления. Автомобиль выглядит как хороший вариант для перепродажи в бюджетном сегменте, несмотря на отсутствие точных данных о пробеге и годе выпуска.", "check_and_bargain": "Проверить на наличие сквозной коррозии порогов и работу турбины; торговаться до 35 000 Kč из-за отсутствия точного пробега."}
+[19:03:05 +92s]   — не проходит критерии: score=6<7
+[19:03:05 +92s]   × Převodovka 6A HXU 1.9TDI 77KW BXE: отдельная деталь в заголовке: «Převodovka»
+[19:03:05 +92s]   × Převodovka 6A KMZ 1.9TDI 77KW BXE: отдельная деталь в заголовке: «Převodovka»
+[19:03:05 +92s]   → открываю лот: Škoda Octavia 1.9 TDi  ČR nové rozvody (99000 Kč)
+[19:03:12 +99s]   ответила модель: gemini-3.1-flash-lite (deal_score=4)
+[19:03:12 +99s]   Gemini: {"is_target_item": true, "is_broken": false, "is_liquid": true, "detected_make": "Škoda", "detected_model": "Octavia", "detected_year": 2001, "detected_mileage_km": 142000, "detected_engine": "1.9 TDI 66kW", "condition_note": "Хорошее состояние, без коррозии, после обслуживания турбины и замены ГРМ, свежая STK до 2027 года.", "estimated_market_used_czk": 85000, "deal_score": 4, "summary_ru": "Škoda Octavia 1.9 TDI 2001 года с очень низким пробегом для своих лет. Цена 99 000 Kč завышена, так как рыночная стоимость аналогичных машин в 2026 году ниже, даже с учетом отличного состояния.", "check_and_bargain": "Проверить реальность пробега по истории Cebia, осмотреть пороги и днище на предмет скрытой коррозии, торговаться до 75 000 Kč."}
+[19:03:12 +99s]   — не проходит критерии: score=4<7, price_ratio=1.16>0.75, saving=-14000<15000
+[19:03:13 +100s]   → открываю лот: Škoda Octavia 1.9tdi (15000 Kč)
+[19:03:17 +104s]   ответила модель: gemini-3.1-flash-lite (deal_score=9)
+[19:03:17 +104s]   Gemini: {"is_target_item": true, "is_broken": false, "is_liquid": true, "detected_make": "Škoda", "detected_model": "Octavia I", "detected_year": 0, "detected_mileage_km": 0, "detected_engine": "1.9 TDI", "condition_note": "Old reliable vehicle with heavy corrosion expected for its age, STK until late 2028 is a strong plus.", "estimated_market_used_czk": 25000, "deal_score": 9, "summary_ru": "Škoda Octavia 1 1.9 TDI за 15 000 Kč — это крайне дешево, даже с учетом коррозии и неизвестного пробега. При наличии STK до конца 2028 года это отличный бюджетный вариант для быстрой перепродажи.", "check_and_bargain": "Проверьте целостность силовых элементов кузова из-за коррозии и работу турбины; торг не нужен, цена уже отличная."}
+[19:03:17 +104s]   — не проходит критерии: saving=10000<15000
+[19:03:17 +104s]   → открываю лот: Škoda Octavia 1.9Tdi 77Kw (49999 Kč)
+[19:03:26 +113s]   ответила модель: gemini-3.1-flash-lite (deal_score=8)
+[19:03:26 +113s]   Gemini: {"is_target_item": true, "is_broken": false, "is_liquid": true, "detected_make": "Škoda", "detected_model": "Octavia", "detected_year": 2006, "detected_mileage_km": 243000, "detected_engine": "1.9 TDI 77kW", "condition_note": "Хорошее состояние, новая STK, обслужена (сцепление, ГРМ), без коррозии, косметические дефекты ЛКП.", "estimated_market_used_czk": 75000, "deal_score": 8, "summary_ru": "Классическая Octavia 1.9 TDI с подтвержденным обслуживанием и новой STK, цена ниже рынка на 33% делает её отличным вариантом для перепродажи. Высокая ликвидность модели 2006 года позволяет быстро реализовать автомобиль с хорошей маржой.", "check_and_bargain": "Проверить реальный пробег по Cebia, состояние турбины и наличие скрытой коррозии порогов; торговаться до 45 000 Kč."}
+[19:03:26 +113s]   ✅ ВЫГОДНАЯ НАХОДКА — отправляю в Telegram
+[19:03:28 +115s] Telegram sendPhoto: ошибка сети (ConnectionError)
+[19:03:29 +116s]   → открываю лот: Škoda Octavia combi 1.9 Tdi 81kW LAURIN + KLEMENT TOP STAV (115000 Kč)
+[19:03:32 +119s]   ответила модель: gemini-3.1-flash-lite (deal_score=3)
+[19:03:32 +119s]   Gemini: {"is_target_item": true, "is_broken": false, "is_liquid": true, "detected_make": "Škoda", "detected_model": "Octavia", "detected_year": 2002, "detected_mileage_km": 278000, "detected_engine": "1.9 TDI 81kW", "condition_note": "Excellent condition, L&K luxury trim, no corrosion, new brakes, STK until 2028.", "estimated_market_used_czk": 105000, "deal_score": 3, "summary_ru": "Легендарная Octavia I в максимальной комплектации Laurin & Klement. Несмотря на отличное состояние, цена 115 000 крон завышена для рынка 2026 года, так как это скорее нишевый коллекционный экземпляр, чем выгодная машина для перепродажи.", "check_and_bargain": "Проверить реальность пробега, работу климатроника и отсутствие коррозии под порогами; торговаться до 90-95 тысяч крон."}
+[19:03:32 +119s]   — не проходит критерии: score=3<7, price_ratio=1.10>0.75, saving=-10000<15000
+[19:03:32 +119s]   × Prevodovka LNM NFR NFQ LNN FUQ KXY JLR KDL KXU KDX: отдельная деталь в заголовке: «Prevodovka»
+[19:03:32 +119s]   → открываю лот: Octavia 1 1.9TDI ALH 2004 (79999 Kč)
+[19:03:38 +125s]   ответила модель: gemini-3.1-flash-lite (deal_score=7)
+[19:03:38 +125s]   Gemini: {"is_target_item": true, "is_broken": false, "is_liquid": true, "detected_make": "Skoda", "detected_model": "Octavia 1", "detected_year": 2004, "detected_mileage_km": 260000, "detected_engine": "1.9 TDI ALH", "condition_note": "Автомобиль в отличном техническом состоянии, проведено масштабное обслуживание ходовой части и двигателя, перешит салон, минимальная коррозия.", "estimated_market_used_czk": 95000, "deal_score": 7, "summary_ru": "Легендарная Skoda Octavia 1 с надежным мотором ALH в очень хорошем состоянии. Цена 79 999 Kč при рыночной стоимости около 95 000 Kč делает её отличным вариантом для быстрой перепродажи.", "check_and_bargain": "Проверить реальное состояние порогов под пластиком и отсутствие ошибок по Climatronic; просить скидку до 75 000 Kč за счет расходов на переоформление."}
+[19:03:38 +125s]   — не проходит критерии: price_ratio=0.84>0.75
+[19:03:38 +125s]   → открываю лот: ŠKODA OCTAVIA 1.9 TDI 66 kW - NOVÁ STK 12/28 (29900 Kč)
+[19:03:42 +128s]   ответила модель: gemini-3.1-flash-lite (deal_score=5)
+[19:03:42 +128s]   Gemini: {"is_target_item": true, "is_broken": false, "is_liquid": true, "detected_make": "Škoda", "detected_model": "Octavia", "detected_year": 2000, "detected_mileage_km": 0, "detected_engine": "1.9 TDI 66 kW", "condition_note": "Старый дизель с новой STK, без кондиционера, состояние кузова не указано (риск коррозии).", "estimated_market_used_czk": 35000, "deal_score": 5, "summary_ru": "Škoda Octavia 1.9 TDI 2000 года — легендарная рабочая лошадка с честной STK. Цена соответствует рынку, маржа минимальна из-за отсутствия кондиционера и высокого возраста модели.", "check_and_bargain": "Проверить пороги и днище на коррозию, работу турбины; торговаться до 25 000 Kč из-за отсутствия климатизации."}
+[19:03:42 +128s]   — не проходит критерии: score=5<7, price_ratio=0.85>0.75, saving=5100<15000
+[19:03:42 +128s]   → открываю лот: Škoda Octavia I sedan 1.9TDi,66kW,manual,1.majitel,107 000KM (149000 Kč)
+[19:03:46 +133s]   ответила модель: gemini-3.1-flash-lite (deal_score=3)
+[19:03:46 +133s]   Gemini: {"is_target_item": true, "is_broken": false, "is_liquid": true, "detected_make": "Škoda", "detected_model": "Octavia I", "detected_year": 2003, "detected_mileage_km": 107530, "detected_engine": "1.9 TDi 66kW", "condition_note": "Excellent condition, 1st owner, full Skoda service history, no rust, 'garage queen'.", "estimated_market_used_czk": 115000, "deal_score": 3, "summary_ru": "Škoda Octavia I 2003 с очень низким пробегом в идеальном состоянии для коллекционеров или фанатов модели. Цена завышена относительно рыночной стоимости даже для идеального экземпляра, маржа при перепродаже практически отсутствует.", "check_and_bargain": "Проверить оригинальность пробега в системе CEBIA, осмотреть пороги под пластиком и состояние интерьера; торговаться до 110-120 тысяч Kč."}
+[19:03:46 +133s]   — не проходит критерии: score=3<7, price_ratio=1.30>0.75, saving=-34000<15000
+[19:03:46 +133s]   → открываю лот: Škoda Octavia 2 1.9 4x4 2006 bez dpf (64999 Kč)
+[19:03:51 +138s]   ответила модель: gemini-3.1-flash-lite (deal_score=6)
+[19:03:51 +138s]   Gemini: {"is_target_item": true, "is_broken": false, "is_liquid": true, "detected_make": "Škoda", "detected_model": "Octavia", "detected_year": 2006, "detected_mileage_km": 333000, "detected_engine": "1.9 TDI 77kw", "condition_note": "Stav odpovídá vysokému nájezdu, ale výbava (xenony, 4x4) je nadprůměrná.", "estimated_market_used_czk": 75000, "deal_score": 6, "summary_ru": "Škoda Octavia II 1.9 TDI 4x4 z roku 2006 s vysokým nájezdem 333 000 km, ale slušnou výbavou. Cena 64 999 Kč je pod mediánem, což umožňuje solidní prostor pro drobný zisk při rychlém prodeji.", "check_and_bargain": "Prověřte funkčnost Haldex spojky, stav turba a korozi prahů; nabídněte 55-58 tisíc Kč."}
+[19:03:51 +138s]   — не проходит критерии: score=6<7, price_ratio=0.87>0.75, saving=10001<15000
+[19:03:51 +138s]   → открываю лот: Škoda Octavia II 1.9TDi 77kw 2007 (55000 Kč)
+[19:03:58 +145s]   ответила модель: gemini-3.1-flash-lite (deal_score=6)
+[19:03:58 +145s]   Gemini: {"is_target_item": true, "is_broken": false, "is_liquid": true, "detected_make": "Škoda", "detected_model": "Octavia II", "detected_year": 2007, "detected_mileage_km": 321000, "detected_engine": "1.9 TDI 77kW", "condition_note": "Fyzicky pojízdné, ale nutná oprava/výměna katalyzátoru kvůli průniku oleje, kosmetické vady a odlepená stropnice.", "estimated_market_used_czk": 65000, "deal_score": 6, "summary_ru": "Octavia II 2007 s vysokým nájezdem 321 000 km, po faceliftových úpravách a čerstvém servisu. Nabídka 55 000 Kč poskytuje prostor pro zisk, ale vyžaduje řešení katalyzátoru poškozeného olejem.", "check_and_bargain": "Prověřit stav katalyzátoru a motoru po výměně turba, zkontrolovat korozi a srazit cenu na 45-48 tis. Kč kvůli investici do výfukového systému."}
+[19:03:58 +145s]   — не проходит критерии: score=6<7, price_ratio=0.85>0.75, saving=10000<15000
+[19:03:58 +145s]   → открываю лот: Škoda Octavia II 1.9 TDI |  DSG – AUTOMAT – TOP STAV (89000 Kč)
+[19:04:02 +149s]   ответила модель: gemini-3.1-flash-lite (deal_score=6)
+[19:04:02 +149s]   Gemini: {"is_target_item": true, "is_broken": false, "is_liquid": true, "detected_make": "Škoda", "detected_model": "Octavia II", "detected_year": 0, "detected_mileage_km": 200000, "detected_engine": "1.9 TDI", "condition_note": "Продавец заявляет состояние TOP, но год выпуска не указан. Для 1.9 TDI пробег 200к выглядит подозрительно низким, требует проверки сервисной истории.", "estimated_market_used_czk": 115000, "deal_score": 6, "summary_ru": "Škoda Octavia II 1.9 TDI с DSG по цене ниже рынка на 25 тысяч крон. Автомобиль выглядит ликвидным, но отсутствие года выпуска требует уточнения, так как для этой модели критична коррозия и износ DSG.", "check_and_bargain": "Обязательно проверить реальный пробег по системе Cebia и состояние коробки DSG на наличие рывков; просить торг до 80 000 крон на возможные вложения."}
+[19:04:02 +149s]   — не проходит критерии: score=6<7, price_ratio=0.77>0.75
+[19:04:03 +150s]   → открываю лот: Škoda Octavia 1 1.9 tdi 66kw (18000 Kč)
+[19:04:10 +157s]   ответила модель: gemini-3.1-flash-lite (deal_score=6)
+[19:04:10 +157s]   Gemini: {"is_target_item": true, "is_broken": false, "is_liquid": true, "detected_make": "Škoda", "detected_model": "Octavia I", "detected_year": 0, "detected_mileage_km": 306000, "detected_engine": "1.9 TDI 66kW", "condition_note": "Kosmetické vady, svítí kontrolka motoru (EGR), netěsnost vlnovce výfuku, jinak technicky udržovaná (podvozek, tlumiče).", "estimated_market_used_czk": 25000, "deal_score": 6, "summary_ru": "Škoda Octavia I s nesmrtelným motorem 66kW, technicky v solidním stavu, ale s kosmetickými vadami a svítící kontrolkou motoru. S cenou 18 000 Kč jde o slušný základ pro levný prodej, marže je však limitována nutností opravy EGR a výfuku.", "check_and_bargain": "Prověřit korozi prahů a pátých dveří, zkontrolovat reálnost závady EGR a výfuku; zkusit srazit cenu na 15 000 Kč."}
+[19:04:10 +157s]   — не проходит критерии: score=6<7, saving=7000<15000
+[19:04:10 +157s]   → открываю лот: Škoda Octavia II, 1.9 TDI (30000 Kč)
+[19:04:15 +162s]   ответила модель: gemini-3.1-flash-lite (deal_score=7)
+[19:04:15 +162s]   Gemini: {"is_target_item": true, "is_broken": false, "is_liquid": true, "detected_make": "Škoda", "detected_model": "Octavia II", "detected_year": 0, "detected_mileage_km": 435000, "detected_engine": "1.9 TDI", "condition_note": "Высокий пробег, общее состояние описывается как удовлетворительное, действующий STK до 2028 года.", "estimated_market_used_czk": 45000, "deal_score": 7, "summary_ru": "Škoda Octavia II 1.9 TDI с очень высоким пробегом. Цена в 30 000 Kč ниже рыночной, что оставляет пространство для заработка на перепродаже как бюджетного транспорта.", "check_and_bargain": "Проверить турбину, сцепление и состояние кузова на предмет коррозии; торговаться до 25 000 Kč из-за огромного пробега."}
+[19:04:15 +162s]   ✅ ВЫГОДНАЯ НАХОДКА — отправляю в Telegram
+[19:04:18 +165s]   → открываю лот: Škoda Octavia 1.9 TDI - VELMI PĚKNÝ STAV (145000 Kč)
+[19:04:23 +170s]   ответила модель: gemini-3.1-flash-lite (deal_score=4)
+[19:04:23 +170s]   Gemini: {"is_target_item": true, "is_broken": false, "is_liquid": true, "detected_make": "Škoda", "detected_model": "Octavia", "detected_year": 2011, "detected_mileage_km": 242000, "detected_engine": "1.9 TDI", "condition_note": "Stav po servisu (rozvody, brzdy, klimatizace), původ ČR, 2x klíč.", "estimated_market_used_czk": 135000, "deal_score": 4, "summary_ru": "Škoda Octavia 2011 s nájezdem 242 tis. km v dobrém technickém stavu. Cena 145 000 Kč je nad úrovní aktuálního trhu, prostor pro zisk při přeprodeji je minimální.", "check_and_bargain": "Prověřit historii v CEBIA, stav turba a korozi podvozku, vyjednat slevu na 120-125 tis. Kč kvůli vysokému nájezdu."}
+[19:04:23 +170s]   — не проходит критерии: score=4<7, price_ratio=1.07>0.75, saving=-10000<15000
+[19:04:23 +170s] Категория Bazoš [стр.2]: https://auto.bazos.cz/?hledat=Octavia+1.9&start=40
+[19:04:26 +173s]   карточек: 40, подходит по цене: 33, новых: 0
+[19:04:26 +173s] Категория Bazoš [стр.1]: https://auto.bazos.cz/?hledat=Octavia+1.6+MPI
+[19:04:28 +175s]   карточек: 40, подходит по цене: 27, новых: 27
+[19:04:28 +175s]   → открываю лот: ŠKODA OCTAVIA II LIFTBACK 1.6 TDI 77kW (79999 Kč)
+[19:04:32 +179s]   ответила модель: gemini-3.1-flash-lite (deal_score=6)
+[19:04:32 +179s]   Gemini: {"is_target_item": true, "is_broken": false, "is_liquid": true, "detected_make": "Škoda", "detected_model": "Octavia II", "detected_year": 2011, "detected_mileage_km": 225000, "detected_engine": "1.6 TDI 77kW", "condition_note": "Facelift model, regular service mentions (timing belt at 215k km), manual transmission, base equipment.", "estimated_market_used_czk": 85000, "deal_score": 6, "summary_ru": "Škoda Octavia II 1.6 TDI 2011 года с честным пробегом 225 тыс. км и обслуженной технической частью. Цена адекватна рынку, есть потенциал небольшой маржи при перепродаже за 90-95 тыс. Kč.", "check_and_bargain": "Проверить состояние форсунок и DPF-фильтра, требовать документы на замену ГРМ, торговаться до 70-75 тыс. Kč."}
+[19:04:32 +179s]   — не проходит критерии: score=6<7, price_ratio=0.94>0.75, saving=5001<15000
+[19:04:32 +179s]   → открываю лот: Škoda Octavia II - 1.6 Mpi - 169000km (82000 Kč)
+[19:04:34 +181s]   × Škoda Octavia II - 1.6 Mpi - 169000km: выше порога медианы (82000 Kč при медиане 69499 Kč, n=24)
+[19:04:35 +182s]   → открываю лот: ŠKODA OCTAVIA 2, 1.6, BENZÍN (49000 Kč)
+[19:04:40 +187s]   ответила модель: gemini-3.1-flash-lite (deal_score=6)
+[19:04:40 +187s]   Gemini: {"is_target_item": true, "is_broken": false, "is_liquid": true, "detected_make": "Škoda", "detected_model": "Octavia 2", "detected_year": 0, "detected_mileage_km": 280000, "detected_engine": "1.6 MPI", "condition_note": "Двигатель 1.6 MPI надежен, но пробег 280т км высокий; STK до 2027 года — плюс. Состояние кузова требует проверки на коррозию, типичную для этого возраста.", "estimated_market_used_czk": 65000, "deal_score": 6, "summary_ru": "Škoda Octavia 2 с надежным мотором 1.6 MPI. Цена 49 000 CZK привлекательна для перепродажи при условии отсутствия критической коррозии и исправной КПП.", "check_and_bargain": "Проверить состояние задних арок и порогов, наличие ошибок двигателя; пробовать торговаться до 45 000 CZK."}
+[19:04:40 +187s]   — не проходит критерии: score=6<7, price_ratio=0.75>0.75
+[19:04:41 +188s]   → открываю лот: Škoda Octavia Tour Combi 1.6 MPI – 2010 (69000 Kč)
+[19:04:45 +192s]   ответила модель: gemini-3.1-flash-lite (deal_score=7)
+[19:04:45 +192s]   Gemini: {"is_target_item": true, "is_broken": false, "is_liquid": true, "detected_make": "Škoda", "detected_model": "Octavia Tour Combi", "detected_year": 2010, "detected_mileage_km": 187000, "detected_engine": "1.6 MPI", "condition_note": "Хорошее техническое состояние после обслуживания, есть косметические дефекты кузова.", "estimated_market_used_czk": 85000, "deal_score": 7, "summary_ru": "Надежная Octavia Tour 2010 года с умеренным пробегом 187 тыс. км и свежим ТО. Цена привлекательна для перепродажи с учетом отличного технического обслуживания.", "check_and_bargain": "Проверить состояние порогов на коррозию, просить скидку до 65 000 CZK, аргументируя косметическими дефектами."}
+[19:04:45 +192s]   — не проходит критерии: price_ratio=0.81>0.75
+[19:04:45 +192s]   → открываю лот: Škoda Octavia 1.6MPI 75KW Ambiente 7/09 (99000 Kč)
+[19:04:47 +194s]   × Škoda Octavia 1.6MPI 75KW Ambiente 7/09: выше порога медианы (99000 Kč при медиане 69499 Kč, n=24)
+[19:04:49 +195s]   × Škoda Octavia II: запчасти/аренда: «sada kol»
+[19:04:49 +195s]   → открываю лот: Škoda Octavia II 1.6 MPI (75 kW) (45000 Kč)
+[19:04:52 +199s]   ответила модель: gemini-3.1-flash-lite (deal_score=7)
+[19:04:52 +199s]   Gemini: {"is_target_item": true, "is_broken": false, "is_liquid": true, "detected_make": "Škoda", "detected_model": "Octavia II", "detected_year": 2010, "detected_mileage_km": 270000, "detected_engine": "1.6 MPI 75kW", "condition_note": "Plně pojízdné, po servisu (rozvody, brzdy), kosmetické vady na pravém prahu.", "estimated_market_used_czk": 65000, "deal_score": 7, "summary_ru": "Škoda Octavia II po faceliftu s poctivým motorem 1.6 MPI za atraktivní cenu 45 000 Kč. I přes vyšší nájezd 270 000 km je auto po servisu a připraveno k prodeji s dobrou marží.", "check_and_bargain": "Prověřit stav prahu, podvozek a funkčnost klimatizace; zkusit srazit cenu na 40 000 Kč s ohledem na nutné kosmetické opravy."}
+[19:04:52 +199s]   ✅ ВЫГОДНАЯ НАХОДКА — отправляю в Telegram
+[19:04:55 +202s]   → открываю лот: ŠKODA OCTAVIA  COMBI 1.6  MPI 75KW TOUR (79999 Kč)
+[19:04:58 +205s]   × ŠKODA OCTAVIA  COMBI 1.6  MPI 75KW TOUR: выше порога медианы (79999 Kč при медиане 69499 Kč, n=24)
+[19:04:59 +206s]   → открываю лот: Škoda Octavia 1.6 MPI,NOVÁ STK (27000 Kč)
+[19:05:03 +210s]   ответила модель: gemini-3.1-flash-lite (deal_score=8)
+[19:05:03 +210s]   Gemini: {"is_target_item": true, "is_broken": false, "is_liquid": true, "detected_make": "Škoda", "detected_model": "Octavia", "detected_year": 2004, "detected_mileage_km": 242000, "detected_engine": "1.6 MPI", "condition_note": "Old Skoda in basic specification with standard equipment, age suggests potential rust, engine is reliable but high mileage.", "estimated_market_used_czk": 45000, "deal_score": 8, "summary_ru": "Škoda Octavia 2004 года с пробегом 242 000 км. Цена ниже рыночной, что оставляет хороший зазор для маржи при быстрой перепродаже как бюджетного варианта.", "check_and_bargain": "Проверить на коррозию порогов и задней двери, состояние КПП и расход масла; торг до 25 000 CZK за счет возраста."}
+[19:05:03 +210s]   ✅ ВЫГОДНАЯ НАХОДКА — отправляю в Telegram
+[19:05:05 +212s]   → открываю лот: Škoda Octavia II 1.6 MPI 75 kW – STK 08/2028 (27000 Kč)
+[19:05:10 +217s]   ответила модель: gemini-3.1-flash-lite (deal_score=9)
+[19:05:10 +217s]   Gemini: {"is_target_item": true, "is_broken": false, "is_liquid": true, "detected_make": "Škoda", "detected_model": "Octavia", "detected_year": 2006, "detected_mileage_km": 295261, "detected_engine": "1.6 MPI", "condition_note": "Technical condition is good due to recent service (timing belt, brakes, oil), but high mileage and typical body corrosion expected for 2006 model.", "estimated_market_used_czk": 45000, "deal_score": 9, "summary_ru": "Škoda Octavia II 2006 года с пробегом почти 300к, но с отличным списком недавнего обслуживания и свежим техосмотром до 2028 года. При цене 27 000 Kč это отличный вариант для быстрой перепродажи с высокой маржой.", "check_and_bargain": "Проверить очаги коррозии на порогах и пятой двери; цена уже отличная, но попробовать сбить на переоформление до 25 000 Kč."}
+[19:05:10 +217s]   ✅ ВЫГОДНАЯ НАХОДКА — отправляю в Telegram
+[19:05:13 +220s]   → открываю лот: Škoda Octavia, 1.6MPi 75kW lpg (24900 Kč)
+[19:05:17 +224s]   ответила модель: gemini-3.1-flash-lite (deal_score=7)
+[19:05:17 +224s]   Gemini: {"is_target_item": true, "is_broken": false, "is_liquid": true, "detected_make": "Škoda", "detected_model": "Octavia", "detected_year": 2006, "detected_mileage_km": 412033, "detected_engine": "1.6 MPI 75kW", "condition_note": "Кузов имеет пробег 412к км, несмотря на ремонт ДВС 40к км назад. Автомобиль с LPG, что добавляет ликвидности для бюджетного сегмента.", "estimated_market_used_czk": 45000, "deal_score": 7, "summary_ru": "Škoda Octavia 2006 года с высоким пробегом, но свежим ремонтом мотора и ГБО. Цена в 24 900 Kč делает её отличным вариантом для перепродажи с высокой маржой.", "check_and_bargain": "Проверить состояние порогов и днища на коррозию, состояние баллона LPG и документы на ремонт двигателя; торговаться до 20 000 Kč."}
+[19:05:17 +224s]   ✅ ВЫГОДНАЯ НАХОДКА — отправляю в Telegram
+[19:05:20 +227s]   → открываю лот: DÍLY Skoda Octavia1 - 1.6 SR Tour 2006. (123456 Kč)
+[19:05:24 +231s]   ответила модель: gemini-3.1-flash-lite (deal_score=1)
+[19:05:24 +231s]   Gemini: {"is_target_item": false, "is_broken": true, "is_liquid": false, "detected_make": "Škoda", "detected_model": "Octavia", "detected_year": 2006, "detected_mileage_km": 0, "detected_engine": "1.6 MPI", "condition_note": "Продаются только запчасти (разобранный автомобиль с неисправным двигателем, заклинившим на коленвале).", "estimated_market_used_czk": 0, "deal_score": 1, "summary_ru": "Это не продажа автомобиля, а разборка остатков Skoda Octavia 2006 года с мертвым мотором. Объект не пригоден для покупки как транспортное средство.", "check_and_bargain": "Объект не предназначен для перепродажи как авто, покупка запчастей нерентабельна."}
+[19:05:24 +231s]   — не проходит критерии: not_target_item, is_broken=true, not_liquid, score=1<7, no_market
+[19:05:25 +232s]   → открываю лот: Škoda Octavia 2 combi 1.6 mpi, 75kw, r. 2006,org. Km (69999 Kč)
+[19:05:27 +234s]   × Škoda Octavia 2 combi 1.6 mpi, 75kw, r. 2006,org. : выше порога медианы (69999 Kč при медиане 69499 Kč, n=24)
+[19:05:27 +234s]   → открываю лот: Škoda Octavia 1.6 (15000 Kč)
+[19:05:31 +238s]   ответила модель: gemini-3.1-flash-lite (deal_score=4)
+[19:05:31 +238s]   Gemini: {"is_target_item": true, "is_broken": true, "is_liquid": false, "detected_make": "Škoda", "detected_model": "Octavia", "detected_year": 2003, "detected_mileage_km": 0, "detected_engine": "1.6 MPI", "condition_note": "Автомобиль без действующего техосмотра (STK), требует вложений или пригоден только на запчасти.", "estimated_market_used_czk": 25000, "deal_score": 4, "summary_ru": "Škoda Octavia I 2003 года без STK. Сделка рискованная из-за отсутствия техосмотра, что делает её малоликвидной для быстрой перепродажи как авто «на ходу».", "check_and_bargain": "Проверить состояние кузова на сквозную коррозию и наличие документов для переоформления, предлагать 10 000 - 12 000 Kč."}
+[19:05:31 +238s]   — не проходит критерии: is_broken=true, not_liquid, score=4<7, saving=10000<15000
+[19:05:31 +238s]   → открываю лот: Škoda Octavia 1.6 Mpi - nová STK (29999 Kč)
+[19:05:36 +243s]   ответила модель: gemini-3.1-flash-lite (deal_score=8)
+[19:05:36 +243s]   Gemini: {"is_target_item": true, "is_broken": false, "is_liquid": true, "detected_make": "Škoda", "detected_model": "Octavia", "detected_year": 2005, "detected_mileage_km": 302772, "detected_engine": "1.6 MPI 75kW", "condition_note": "High mileage, cosmetic defects, but mechanically maintained with new STK and solid equipment level.", "estimated_market_used_czk": 45000, "deal_score": 8, "summary_ru": "Škoda Octavia 2005 года с пробегом 302 тыс. км в хорошей комплектации и с действующим техосмотром. Цена продавца значительно ниже рыночной, что обеспечивает высокую потенциальную маржу при перепродаже.", "check_and_bargain": "Проверить состояние кузова на предмет коррозии (пороги/арки) и работу климат-контроля; просить торг на косметический ремонт."}
+[19:05:36 +243s]   ✅ ВЫГОДНАЯ НАХОДКА — отправляю в Telegram
+[19:05:39 +246s]   → открываю лот: ŠKODA OCTAVIA 1.6MPi LPG levný provoz (98000 Kč)
+[19:05:43 +250s]   ответила модель: gemini-3.1-flash-lite (deal_score=6)
+[19:05:43 +250s]   Gemini: {"is_target_item": true, "is_broken": false, "is_liquid": true, "detected_make": "Škoda", "detected_model": "Octavia II", "detected_year": 0, "detected_mileage_km": 175000, "detected_engine": "1.6 MPI", "condition_note": "Stav vypadá dle popisu velmi dobře, bez koroze, s LPG pro levný provoz.", "estimated_market_used_czk": 115000, "deal_score": 6, "summary_ru": "Škoda Octavia II s motorem 1.6 MPI a LPG při nájezdu 175 000 km. Cena je atraktivní vzhledem k nízkým provozním nákladům, potenciál pro rychlý prodej v segmentu levných vozů.", "check_and_bargain": "Prověřit platnost revize LPG, stav nádrže a korozi prahů/pátých dveří; zkusit srazit cenu na 90 000 Kč."}
+[19:05:43 +250s]   — не проходит критерии: score=6<7, price_ratio=0.85>0.75
+[19:05:43 +250s]   × Škoda Octavia, 1.6i,Klima,NOVÁ STK,ANDROID radio: дубль по отпечатку
+[19:05:43 +250s]   → открываю лот: ŠKODA OCTAVIA I 1.6i 75KW,9/2009, TOUR COMBI,BEZ KOROZE (79900 Kč)
+[19:05:46 +253s]   × ŠKODA OCTAVIA I 1.6i 75KW,9/2009, TOUR COMBI,BEZ K: выше порога медианы (79900 Kč при медиане 69499 Kč, n=24)
+[19:05:46 +253s]   → открываю лот: ŠKODA OCTAVIA II 1.6 MPi,75KW,ALU,TEMPOMAT,PDC,CLIMATRONIC. (125000 Kč)
+[19:05:48 +255s]   × ŠKODA OCTAVIA II 1.6 MPi,75KW,ALU,TEMPOMAT,PDC,CLI: выше порога медианы (125000 Kč при медиане 69499 Kč, n=24)
+[19:05:48 +255s]   → открываю лот: Škoda Octavia 1.6 MPI 75 KW, ČR, 2. maj (69000 Kč)
+[19:05:51 +258s]   × Škoda Octavia 1.6 MPI 75 KW, ČR, 2. maj: выше порога медианы (69000 Kč при медиане 69499 Kč, n=24)
+[19:05:51 +258s]   × Převodovka pro 1.6 MPI kód LVN, NVT: отдельная деталь в заголовке: «Převodovka»
+[19:05:51 +258s]   × Převodovka LVN, 1.6 MPI, 138 000km, Škoda VW Seat: отдельная деталь в заголовке: «Převodovka»
+[19:05:52 +259s]   → открываю лот: Škoda Octavia 1.6 mpi (20000 Kč)
+[19:05:57 +264s]   ответила модель: gemini-3.1-flash-lite (deal_score=9)
+[19:05:57 +264s]   Gemini: {"is_target_item": true, "is_broken": false, "is_liquid": true, "detected_make": "Škoda", "detected_model": "Octavia", "detected_year": 2005, "detected_mileage_km": 224000, "detected_engine": "1.6 MPI", "condition_note": "Used in car rental, needs minor repairs (fuses for windows, exhaust leak), otherwise functional with STK until 9/2027.", "estimated_market_used_czk": 55000, "deal_score": 9, "summary_ru": "Škoda Octavia 1.6 MPI 2005 года с реальным пробегом 224 тыс. км. Цена 25 000 Kč значительно ниже рыночной (медиана 69 500 Kč), что обеспечивает высокую маржу даже с учетом мелких вложений.", "check_and_bargain": "Проверить состояние кузова на коррозию, работу КПП и реальность пробега; торговаться с учетом затрат на ремонт электрики и выхлопной системы."}
+[19:05:57 +264s]   ✅ ВЫГОДНАЯ НАХОДКА — отправляю в Telegram
+[19:06:00 +267s]   → открываю лот: Škoda Octavia 1.6 MPi 75kw facelift ČR (25999 Kč)
+[19:06:06 +273s]   ответила модель: gemini-3.1-flash-lite (deal_score=5)
+[19:06:06 +273s]   Gemini: {"is_target_item": true, "is_broken": false, "is_liquid": false, "detected_make": "Škoda", "detected_model": "Octavia", "detected_year": 2009, "detected_mileage_km": 467963, "detected_engine": "1.6 MPI 75kW", "condition_note": "Extreme mileage, high wear expected, lacks current STK, but well-documented history in CR.", "estimated_market_used_czk": 35000, "deal_score": 5, "summary_ru": "Škoda Octavia 2009 года с пробегом почти 470 тыс. км является крайне низколиквидным активом. Покупка имеет смысл только как дешевый подменный автомобиль или под восстановление с минимальной маржой.", "check_and_bargain": "Проверить состояние кузова на коррозию, работу двигателя 1.6 MPI на расход масла и состояние КПП; торговаться до 20 000 CZK с учетом затрат на STK."}
+[19:06:06 +273s]   — не проходит критерии: not_liquid, score=5<7, saving=9001<15000
+[19:06:06 +273s] ⏱ время прогона исчерпано (handle_new_ads) — останавливаю обработку пачки
+[19:06:06 +273s] ⏱ время прогона исчерпано (bazos) — Bazoš завершён
+[19:06:08 +275s]   Sbazar [phrase=Škoda Octavia]: 2 лотов, новых: 0
+[19:06:09 +276s]   Sbazar [phrase=Octavia 1.9]: 17 лотов, новых: 15
+[19:06:09 +276s]   → открываю лот: Škoda Octavia 1,9 TDI (57000 Kč)
+[19:06:16 +283s]   ответила модель: gemini-3.1-flash-lite (deal_score=1)
+[19:06:16 +283s]   Gemini: {"is_target_item": false, "is_broken": false, "is_liquid": false, "detected_make": "Škoda", "detected_model": "Octavia", "detected_year": 0, "detected_mileage_km": 0, "detected_engine": "1.9 TDI", "condition_note": "Описание объявления содержит техническую ошибку загрузки сайта, полезная информация о состоянии авто отсутствует.", "estimated_market_used_czk": 65000, "deal_score": 1, "summary_ru": "⚠️ Возможен скам или техническая ошибка: описание не загрузилось, характеристики автомобиля невозможно верифицировать.", "check_and_bargain": "Не связываться до получения полного описания, фото и VIN номера для проверки истории в Cebia."}
+[19:06:16 +283s]   — не проходит критерии: not_target_item, not_liquid, score=1<7, price_ratio=0.88>0.75, saving=8000<15000
+[19:06:16 +283s]   → открываю лот: Škoda Octavia, 1.9 TDi 77Kw BJB Bez DPF (75000 Kč)
+[19:06:21 +288s]   ответила модель: gemini-3.1-flash-lite (deal_score=4)
+[19:06:21 +288s]   Gemini: {"is_target_item": true, "is_broken": false, "is_liquid": true, "detected_make": "Škoda", "detected_model": "Octavia", "detected_year": 0, "detected_mileage_km": 0, "detected_engine": "1.9 TDI 77kW BJB", "condition_note": "Insufficient data in advertisement due to technical loading error; status unknown.", "estimated_market_used_czk": 85000, "deal_score": 4, "summary_ru": "Škoda Octavia 1.9 TDI BJB. Объявление не содержит данных о годе и пробеге из-за ошибки загрузки, что делает оценку рискованной.", "check_and_bargain": "Проверить реальный пробег через Cebia, состояние турбины, маховика и наличие коррозии порогов; торговаться до 65 000 CZK."}
+[19:06:21 +288s]   — не проходит критерии: score=4<7, price_ratio=0.88>0.75, saving=10000<15000
+[19:06:21 +288s]   × Škoda Octavia, combi 1.9 TDI Ambiente: дубль по отпечатку
+[19:06:21 +288s]   → открываю лот: Octavia I 1.9 TDI 96kW,Tažné,Digi.klima,140 t.km. (149900 Kč)
+[19:06:26 +293s]   ответила модель: gemini-3.1-flash-lite (deal_score=3)
+[19:06:26 +293s]   Gemini: {"is_target_item": true, "is_broken": false, "is_liquid": true, "detected_make": "Skoda", "detected_model": "Octavia I", "detected_year": 0, "detected_mileage_km": 140000, "detected_engine": "1.9 TDI 96kW", "condition_note": "Пробег указан низкий для этого мотора, требует проверки по сервисной книжке или CEBIA. Описание содержит техническую ошибку загрузки сайта, состояние кузова и двигателя неизвестно.", "estimated_market_used_czk": 110000, "deal_score": 3, "summary_ru": "Skoda Octavia I с мотором 96kW является культовой, но цена продавца 149 900 Kč сильно завышена для неясного года выпуска. При текущих данных сделка невыгодна, так как рыночная цена живого экземпляра редко превышает 110-120 тысяч.", "check_and_bargain": "Проверить реальность пробега через CEBIA, осмотреть пороги на коррозию, торговаться до 100-110 тысяч Kč."}
+[19:06:26 +293s]   — не проходит критерии: score=3<7, price_ratio=1.36>0.75, saving=-39900<15000
+[19:06:27 +294s]   → открываю лот: Škoda Octavia, 1,9 TDI Elegance 4x4 (54900 Kč)
+[19:06:31 +298s]   ответила модель: gemini-3.1-flash-lite (deal_score=4)
+[19:06:31 +298s]   Gemini: {"is_target_item": true, "is_broken": false, "is_liquid": true, "detected_make": "Škoda", "detected_model": "Octavia", "detected_year": 0, "detected_mileage_km": 0, "detected_engine": "1.9 TDI", "condition_note": "Описание отсутствует из-за ошибки загрузки страницы, состояние автомобиля неизвестно.", "estimated_market_used_czk": 85000, "deal_score": 4, "summary_ru": "⚠️ В объявлении техническая ошибка загрузки данных. При цене 54 900 Kč модель 1.9 TDI 4x4 потенциально выгодна, но требует полной проверки состояния кузова и полного привода.", "check_and_bargain": "Обязательно проверить наличие STK, состояние муфты Haldex (4x4) и кузова на коррозию; торг до 45-50 тыс. Kč."}
+[19:06:31 +298s]   — не проходит критерии: score=4<7
+[19:06:31 +298s]   → открываю лот: Škoda Octavia 1.9 TDI Team Edition,Digi.klima,2008 (79900 Kč)
+[19:06:34 +301s]   × Škoda Octavia 1.9 TDI Team Edition,Digi.klima,2008: выше порога медианы (79900 Kč при медиане 69999 Kč, n=25)
+[19:06:34 +301s]   → открываю лот: Volkswagen Golf IV 4 1.9 TDI 74kW + Chip, VYVAŘENÉ (35000 Kč)
+[19:06:39 +306s]   ответила модель: gemini-3.1-flash-lite (deal_score=6)
+[19:06:39 +306s]   Gemini: {"is_target_item": true, "is_broken": false, "is_liquid": true, "detected_make": "Volkswagen", "detected_model": "Golf IV", "detected_year": 0, "detected_mileage_km": 0, "detected_engine": "1.9 TDI 74kW", "condition_note": "Автомобиль заявлен как переваренный (vyvařené), что часто означает борьбу с коррозией на порогах и днище. Подробности пробега и года отсутствуют, состояние критически зависит от качества сварочных работ.", "estimated_market_used_czk": 45000, "deal_score": 6, "summary_ru": "Классический Golf IV с легендарным мотором 1.9 TDI по очень низкой цене. При условии отсутствия сквозной коррозии и живого технического состояния, это отличный вариант для быстрой перепродажи в бюджетном сегменте.", "check_and_bargain": "Обязательно проверить качество сварных швов, состояние порогов и турбины; торговаться до 30 000 CZK, ссылаясь на отсутствие данных о пробеге и истории обслуживания."}
+[19:06:39 +306s]   — не проходит критерии: score=6<7, price_ratio=0.78>0.75, saving=10000<15000
+[19:06:40 +307s]   → открываю лот: Prodám octavii 2 1.9 tdi rv 2007 (23000 Kč)
+[19:06:44 +311s]   ответила модель: gemini-3.1-flash-lite (deal_score=3)
+[19:06:44 +311s]   Gemini: {"is_target_item": true, "is_broken": false, "is_liquid": true, "detected_make": "Skoda", "detected_model": "Octavia II", "detected_year": 2007, "detected_mileage_km": 0, "detected_engine": "1.9 TDI", "condition_note": "Описание содержит ошибку загрузки страницы, состояние автомобиля неизвестно, цена подозрительно низкая для живого экземпляра.", "estimated_market_used_czk": 65000, "deal_score": 3, "summary_ru": "⚠️ Возможен скам: цена в 23 000 Kč для Skoda Octavia II 1.9 TDI значительно ниже рынка. Объявление не содержит описания состояния, высок риск скрытых технических проблем.", "check_and_bargain": "Проверить наличие документов (TP) и состояние двигателя, не вносить предоплату до личного осмотра."}
+[19:06:44 +311s]   — не проходит критерии: score=3<7
+[19:06:44 +311s]   → открываю лот: Škoda Octavia, 1,9TDi,74kW,1.majitel,servis (129000 Kč)
+[19:06:47 +314s]   × Škoda Octavia, 1,9TDi,74kW,1.majitel,servis: выше порога медианы (129000 Kč при медиане 121950 Kč, n=50)
+[19:06:47 +314s]   → открываю лот: Octavia 1.9 Tdi (20000 Kč)
+[19:06:52 +319s]   ответила модель: gemini-3.1-flash-lite (deal_score=1)
+[19:06:52 +319s]   Gemini: {"is_target_item": false, "is_broken": true, "is_liquid": false, "detected_make": "Skoda", "detected_model": "Octavia", "detected_year": 0, "detected_mileage_km": 0, "detected_engine": "1.9 TDI", "condition_note": "В тексте объявления отсутствует описание автомобиля, присутствуют только технические ошибки загрузки страницы сайта.", "estimated_market_used_czk": 0, "deal_score": 1, "summary_ru": "⚠️ Возможен скам или техническая ошибка: объявление не содержит информации об автомобиле, кроме заголовка. Данные для оценки отсутствуют.", "check_and_bargain": "Не тратить время, объявление выглядит как невалидное или мошенническое."}
+[19:06:52 +319s]   — не проходит критерии: not_target_item, is_broken=true, not_liquid, score=1<7, no_market
+[19:06:52 +319s]   × Škoda Octavia, 1.9TDi,66kW,1.majitel,ZÁNOVNÍ: дубль по отпечатку
+[19:06:52 +319s]   → открываю лот: Škoda Octavia, 1.9TDi,77kW,4x4,6st man, tažné (110000 Kč)
+[19:06:54 +321s]   × Škoda Octavia, 1.9TDi,77kW,4x4,6st man, tažné: выше порога медианы (110000 Kč при медиане 121950 Kč, n=50)
+[19:06:54 +321s]   × Škoda Octavia 1,9: дубль по отпечатку
+[19:06:54 +321s]   → открываю лот: Škoda Ocavia (32000 Kč)
+[19:06:58 +325s]   ответила модель: gemini-3.1-flash-lite (deal_score=1)
+[19:06:58 +325s]   Gemini: {"is_target_item": false, "is_broken": true, "is_liquid": false, "detected_make": "Škoda", "detected_model": "Octavia", "detected_year": 0, "detected_mileage_km": 0, "detected_engine": "unknown", "condition_note": "Объявление содержит только техническую ошибку загрузки страницы вместо описания автомобиля, данных нет.", "estimated_market_used_czk": 0, "deal_score": 1, "summary_ru": "⚠️ Возможен скам или битая ссылка: объявление не содержит информации об автомобиле, только технический текст ошибки загрузки страницы.", "check_and_bargain": "Не тратить время, объявление информационно пустое и технически неисправное."}
+[19:06:58 +325s]   — не проходит критерии: not_target_item, is_broken=true, not_liquid, score=1<7, no_market
+[19:06:58 +325s]   × Škoda Octavia 1.9 tdi: дубль по отпечатку
+[19:06:59 +326s]   Sbazar [phrase=Octavia 1.6 MPI]: 20 лотов, новых: 20
+[19:06:59 +326s]   × Převodovka LVN 1.6 MPI, Škoda VW Seat, 138 000km: дубль по отпечатку
+[19:06:59 +326s]   → открываю лот: Octavie 1.6 75kw mpi 2003 (22000 Kč)
+[19:07:07 +334s]   ответила модель: gemini-3.1-flash-lite (deal_score=4)
+[19:07:07 +334s]   Gemini: {"is_target_item": true, "is_broken": false, "is_liquid": true, "detected_make": "Skoda", "detected_model": "Octavia", "detected_year": 2003, "detected_mileage_km": 0, "detected_engine": "1.6 MPI 75kW", "condition_note": "Недостаточно данных, информация в объявлении отсутствует из-за технической ошибки на сайте.", "estimated_market_used_czk": 35000, "deal_score": 4, "summary_ru": "Skoda Octavia 2003 года с мотором 1.6 MPI. Данных о пробеге и состоянии нет, цена низкая, но риск скрыть серьезные проблемы велик.", "check_and_bargain": "Проверить кузов на коррозию, состояние STK и наличие всех документов; торг до 18-20 тысяч."}
+[19:07:07 +334s]   — не проходит критерии: score=4<7, saving=13000<15000
+[19:07:07 +334s]   → открываю лот: Skoda Octavia (55000 Kč)
+[19:07:12 +339s]   ответила модель: gemini-3.1-flash-lite (deal_score=1)
+[19:07:12 +339s]   Gemini: {"is_target_item": false, "is_broken": true, "is_liquid": false, "detected_make": "Škoda", "detected_model": "Octavia", "detected_year": 0, "detected_mileage_km": 0, "detected_engine": "unknown", "condition_note": "Объявление содержит только техническую ошибку загрузки страницы, информация об автомобиле отсутствует.", "estimated_market_used_czk": 0, "deal_score": 1, "summary_ru": "Объявление не содержит данных об автомобиле из-за технической ошибки на стороне сайта. Информации для оценки сделки нет.", "check_and_bargain": "Объявление невалидно, необходимо связаться с продавцом для получения данных или проигнорировать."}
+[19:07:12 +339s]   — не проходит критерии: not_target_item, is_broken=true, not_liquid, score=1<7, no_market
+[19:07:13 +340s]   → открываю лот: Skoda Octavia 1,6 MPI (79000 Kč)
+[19:07:20 +347s]   ответила модель: gemini-3.1-flash-lite (deal_score=1)
+[19:07:20 +347s]   Gemini: {"is_target_item": false, "is_broken": false, "is_liquid": false, "detected_make": "Škoda", "detected_model": "Octavia", "detected_year": 0, "detected_mileage_km": 0, "detected_engine": "1.6 MPI", "condition_note": "Объявление содержит только техническую ошибку загрузки страницы сайта, данные о состоянии отсутствуют.", "estimated_market_used_czk": 0, "deal_score": 1, "summary_ru": "⚠️ Возможен скам или техническая ошибка: описание объявления отсутствует, данные для оценки не получены.", "check_and_bargain": "Невозможно оценить лот без данных, требуется связаться с продавцом для уточнения параметров."}
+[19:07:20 +347s]   — не проходит критерии: not_target_item, not_liquid, score=1<7, no_market
+[19:07:20 +347s]   → открываю лот: Škoda Octavia, 1.6 MPI (79900 Kč)
+[19:07:23 +350s]   × Škoda Octavia, 1.6 MPI: выше порога медианы (79900 Kč при медиане 89500 Kč, n=50)
+[19:07:24 +351s]   × Převodovka Golf Octavia A3 Leon 1.6 MPI: отдельная деталь в заголовке: «Převodovka»
+[19:07:24 +351s]   × Převodovka Golf Octavia A3 Leon 1.6 MPI: дубль по отпечатку
+[19:07:24 +351s]   → открываю лот: Skoda Octavia 1,6 MPI (89000 Kč)
+[19:07:30 +357s]   ответила модель: gemini-3.1-flash-lite (deal_score=1)
+[19:07:30 +357s]   Gemini: {"is_target_item": false, "is_broken": false, "is_liquid": false, "detected_make": "Škoda", "detected_model": "Octavia", "detected_year": 0, "detected_mileage_km": 0, "detected_engine": "1.6 MPI", "condition_note": "Объявление содержит только техническую ошибку загрузки страницы, информация о состоянии, годе и пробеге отсутствует.", "estimated_market_used_czk": 0, "deal_score": 1, "summary_ru": "Объявление не содержит полезной информации, так как страница сайта не прогрузилась. Продажа невозможна без данных о состоянии автомобиля.", "check_and_bargain": "Требуется связаться с продавцом для получения данных, так как в объявлении техническая ошибка."}
+[19:07:30 +357s]   — не проходит критерии: not_target_item, not_liquid, score=1<7, no_market
+[19:07:32 +359s]   → открываю лот: Škoda Octavia 1,6 MPI (45000 Kč)
+[19:07:38 +365s]   ответила модель: gemini-3.1-flash-lite (deal_score=1)
+[19:07:38 +365s]   Gemini: {"is_target_item": false, "is_broken": true, "is_liquid": false, "detected_make": "Škoda", "detected_model": "Octavia", "detected_year": 0, "detected_mileage_km": 0, "detected_engine": "1.6 MPI", "condition_note": "Объявление содержит техническую ошибку загрузки страницы сайта, данные о состоянии, годе и пробеге отсутствуют.", "estimated_market_used_czk": 89500, "deal_score": 1, "summary_ru": "⚠️ Возможен скам или технический сбой: описание отсутствует, данные о машине невозможно подтвердить.", "check_and_bargain": "Не связываться до получения адекватного описания и фотографий, не переводить предоплату."}
+[19:07:38 +365s]   — не проходит критерии: not_target_item, is_broken=true, not_liquid, score=1<7
+[19:07:38 +365s]   × Převodovka Golf Octavia A3 Leon 1.6 MPI GVY: дубль по отпечатку
+[19:07:38 +365s]   → открываю лот: ŠKODA OCTAVIA II 1.6 MPi,75KW,ALU,PDC,CLIMATRONIC. (125000 Kč)
+[19:07:41 +368s]   × ŠKODA OCTAVIA II 1.6 MPi,75KW,ALU,PDC,CLIMATRONIC.: выше порога медианы (125000 Kč при медиане 89500 Kč, n=50)
+[19:07:41 +368s]   × Škoda Octavia, 1.6 MPI: дубль по отпечатку
+[19:07:41 +368s]   × Škoda Octavia, 1.6 Mpi: дубль по отпечатку
+[19:07:42 +369s]   → открываю лот: Škoda Octavia II 1.6 MPI (80000 Kč)
+[19:07:45 +372s]   × Škoda Octavia II 1.6 MPI: выше порога медианы (80000 Kč при медиане 89500 Kč, n=50)
+[19:07:47 +373s]   × PŘEVODOVKA FVH  - 1.6 MPI, FSI - 20637: отдельная деталь в заголовке: «PŘEVODOVKA»
+[19:07:47 +373s]   → открываю лот: Škoda Octavia 1.6 MPI 74kW motor AKL kompletní (10000 Kč)
+[19:07:51 +378s]   ответила модель: gemini-3.1-flash-lite (deal_score=1)
+[19:07:51 +378s]   Gemini: {"is_target_item": false, "is_broken": true, "is_liquid": false, "detected_make": "Škoda", "detected_model": "Octavia", "detected_year": 0, "detected_mileage_km": 0, "detected_engine": "1.6 MPI 74kW", "condition_note": "Продается только двигатель AKL, а не автомобиль целиком.", "estimated_market_used_czk": 0, "deal_score": 1, "summary_ru": "Это объявление о продаже запчасти (двигателя), а не комплектного автомобиля. Сделка для перепродажи машины невозможна.", "check_and_bargain": "Не актуально для покупки автомобиля, так как продается только агрегат."}
+[19:07:51 +378s]   — не проходит критерии: not_target_item, is_broken=true, not_liquid, score=1<7, no_market
+[19:07:51 +378s]   → открываю лот: Škoda Octavia 2 facelift, 1.6 MPI (90000 Kč)
+[19:07:53 +380s]   × Škoda Octavia 2 facelift, 1.6 MPI: выше порога медианы (90000 Kč при медиане 89500 Kč, n=50)
+[19:07:53 +380s]   → открываю лот: Škoda Octavia, 1.6 MPI (27900 Kč)
+[19:07:59 +386s]   ответила модель: gemini-3.1-flash-lite (deal_score=1)
+[19:07:59 +386s]   Gemini: {"is_target_item": false, "is_broken": true, "is_liquid": false, "detected_make": "Škoda", "detected_model": "Octavia", "detected_year": 0, "detected_mileage_km": 0, "detected_engine": "1.6 MPI", "condition_note": "Невозможно определить состояние и характеристики из-за технической ошибки на сайте в описании объявления.", "estimated_market_used_czk": 0, "deal_score": 1, "summary_ru": "⚠️ Возможен скам или технический сбой: описание объявления отсутствует, содержит системные ошибки загрузки страницы. Невозможно оценить состояние и целесообразность покупки.", "check_and_bargain": "Не звонить, не вносить предоплату, объявление не содержит полезной информации."}
+[19:07:59 +386s]   — не проходит критерии: not_target_item, is_broken=true, not_liquid, score=1<7, no_market
+[19:07:59 +386s]   × Převodovka Golf Octavia A3 Leon 1.6 MPI: дубль по отпечатку
+[19:07:59 +386s]   → открываю лот: Škoda Octavia, 1,6 MPi (29999 Kč)
+[19:08:05 +392s]   ответила модель: gemini-3.1-flash-lite (deal_score=1)
+[19:08:05 +392s]   Gemini: {"is_target_item": false, "is_broken": true, "is_liquid": false, "detected_make": "Škoda", "detected_model": "Octavia", "detected_year": 0, "detected_mileage_km": 0, "detected_engine": "1.6 MPI", "condition_note": "Объявление содержит только техническую ошибку загрузки сайта без описания состояния авто, года или пробега.", "estimated_market_used_czk": 0, "deal_score": 1, "summary_ru": "⚠️ Возможен скам или технический сбой: описание отсутствует, данные о машине недоступны. Вкладывать средства в такой лот нельзя.", "check_and_bargain": "Не тратить время, так как продавец не предоставил никакой информации о состоянии ТС."}
+[19:08:05 +392s]   — не проходит критерии: not_target_item, is_broken=true, not_liquid, score=1<7, no_market
+[19:08:06 +392s]   Sbazar [phrase=Škoda Fabia]: 9 лотов, новых: 9
+[19:08:06 +392s]   → открываю лот: Škoda Fabia, 1.2TSi 73500KM (112800 Kč)
+[19:08:10 +397s]   ответила модель: gemini-3.1-flash-lite (deal_score=3)
+[19:08:10 +397s]   Gemini: {"is_target_item": true, "is_broken": false, "is_liquid": true, "detected_make": "Škoda", "detected_model": "Fabia", "detected_year": 0, "detected_mileage_km": 73500, "detected_engine": "1.2 TSI", "condition_note": "Insufficient data due to broken description text, status unknown", "estimated_market_used_czk": 115000, "deal_score": 3, "summary_ru": "⚠️ Техническая информация в описании отсутствует, данные повреждены. Из-за отсутствия года выпуска и технического состояния сделка имеет высокий риск.", "check_and_bargain": "Обязательно проверить состояние двигателя TSI (ГРМ, турбина), кузов на наличие коррозии и реальность пробега, торг уместен после оценки состояния."}
+[19:08:10 +397s]   — не проходит критерии: score=3<7, price_ratio=0.98>0.75, saving=2200<15000
+[19:08:11 +398s]   → открываю лот: Škoda fabia (34900 Kč)
+[19:08:15 +402s]   ответила модель: gemini-3.1-flash-lite (deal_score=1)
+[19:08:15 +402s]   Gemini: {"is_target_item": false, "is_broken": true, "is_liquid": false, "detected_make": "Škoda", "detected_model": "Fabia", "detected_year": 0, "detected_mileage_km": 0, "detected_engine": "unknown", "condition_note": "Объявление не содержит описания автомобиля, вместо этого загрузилась системная ошибка технического характера сайта Sbazar.", "estimated_market_used_czk": 0, "deal_score": 1, "summary_ru": "⚠️ Возможен скам или технический сбой: в описании отсутствуют данные об автомобиле, страница выдает ошибку загрузки. Невозможно оценить состояние и целесообразность покупки.", "check_and_bargain": "Не звонить по объявлению, так как информация об авто отсутствует, а страница содержит техническую ошибку."}
+[19:08:15 +402s]   — не проходит критерии: not_target_item, is_broken=true, not_liquid, score=1<7, no_market
+[19:08:16 +403s]   × Prodám škodu Fabií 1.2 htp tel. 721130066: пустая карточка
+[19:08:20 +407s]   → открываю лот: ŠKODA FABIA 1.2i ČR ,pouze 104tis.km (33000 Kč)
+[19:08:26 +413s]   ответила модель: gemini-3.1-flash-lite (deal_score=6)
+[19:08:26 +413s]   Gemini: {"is_target_item": true, "is_broken": false, "is_liquid": true, "detected_make": "Škoda", "detected_model": "Fabia", "detected_year": 0, "detected_mileage_km": 104000, "detected_engine": "1.2i", "condition_note": "Description content is missing due to technical error on site, car appears to be a standard budget Fabia.", "estimated_market_used_czk": 55000, "deal_score": 6, "summary_ru": "Škoda Fabia 1.2i с заявленным пробегом 104 тыс. км. Цена 33 000 крон значительно ниже рыночной, но из-за отсутствия деталей в описании требуется тщательная проверка состояния.", "check_and_bargain": "Проверить на коррозию порогов и работу двигателя 1.2 HTP, торговаться до 30 000 крон с учетом потенциальных вложений в сервис."}
+[19:08:26 +413s]   — не проходит критерии: score=6<7
+[19:08:26 +413s]   → открываю лот: Škoda Fabia, 1.2TSi NOVÉ ROZVODY (119900 Kč)
+[19:08:31 +418s]   ответила модель: gemini-3.1-flash-lite (deal_score=5)
+[19:08:31 +418s]   Gemini: {"is_target_item": true, "is_broken": false, "is_liquid": true, "detected_make": "Škoda", "detected_model": "Fabia", "detected_year": 0, "detected_mileage_km": 0, "detected_engine": "1.2 TSI", "condition_note": "Описание отсутствует из-за технической ошибки на сайте. Указана только замена ГРМ, что является плюсом для 1.2 TSI.", "estimated_market_used_czk": 115000, "deal_score": 5, "summary_ru": "Škoda Fabia 1.2 TSI, состояние по тексту не определено из-за ошибки загрузки страницы. Цена близка к рыночной медиане, покупка без осмотра не рекомендуется.", "check_and_bargain": "Обязательно проверить цепь ГРМ/турбину, год выпуска и пробег; торговаться до 105 000 CZK из-за неопределенности."}
+[19:08:31 +418s]   — не проходит критерии: score=5<7, price_ratio=1.04>0.75, saving=-4900<15000
+[19:08:31 +418s]   → открываю лот: Škoda Fabia, 1.2TSi PO SERVISU (98800 Kč)
+[19:08:34 +421s] ⏱ время прогона исчерпано (gemini) — Sbazar завершён
+[19:08:34 +421s] Сводка: карточек=400, не по цене=241, новых=103, дублей=11, стоп-фильтр=10, пустых=1, выше медианы=14, Gemini=61 (ok=60), TG=8
+[19:08:34 +421s] Проход завершён за 421 с
