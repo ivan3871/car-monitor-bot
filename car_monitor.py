@@ -196,13 +196,11 @@ USE_BRAND_PREFILTER = False
 # --- Gemini ---
 GEMINI_API_KEY = os.environ.get("GEMINI_API_KEY", "").strip()
 ALLOWED_GEMINI_MODELS = [
-    "gemini-3.1-flash-lite",
-    "gemini-3.1-flash-lite-preview",
     "gemini-3.5-flash-lite",
     "gemini-3-flash-preview",
     "gemini-flash-latest",
-    "gemini-2.5-flash-lite",
-    "gemini-2.5-flash",
+    "gemini-3.1-flash-lite",
+    "gemini-3.1-flash-lite-preview",
 ]
 GEMINI_MODELS = list(ALLOWED_GEMINI_MODELS)
 GEMINI_MODEL_BLACKLIST = set()
@@ -947,6 +945,22 @@ def _sbazar_json_ld(soup):
     return facts, descs
 
 
+SBAZAR_ERROR_RE = re.compile(
+    r"(?:seznam\s+cmp|chyba\s+na[čc][íi]t[áa]n[íi]|blokov[áa]n[íi]\s+(?:skript|reklam)|"
+    r"povolte\s+javascript|enable\s+javascript|roz[šs][íi][řr]en[íi]\s+prohl[íi][žz]e[čc]e|"
+    r"anonymn[íi]\s+re[žz]im|vpn\s+nebo\s+proxy|nepoda[řr]ilo\s+se\s+na[čc][íi]st|"
+    r"zkuste\s+to\s+pros[íi]m\s+znovu|zabezpe[čc]en[íi]\s+prohl[íi][žz]e[čc]e|cloudflare|"
+    r"nastaven[íi]\s+soukrom[íi]|souhlas\s+s\s+cookies)",
+    re.I,
+)
+
+
+def is_sbazar_error_text(text):
+    if not text:
+        return False
+    return bool(SBAZAR_ERROR_RE.search(text))
+
+
 def parse_sbazar_detail(html):
     soup = BeautifulSoup(html, "html.parser")
     facts, descs = _sbazar_json_ld(soup)
@@ -985,9 +999,9 @@ def parse_sbazar_detail(html):
     # длинные тексты первыми среди описаний, дубли и вложенные куски выбрасываем
     kept_desc = []
     for d in sorted((clean(d) for d in descs), key=len, reverse=True):
-        if d and not any(d.rstrip(".… ") in k for k in kept_desc):
+        if d and not is_sbazar_error_text(d) and not any(d.rstrip(".… ") in k for k in kept_desc):
             kept_desc.append(d)
-    unique_facts = list(dict.fromkeys(clean(f) for f in facts if clean(f)))
+    unique_facts = list(dict.fromkeys(clean(f) for f in facts if clean(f) and not is_sbazar_error_text(f)))
     # характеристики идут первыми: обрезка не должна их потерять
     facts_text = " | ".join(unique_facts)[:1500]
     return " | ".join(x for x in [facts_text] + kept_desc if x)[:5000]
@@ -1573,10 +1587,17 @@ def evaluate(conn, ad, prices):
             desc = parse_sbazar_detail(html)
     if ad.get("source") == "sbazar":
         api_text = ad.get("api_text") or ""
-        if api_text and api_text not in desc:
+        if is_sbazar_error_text(desc):
+            desc = ""
+        if api_text and not is_sbazar_error_text(api_text) and api_text not in desc:
             desc = (desc + " | " + api_text).strip(" |")[:6000]
     if not desc:
-        desc = ad.get("snippet", "")
+        snip = ad.get("snippet", "")
+        desc = "" if (ad.get("source") == "sbazar" and is_sbazar_error_text(snip)) else snip
+    if ad.get("source") == "sbazar" and not desc.strip() and not (ad.get("year") and ad.get("mileage_km")):
+        STATS["empty_skip"] += 1
+        log("  × %s: Sbazar не отдал описание (заглушка/CMP), пропускаю без траты Gemini" % ad["title"][:50])
+        return True
 
     if is_too_empty_card(ad, desc):
         STATS["empty_skip"] += 1
