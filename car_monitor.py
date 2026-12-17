@@ -46,13 +46,21 @@ CAR_SEARCH_QUERIES = [
     "Škoda Fabia", "Fabia 1.9 TDI", "Fabia 1.4",
     "Škoda Superb", "Superb 2.0 TDI", "Superb 1.9 TDI",
     "Škoda Yeti", "Škoda Roomster", "Škoda Rapid",
-    # Toyota
+    # Японцы (максимальный охват до 200 000 Kč)
     "Toyota", "Toyota Corolla", "Toyota Auris", "Toyota Avensis", "Toyota Yaris", "Toyota Camry",
-    # Honda
-    "Honda", "Honda Civic", "Honda Accord",
+    "Toyota RAV4", "Toyota Prius",
+    "Honda", "Honda Civic", "Honda Accord", "Honda CR-V", "Honda Jazz",
+    "Mazda", "Mazda 3", "Mazda 6",
+    "Nissan", "Nissan Qashqai",
+    "Suzuki", "Suzuki Swift", "Suzuki SX4",
+    "Subaru", "Subaru Forester", "Subaru Impreza",
+    "Mitsubishi", "Mitsubishi Lancer", "Mitsubishi Outlander",
+    # Корейцы (максимальный охват до 200 000 Kč)
+    "Hyundai i30", "Hyundai i20", "Hyundai Tucson", "Hyundai i40",
+    "Kia Ceed", "Kia Rio", "Kia Sportage", "Kia Picanto",
     # Остальные ходовые марки
     "Volkswagen", "VW Golf", "VW Passat", "BMW", "Audi", "Mercedes",
-    "Ford", "Ford Focus", "Renault", "Peugeot", "Hyundai i30", "Kia Ceed",
+    "Ford", "Ford Focus", "Renault", "Peugeot",
 ]
 BAZOS_CATEGORY_URLS = ["https://auto.bazos.cz/"] + [
     "https://auto.bazos.cz/?hledat=%s" % quote_plus(q) for q in CAR_SEARCH_QUERIES
@@ -123,8 +131,10 @@ TITLE_ONLY_STOP_WORDS = [
 
 CAR_TITLE_MARKERS_RE = re.compile(
     r"\b(?:škoda|skoda|octavia|fabia|superb|kodiaq|karoq|scala|kamiq|yeti|roomster|rapid|"
-    r"toyota|corolla|auris|avensis|yaris|rav4|camry|hilux|proace|"
+    r"toyota|corolla|auris|avensis|yaris|rav4|camry|prius|hilux|proace|"
     r"honda|civic|accord|cr-v|crv|hr-v|hrv|jazz|"
+    r"mazda|nissan|qashqai|suzuki|swift|sx4|subaru|forester|impreza|mitsubishi|lancer|outlander|"
+    r"hyundai|tucson|i20|i30|i40|kia|ceed|rio|sportage|picanto|"
     r"volkswagen|vw|golf|passat|tiguan|touran|polo|sharan|arteon|transporter|multivan|caddy|"
     r"bmw|audi|mercedes|ford|focus|mondeo|fiesta|kuga|s-max|galaxy|transit|ranger|"
     r"renault|megane|mégane|clio|scenic|scénic|laguna|kadjar|trafic|master|kangoo|"
@@ -1923,7 +1933,13 @@ def dry_run():
         "Škoda Superb", "Superb 2.0 TDI", "Superb 1.9 TDI",
         "Škoda Yeti", "Škoda Roomster", "Škoda Rapid",
         "Toyota Corolla", "Toyota Auris", "Toyota Avensis",
-        "Toyota Yaris", "Toyota Camry", "Honda Civic", "Honda Accord",
+        "Toyota Yaris", "Toyota Camry", "Toyota RAV4", "Toyota Prius",
+        "Honda Civic", "Honda Accord", "Honda CR-V", "Honda Jazz",
+        "Mazda 3", "Mazda 6", "Nissan Qashqai",
+        "Suzuki Swift", "Suzuki SX4", "Subaru Forester", "Subaru Impreza",
+        "Mitsubishi Lancer", "Mitsubishi Outlander",
+        "Hyundai i30", "Hyundai i20", "Hyundai Tucson", "Hyundai i40",
+        "Kia Ceed", "Kia Rio", "Kia Sportage", "Kia Picanto",
     ):
         check("запрос %s" % q, q in SBAZAR_SEARCH_KEYWORDS
               and "https://auto.bazos.cz/?hledat=%s" % quote_plus(q) in BAZOS_CATEGORY_URLS, True)
