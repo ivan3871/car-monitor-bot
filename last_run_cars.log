@@ -1,282 +1,243 @@
-[01:15:51 +0s] Старт авто-монитора. База: /home/runner/work/car-monitor-bot/car-monitor-bot/cars_seen.db
-[01:15:52 +0s] Модели Gemini (доступные ключу): gemini-3.1-flash-lite, gemini-3.1-flash-lite-preview, gemini-3.5-flash-lite, gemini-3-flash-preview, gemini-flash-latest, gemini-2.5-flash-lite, gemini-2.5-flash
-[01:15:52 +0s] Категория Bazoš [стр.1]: https://auto.bazos.cz/?hledat=Nissan+Qashqai
-[01:15:54 +2s]   карточек: 40, подходит по цене: 17, новых: 14
-[01:15:54 +2s]   × Nissan Qashqai +2 2.0i MAN 1.MAJITEL TAŽNÉ KAMERA : дубль по отпечатку
-[01:15:54 +2s]   × Nissan Qashqai +2 2.0i MANUÁL 1MAJITEL TAŽNÉ KAMER: дубль по отпечатку
-[01:15:54 +2s]   × Nissan Qashqai +2 2.0i MANUÁL 1MAJITEL TAŽNÉ PANOR: дубль по отпечатку
-[01:15:54 +2s]   → открываю лот: Nissan Qashqai II 1.6i Plná výbava,12/2013,Koupeno v ČR (128000 Kč)
-[01:15:56 +4s]   модель gemini-3.1-flash-lite: HTTP 429 (суточный лимит)
-[01:16:01 +9s]   модель gemini-3.1-flash-lite-preview: HTTP 429 (суточный лимит)
-[01:16:06 +14s]   ответила модель: gemini-3.5-flash-lite (deal_score=7)
-[01:16:06 +14s]   Gemini: {"is_target_item": true, "is_broken": false, "is_liquid": true, "detected_make": "Nissan", "detected_model": "Qashqai", "detected_year": 2013, "detected_mileage_km": 210000, "detected_engine": "1.6i 86kW", "condition_note": "Куплен в ČR, отличное состояние, без коррозии, богатая комплектация (кожа, навигация, подогрев), новая STK до 12/2027.", "estimated_market_used_czk": 155000, "deal_score": 7, "summary_ru": "Nissan Qashqai 2013 года с пробегом 210 тыс. км в хорошей комплектации и чешской историей. Цена ниже рынка на ~18%, что оставляет отличную маржу для перепродажи.", "check_and_bargain": "Проверить ходовую и работу двигателя, торг на месте до 120 000 Kč."}
-[01:16:06 +14s]   — не проходит критерии: price_ratio=0.83>0.75
-[01:16:06 +14s]   → открываю лот: Letní alu orig Hyundai 5x114,3 6,5Jx17 ET51 DOT 0524 TPMS (13000 Kč)
-[01:16:10 +18s]   ответила модель: gemini-3.5-flash-lite (deal_score=1)
-[01:16:10 +18s]   Gemini: {"is_target_item": false, "is_broken": false, "is_liquid": false, "detected_make": "Hyundai", "detected_model": "Alu kola 17", "detected_year": 0, "detected_mileage_km": 0, "detected_engine": "N/A", "condition_note": "Продаются летние алюминиевые диски с шинами Vredestein (DOT 0524) и датчиками TPMS в хорошем состоянии.", "estimated_market_used_czk": 13000, "deal_score": 1, "summary_ru": "В объявлении предлагается комплект легкосплавных дисков с шинами и датчиками давления, а не автомобиль.", "check_and_bargain": "Не относится к покупке автомобилей, сделка не интересна для перепродажи машин."}
-[01:16:10 +18s]   — не проходит критерии: not_target_item, not_liquid, score=1<7, price_ratio=1.00>0.75, saving=0<15000
-[01:16:10 +18s]   × alu kola Nissan Qashqai 18" 5x114,3  215/55/18 (ZD: отдельная деталь в заголовке: «alu kola»
-[01:16:10 +18s]   × ALU kola 5x114.3 R17 (P639): отдельная деталь в заголовке: «ALU kola»
-[01:16:10 +18s]   → открываю лот: Nissan Qashqai 1.6dCi 96KW Acenta 3/2013 (185000 Kč)
-[01:16:19 +27s]   ответила модель: gemini-3.5-flash-lite (deal_score=6)
-[01:16:19 +27s]   Gemini: {"is_target_item": true, "is_broken": false, "is_liquid": true, "detected_make": "Nissan", "detected_model": "Qashqai", "detected_year": 2013, "detected_mileage_km": 109546, "detected_engine": "1.6dCi 96kW", "condition_note": "Хорошее состояние, небольшой для своих лет пробег (около 110 тыс. км), богатая комплектация включая камеры кругового обзора AVM и панорамный/климатический пакет.", "estimated_market_used_czk": 210000, "deal_score": 6, "summary_ru": "Nissan Qashqai 2013 года с надежным дизелем 1.6dCi и низким пробегом 109 тыс. км продается за 185 000 Kč при рыночной цене около 210 000 Kč. Хороший вариант для перепродажи с умеренной маржей.", "check_and_bargain": "Проверить работу сажевого фильтра (DPF), форсунок и подвески; просить скидку 10-15 тысяч крон на мелкие дефекты и возможное ТО."}
-[01:16:19 +27s]   — не проходит критерии: score=6<7, price_ratio=0.88>0.75
-[01:16:19 +27s]   → открываю лот: Nissan Qashqai (125000 Kč)
-[01:16:26 +34s]   ответила модель: gemini-3.5-flash-lite (deal_score=6)
-[01:16:26 +34s]   Gemini: {"is_target_item": true, "is_broken": false, "is_liquid": true, "detected_make": "Nissan", "detected_model": "Qashqai", "detected_year": 2012, "detected_mileage_km": 330500, "detected_engine": "1.6 / 2.0 benzin + LPG", "condition_note": "Пробег высокий (330 тыс. км), но при 315 тыс. была замена двигателя с пробегом 86 тыс. км, сцепления, форсунок и тормозов. Есть газ (LPG до 2035) и свежий STK до 2028 года, богатая комплектация с панорамой и фаркопом.", "estimated_market_used_czk": 145000, "deal_score": 6, "summary_ru": "Nissan Qashqai 2012 года с ГБО и свежим мотором. Пробег кузова большой (330k), но основные агрегаты обслужены, цена ниже рынка.", "check_and_bargain": "Проверить документы на замену мотора, работу ГБО и состояние кузова, торговаться до 115-120 тыс. Kč."}
-[01:16:26 +34s]   — не проходит критерии: score=6<7, price_ratio=0.86>0.75
-[01:16:26 +34s]   × ALU kola 5x114.3 R17 (P634): отдельная деталь в заголовке: «ALU kola»
-[01:16:26 +34s]   → открываю лот: Prodám Nissan Qashqai 1,5 dci (59000 Kč)
-[01:16:33 +41s]   ответила модель: gemini-3.5-flash-lite (deal_score=8)
-[01:16:33 +41s]   Gemini: {"is_target_item": true, "is_broken": false, "is_liquid": true, "detected_make": "Nissan", "detected_model": "Qashqai", "detected_year": 2009, "detected_mileage_km": 145000, "detected_engine": "1.5 dCi", "condition_note": "Импорт из Италии, кузов без коррозии, комплект зимней и летней резины, полностью функционален.", "estimated_market_used_czk": 110000, "deal_score": 8, "summary_ru": "Nissan Qashqai 2009 года с дизелем 1.5 dCi и пробегом 145 тыс. км продается всего за 59 000 Kč при рыночной цене около 110 000 Kč. Отличная маржа для быстрой перепродажи благодаря отсутствию коррозии и итальянскому происхождению.", "check_and_bargain": "Проверить форсунки, турбину и сажевый фильтр (DPF), документы из Италии; торг символический на переоформление."}
-[01:16:33 +41s]   ✅ ВЫГОДНАЯ НАХОДКА — отправляю в Telegram
-[01:16:35 +43s]   × Nissan Qashqai 1,5 DCI: запчасти/аренда: «náhradní díly»
-[01:16:35 +43s]   → открываю лот: Original alu Nissan Qashqai  215/55/18 95% (15000 Kč)
-[01:16:39 +47s]   ответила модель: gemini-3.5-flash-lite (deal_score=1)
-[01:16:39 +47s]   Gemini: {"is_target_item": false, "is_broken": false, "is_liquid": false, "detected_make": "Nissan", "detected_model": "Qashqai", "detected_year": 0, "detected_mileage_km": 0, "detected_engine": "", "condition_note": "Продаются только колесные диски с летней резиной R18", "estimated_market_used_czk": 0, "deal_score": 1, "summary_ru": "В объявлении продаются колесные диски с шинами для Nissan Qashqai, а не сам автомобиль.", "check_and_bargain": "Неприменимо, так как это запчасти."}
-[01:16:39 +47s]   — не проходит критерии: not_target_item, not_liquid, score=1<7, no_market
-[01:16:39 +47s]   → открываю лот: Nissan Qashqai 1.5 DCi 1. maj ČR digi klima (76999 Kč)
-[01:16:43 +51s]   ответила модель: gemini-3.5-flash-lite (deal_score=6)
-[01:16:43 +51s]   Gemini: {"is_target_item": true, "is_broken": false, "is_liquid": true, "detected_make": "Nissan", "detected_model": "Qashqai", "detected_year": 2007, "detected_mileage_km": 223350, "detected_engine": "1.5 dCi 78kW", "condition_note": "Původ ČR, jeden majitel, nové brzdy, baterie a pneumatiky, STK do 07/2027.", "estimated_market_used_czk": 95000, "deal_score": 6, "summary_ru": "Nissan Qashqai 2007 года с чешской историей, пробегом 223 тыс. км и свежим обслуживанием продается за 76 999 Kč при рыночной цене около 95 000 Kč. Небольшая скидка при хорошем состоянии и чешском происхождении делает авто ликвидным для быстрой перепродажи.", "check_and_bargain": "Проверить состояние турбины, форсунок и ходовой части, торговаться за мелкие косметические дефекты до 70 000 Kč."}
-[01:16:43 +51s]   — не проходит критерии: score=6<7, price_ratio=0.81>0.75
-[01:16:43 +51s] Категория Bazoš [стр.2]: https://auto.bazos.cz/?hledat=Nissan+Qashqai&start=40
-[01:16:46 +54s]   карточек: 40, подходит по цене: 17, новых: 0
-[01:16:46 +54s] Категория Bazoš [стр.1]: https://auto.bazos.cz/?hledat=Suzuki
-[01:16:49 +57s]   карточек: 40, подходит по цене: 20, новых: 17
-[01:16:49 +57s]   → открываю лот: Suzuki Jimny, 1,3, 4x4, červený (175000 Kč)
-[01:16:53 +61s]   ответила модель: gemini-3.5-flash-lite (deal_score=6)
-[01:16:53 +61s]   Gemini: {"is_target_item": true, "is_broken": false, "is_liquid": true, "detected_make": "Suzuki", "detected_model": "Jimny", "detected_year": 2005, "detected_mileage_km": 47000, "detected_engine": "1.3 63 kW", "condition_note": "Отличное состояние, гаражное хранение, минимальный пробег 47 тыс. км, сделан антикор и свежий сервис.", "estimated_market_used_czk": 210000, "deal_score": 6, "summary_ru": "Suzuki Jimny 2005 года с уникально малым пробегом 47 тыс. км и свежим обслуживанием. Цена 175 000 Kč без ДТП дает хорошую ликвидность для перепродажи.", "check_and_bargain": "Проверить раму на предмет скрытой коррозии и подлинность пробега, торг на месте до 5-10 тыс. Kč."}
-[01:16:53 +61s]   — не проходит критерии: score=6<7, price_ratio=0.83>0.75
-[01:16:53 +61s]   → открываю лот: suzuki jimny 4x4   84 000 najeto  ( velmi pekny stav ) (145000 Kč)
-[01:16:57 +65s]   ответила модель: gemini-3.5-flash-lite (deal_score=6)
-[01:16:57 +65s]   Gemini: {"is_target_item": true, "is_broken": false, "is_liquid": true, "detected_make": "Suzuki", "detected_model": "Jimny", "detected_year": 2000, "detected_mileage_km": 84000, "detected_engine": "1.3 benzin 59 kW", "condition_note": "Отличное состояние, рама обработана антикором, много новых деталей (подвеска, тормоза, батарея), STK до конца 2028 года.", "estimated_market_used_czk": 175000, "deal_score": 6, "summary_ru": "Suzuki Jimny 2000 года с маленьким пробегом 84 тыс. км и свежей STK до 2028 года выставлен за 145 000 Kč. Машина в отличном ухоженном состоянии с обслуженными мостами и рамой, ликвидность на Bazoš отличная.", "check_and_bargain": "Проверить номер рамы (коррозия) и работу полного привода (4x4), попробовать скинуть 5-10 тысяч на оформление."}
-[01:16:57 +65s]   — не проходит критерии: score=6<7, price_ratio=0.83>0.75
-[01:16:57 +65s]   → открываю лот: SUZUKI SWIFT 1.6i 136 PS SPORT MANUÁL BI-XENON ALU 17-KEYLES (189900 Kč)
-[01:17:04 +72s]   ответила модель: gemini-3.5-flash-lite (deal_score=5)
-[01:17:04 +72s]   Gemini: {"is_target_item": true, "is_broken": false, "is_liquid": true, "detected_make": "Suzuki", "detected_model": "Swift Sport", "detected_year": 2016, "detected_mileage_km": 182400, "detected_engine": "1.6i 100kW", "condition_note": "1. majitel, velmi dobrý stav, pravidelná servisní historie, STK do 06/2028, bohatá výbava včetně bi-xenonů a keyless.", "estimated_market_used_czk": 180000, "deal_score": 5, "summary_ru": "Suzuki Swift Sport 2016 с пробегом 182 тыс. км в хорошем состоянии и с прозрачной историей. Цена продавца немного выше рыночной медианы из-за пробега, поэтому пространства для быстрой перепродажи с маржой почти нет.", "check_and_bargain": "Проверить работу КПП, состояние подвески и тормозов, сделать диагностику двигателя; торговаться на 10-15 тыс. крон из-за пробега."}
-[01:17:04 +72s]   — не проходит критерии: score=5<7, price_ratio=1.05>0.75, saving=-9900<15000
-[01:17:04 +72s]   → открываю лот: Suzuki Grand Vitara 2006 1.9D 4x4 manuál CZ 1. maj. (69000 Kč)
-[01:17:07 +75s]   ответила модель: gemini-3.5-flash-lite (deal_score=8)
-[01:17:07 +75s]   Gemini: {"is_target_item": true, "is_broken": false, "is_liquid": true, "detected_make": "Suzuki", "detected_model": "Grand Vitara", "detected_year": 2006, "detected_mileage_km": 239000, "detected_engine": "1.9 DDiS 95kW", "condition_note": "Куплена в Чехии, 1-й владелец, пробег подтвержден техосмотром, STK до 1/2028, постоянный полный привод с блокировкой.", "estimated_market_used_czk": 115000, "deal_score": 8, "summary_ru": "Suzuki Grand Vitara 2006 года с дизелем 1.9 DDiS, пробегом 239 тыс. км и чешской историей от первого владельца. Цена 69 000 Kč значительно ниже рынка, что оставляет отличную маржу для перепродажи.", "check_and_bargain": "Проверить работу турбины, сажевого фильтра и состояние полного привода, торг на месте до 5000 Kč."}
-[01:17:07 +75s]   ✅ ВЫГОДНАЯ НАХОДКА — отправляю в Telegram
-[01:17:08 +76s]   → открываю лот: Suzuki jimny,1.3i,rv.2005,4x4,160tkm,koup.v ČR,TZ (129900 Kč)
-[01:17:14 +82s]   ответила модель: gemini-3.5-flash-lite (deal_score=7)
-[01:17:14 +82s]   Gemini: {"is_target_item": true, "is_broken": false, "is_liquid": true, "detected_make": "Suzuki", "detected_model": "Jimny", "detected_year": 2005, "detected_mileage_km": 160000, "detected_engine": "1.3i 63kW", "condition_note": "Куплен в ČR, без коррозии, новая сцепка, тормоза и передние цапфы, свежий STK до 11/2028.", "estimated_market_used_czk": 160000, "deal_score": 7, "summary_ru": "Suzuki Jimny 2005 года с пробегом 160 тыс. км в отличном состоянии и с новым STK. Цена ниже рынка для живых экземпляров, высокая ликвидность в Чехии.", "check_and_bargain": "Проверить работу подключаемого полного привода, состояние рамы в районе задних амортизаторов, торг минимальный."}
-[01:17:14 +82s]   — не проходит критерии: price_ratio=0.81>0.75
-[01:17:14 +82s]   × prodám nová al kola 17 5x114,3 na SUZUKI: отдельная деталь в заголовке: «al kola»
-[01:17:14 +82s]   × prodám nová al kola 17 5x114,3 na SUZUKI: отдельная деталь в заголовке: «al kola»
-[01:17:14 +82s]   → открываю лот: Suzuki Grand Vitara 4x4 2.4i,124kw, nová STK. (69999 Kč)
-[01:17:20 +88s]   ответила модель: gemini-3.5-flash-lite (deal_score=8)
-[01:17:20 +88s]   Gemini: {"is_target_item": true, "is_broken": false, "is_liquid": true, "detected_make": "Suzuki", "detected_model": "Grand Vitara", "detected_year": 2010, "detected_mileage_km": 300000, "detected_engine": "2.4i 124kW", "condition_note": "Хорошая комплектация с полным приводом и понижайкой, новая STK, но большой пробег 300 тыс. км для атмосферного бензина 2.4.", "estimated_market_used_czk": 115000, "deal_score": 8, "summary_ru": "Suzuki Grand Vitara 2010 года с пробегом 300 тыс. км и новой STK продается за 69 999 Kč при рыночной цене около 115 тыс. Отличный вариант для перепродажи с хорошей маржой.", "check_and_bargain": "Проверить цепь ГРМ, отсутствие жора масла, работу полного привода и состояние рамы на предмет коррозии; торг на месте минимальный из-за низкой стартовой цены."}
-[01:17:20 +88s]   ✅ ВЫГОДНАЯ НАХОДКА — отправляю в Telegram
-[01:17:21 +89s]   → открываю лот: Suzuki Grand Vitara 4x4, 1.9DDiS, 95kw, nová STK (89999 Kč)
-[01:17:25 +93s]   ответила модель: gemini-3.5-flash-lite (deal_score=8)
-[01:17:25 +93s]   Gemini: {"is_target_item": true, "is_broken": false, "is_liquid": true, "detected_make": "Suzuki", "detected_model": "Grand Vitara", "detected_year": 2013, "detected_mileage_km": 204000, "detected_engine": "1.9DDiS 95kW", "condition_note": "Хорошее состояние, 1 владелец (1946 г.р.), новая STK, регулярный сервис, богатая комплектация включая зимнюю резину и фаркоп.", "estimated_market_used_czk": 130000, "deal_score": 8, "summary_ru": "Suzuki Grand Vitara 2013 года с дизелем 1.9DDiS и пробегом 204 тыс. км продается за 89 999 Kč при рыночной цене около 130 000 Kč. Отличная ликвидность, свежая STK и один возрастной владелец делают вариант очень привлекательным для перепродажи.", "check_and_bargain": "Проверить работу турбины, форсунок и полный привод (4x4), на месте можно попробовать скинуть 5-7 тысяч на стандартное ТО."}
-[01:17:25 +93s]   ✅ ВЫГОДНАЯ НАХОДКА — отправляю в Telegram
-[01:17:27 +95s]   → открываю лот: Suzuki Samurai (85000 Kč)
-[01:17:32 +100s]   ответила модель: gemini-3.5-flash-lite (deal_score=7)
-[01:17:32 +100s]   Gemini: {"is_target_item": true, "is_broken": false, "is_liquid": true, "detected_make": "Suzuki", "detected_model": "Samurai", "detected_year": 1994, "detected_mileage_km": 70000, "detected_engine": "не указан", "condition_note": "Переделан в пикап, установлены другие шины, экодань уплачена, есть действующий STK.", "estimated_market_used_czk": 130000, "deal_score": 7, "summary_ru": "Suzuki Samurai 1994 года с пробегом 70 000 км в кузове пикап. Автомобиль с уплаченной экоданью и действующим STK интересен любителям оффроуда и быстро найдет покупателя.", "check_and_bargain": "Проверить состояние рамы на наличие коррозии и работу полного привода, торг до 80 000 Kč."}
-[01:17:32 +100s]   ✅ ВЫГОДНАЯ НАХОДКА — отправляю в Telegram
-[01:17:34 +102s]   → открываю лот: Jeep Cherokee XJ 2.5 TD – OFFROAD 4x4 (200000 Kč)
-[01:17:37 +105s]   модель gemini-3.5-flash-lite: HTTP 503
-[01:17:48 +116s]   ответила модель: gemini-3-flash-preview (deal_score=3)
-[01:17:48 +116s]   Gemini: {"is_target_item": true, "is_broken": false, "is_liquid": false, "detected_make": "Jeep", "detected_model": "Cherokee XJ", "detected_year": 0, "detected_mileage_km": 0, "detected_engine": "2.5 TD", "condition_note": "Серьезная внедорожная подготовка, кузов в Рапторе, изменения вписаны в техпаспорт (большой плюс), но установлен проблемный двигатель VM Motori.", "estimated_market_used_czk": 170000, "deal_score": 3, "summary_ru": "Подготовленный внедорожник с легализованным тюнингом, однако цена 200к за дизельный 2.5 TD сильно завышена для перепродажи. Мотор специфичен и менее надежен, чем 4.0 бензин.", "check_and_bargain": "Проверка ГБЦ на перегрев, осмотр скрытой коррозии под Раптором и люфтов трансмиссии; необходим торг от 40 000 Kč для выхода в прибыль."}
-[01:17:48 +116s]   — не проходит критерии: not_liquid, score=3<7, price_ratio=1.18>0.75, saving=-30000<15000
-[01:17:48 +116s]   × zimní alu BORBET N 6,5x17" 5x114,3 ET45 s pneu 215: отдельная деталь в заголовке: «pneu»
-[01:17:48 +116s]   → открываю лот: Suzuki Swift 1.3i 69kW 4x4 Club ALLGRIP 2014 PERFEKTNÍ (149941 Kč)
-[01:17:57 +125s]   ответила модель: gemini-3-flash-preview (deal_score=6)
-[01:17:57 +125s]   Gemini: {"is_target_item": true, "is_broken": false, "is_liquid": true, "detected_make": "Suzuki", "detected_model": "Swift", "detected_year": 2014, "detected_mileage_km": 185276, "detected_engine": "1.2i VVT 69kW (K12B)", "condition_note": "Рестайлинг, полный привод AllGrip, полная сервисная история Suzuki DE, один владелец, богатая комплектация, два комплекта колес.", "estimated_market_used_czk": 175000, "deal_score": 6, "summary_ru": "Очень востребованный в Чехии полноприводный хэтчбек с прозрачной немецкой историей; идеален для перепродажи в горных районах.", "check_and_bargain": "Проверить муфту 4x4 на шумы и коррозию задней части кузова; закладывать торг 10 000 Kč на пробег."}
-[01:17:57 +125s]   — не проходит критерии: score=6<7, price_ratio=0.86>0.75
-[01:17:57 +125s]   → открываю лот: Suzuki Swift 2016 naj.148 tis. Serviska, původ ČR. (139000 Kč)
-[01:18:02 +130s]   ответила модель: gemini-3.5-flash-lite (deal_score=7)
-[01:18:02 +130s]   Gemini: {"is_target_item": true, "is_broken": false, "is_liquid": true, "detected_make": "Suzuki", "detected_model": "Swift", "detected_year": 2016, "detected_mileage_km": 148000, "detected_engine": "1.2 - 69 kW", "condition_note": "Pěkný stav, původ ČR, nová STK, čerstvý servis podvozku i motoru, bohatá výbava.", "estimated_market_used_czk": 170000, "deal_score": 7, "summary_ru": "Suzuki Swift 2016 с пробегом 148 тыс. км в отличном состоянии, с чешской историей и новой STK. Цена ниже рынка на 31 тыс. Kč при высокой ликвидности.", "check_and_bargain": "Проверить историю в системе Cebia и состояние передней подвески после недавнего ремонта; торг минимальный на бак бензина."}
-[01:18:02 +130s]   — не проходит критерии: price_ratio=0.82>0.75
-[01:18:02 +130s]   → открываю лот: Suzuki SX4 1.6i 88kW ALU,Klima,Keyless (129900 Kč)
-[01:18:05 +134s]   ответила модель: gemini-3.5-flash-lite (deal_score=6)
-[01:18:05 +134s]   Gemini: {"is_target_item": true, "is_broken": false, "is_liquid": true, "detected_make": "Suzuki", "detected_model": "SX4", "detected_year": 2009, "detected_mileage_km": 181000, "detected_engine": "1.6i 88kW", "condition_note": "Sehr guter Zustand, 1. majitel, dovoz Německo, výbava včetně aut. klimatizace, vyhřívaných sedadel a bezklíčového přístupu.", "estimated_market_used_czk": 145000, "deal_score": 6, "summary_ru": "Suzuki SX4 2009 года с бензиновым мотором 1.6 (88 кВт) и пробегом 181 тыс. км в хорошей комплектации продается автобазаром за 129 900 крон. Цена ниже рынка на 10-15%, неплохой вариант для быстрой перепродажи.", "check_and_bargain": "Проверить ходовую, наличие документов из Германии для постановки на учет и следы возможных ДНК-коррозии на днище; торг на оформление CZ STK."}
-[01:18:05 +134s]   — не проходит критерии: score=6<7, price_ratio=0.90>0.75
-[01:18:05 +134s]   → открываю лот: Suzuki Swift 1.2 69 kW 2016 (175000 Kč)
-[01:18:11 +139s]   ответила модель: gemini-3.5-flash-lite (deal_score=6)
-[01:18:11 +139s]   Gemini: {"is_target_item": true, "is_broken": false, "is_liquid": true, "detected_make": "Suzuki", "detected_model": "Swift", "detected_year": 2016, "detected_mileage_km": 95500, "detected_engine": "1.2 69 kW", "condition_note": "Отличное состояние, второй владелец, полная история обслуживания в авторизованном сервисе, перламутровый белый цвет, два комплекта колес на литье.", "estimated_market_used_czk": 185000, "deal_score": 6, "summary_ru": "Suzuki Swift 2016 года с небольшим пробегом 95,5 тыс. км и прозрачной историей. Цена 175 000 крон близка к рыночной, но хорошая ликвидность позволяет заработать на быстрой перепродаже.", "check_and_bargain": "Проверить сервисную книжку, состояние ЛКП и ходовой, торг до 165 000 Kč за счет удаленности от Млады Болеслави."}
-[01:18:11 +139s]   — не проходит критерии: score=6<7, price_ratio=0.95>0.75, saving=10000<15000
-[01:18:11 +139s]   → открываю лот: Suzuki Splash 1.0 48 KW (33999 Kč)
-[01:18:17 +145s]   ответила модель: gemini-3.5-flash-lite (deal_score=7)
-[01:18:17 +145s]   Gemini: {"is_target_item": true, "is_broken": false, "is_liquid": true, "detected_make": "Suzuki", "detected_model": "Splash", "detected_year": 2008, "detected_mileage_km": 221000, "detected_engine": "1.0 48 kW benzín", "condition_note": "Technicky slušný stav, nová STK, kosmetika z města, bez koroze, nové výfukové díly a katalyzátor.", "estimated_market_used_czk": 65000, "deal_score": 7, "summary_ru": "Suzuki Splash 1.0 2008 года с пробегом 221 тыс. км в хорошем техническом состоянии и с новой STK. Цена в 34 000 крон позволяет быстро перепродать машину с хорошей маржой.", "check_and_bargain": "Проверить работу трехцилиндрового мотора и подвеску, торг на оформление (dohlášení) и мелкую косметику бамперов."}
-[01:18:17 +145s]   ✅ ВЫГОДНАЯ НАХОДКА — отправляю в Telegram
-[01:18:18 +146s] Категория Bazoš [стр.2]: https://auto.bazos.cz/?hledat=Suzuki&start=40
-[01:18:22 +150s]   карточек: 40, подходит по цене: 20, новых: 0
-[01:18:22 +150s] Категория Bazoš [стр.1]: https://auto.bazos.cz/?hledat=Suzuki+Swift
-[01:18:25 +153s]   карточек: 40, подходит по цене: 20, новых: 14
-[01:18:25 +153s]   → открываю лот: Suzuki Swift 1,2i (129000 Kč)
-[01:18:30 +158s]   ответила модель: gemini-3.5-flash-lite (deal_score=5)
-[01:18:30 +158s]   Gemini: {"is_target_item": true, "is_broken": false, "is_liquid": true, "detected_make": "Suzuki", "detected_model": "Swift", "detected_year": 2012, "detected_mileage_km": 172219, "detected_engine": "1.2i 69kW", "condition_note": "Хорошее состояние, свежий STK до 08/2028, богатая комплектация, включая кондиционер и фаркоп.", "estimated_market_used_czk": 135000, "deal_score": 5, "summary_ru": "Suzuki Swift 2012 года с пробегом 172 тыс. км продается за 129 000 Kč при рыночной цене около 135 000 Kč. Маржа минимальна, интерес представляет только после небольшого торга.", "check_and_bargain": "Проверить состояние подвески и тормозов, скинуть до 120 000 Kč за счет пробега."}
-[01:18:30 +158s]   — не проходит критерии: score=5<7, price_ratio=0.96>0.75, saving=6000<15000
-[01:18:30 +158s]   → открываю лот: Suzuki Swift 1.2 69 KW 2015 1.MAJITEL KOUPENO ČR (180000 Kč)
-[01:18:34 +162s]   ответила модель: gemini-3.5-flash-lite (deal_score=6)
-[01:18:34 +162s]   Gemini: {"is_target_item": true, "is_broken": false, "is_liquid": true, "detected_make": "Suzuki", "detected_model": "Swift", "detected_year": 2015, "detected_mileage_km": 60358, "detected_engine": "1.2 69 kW", "condition_note": "Отличное состояние, один владелец, куплено в Чехии, родной небольшой пробег, богатая комплектация (бесключевой доступ, подогрев сидений, климат), два комплекта колес на литье, STK до 09/2028, не крашено.", "estimated_market_used_czk": 195000, "deal_score": 6, "summary_ru": "Suzuki Swift 2015 года с честным маленьким пробегом 60 тыс. км и отличной историей. Цена в 180 000 Kč адекватна рынку за ухоженный экземпляр из Чехии.", "check_and_bargain": "Проверить историю по Cebia, убедиться в отсутствии скрытых дефектов по кузову, попробовать скинуть 5-10 тысяч на оформление."}
-[01:18:34 +162s]   — не проходит критерии: score=6<7, price_ratio=0.92>0.75
-[01:18:34 +162s]   → открываю лот: Též na splát-ky Suzuki Swift 4X4 1.2 69kW 1 .MAJITEL (179000 Kč)
-[01:18:38 +166s]   ответила модель: gemini-3.5-flash-lite (deal_score=4)
-[01:18:38 +166s]   Gemini: {"is_target_item": true, "is_broken": false, "is_liquid": true, "detected_make": "Suzuki", "detected_model": "Swift", "detected_year": 2014, "detected_mileage_km": 113000, "detected_engine": "1.2 69kW 4X4", "condition_note": "Původ ČR, 1. majitel, nebourané, nová STK do 2/2028, pohon 4x4, slušná výbava včetně vyhřívaných sedaček.", "estimated_market_used_czk": 165000, "deal_score": 4, "summary_ru": "Suzuki Swift 4x4 2014 года с пробегом 113 тыс. км, чешским происхождением и новой STK. Цена продавца 179 000 крон немного выше реального рынка для этой модели, пространство для перепродажи с маржой отсутствует.", "check_and_bargain": "Проверить состояние полного привода и подвески, просить скидку до 155 000 крон для зазора под маржу."}
-[01:18:38 +166s]   — не проходит критерии: score=4<7, price_ratio=1.08>0.75, saving=-14000<15000
-[01:18:38 +166s]   → открываю лот: SUZUKI SWIFT 1.2i KOUPENO ČR,1. MAJITEL (159800 Kč)
-[01:18:42 +170s]   ответила модель: gemini-3.5-flash-lite (deal_score=5)
-[01:18:42 +170s]   Gemini: {"is_target_item": true, "is_broken": false, "is_liquid": true, "detected_make": "Suzuki", "detected_model": "Swift", "detected_year": 2017, "detected_mileage_km": 189000, "detected_engine": "1.2i 66kW", "condition_note": "Koupeno v ČR, 1. majitel, nehavarováno, servisní knížka, STK do 06/2027, dobrá výbava včetně vyhřívaných sedadel.", "estimated_market_used_czk": 165000, "deal_score": 5, "summary_ru": "Suzuki Swift 1.2i 2017 года с пробегом 189 000 км, куплен в Чехии, от первого владельца и с полной сервисной историей. Цена близка к рыночной, маржа при перепродаже будет небольшой.", "check_and_bargain": "Проверить состояние подвески и тормозов, сделать диагностику двигателя, просить скидку 10 000 Kč на возможное ТО."}
-[01:18:42 +170s]   — не проходит критерии: score=5<7, price_ratio=0.97>0.75, saving=5200<15000
-[01:18:42 +170s]   → открываю лот: SUZUKI Swift, 1.3i (68 kW)), pohon 4X4, klima, 96 tis. km (118900 Kč)
-[01:18:48 +176s]   ответила модель: gemini-3.5-flash-lite (deal_score=7)
-[01:18:48 +176s]   Gemini: {"is_target_item": true, "is_broken": false, "is_liquid": true, "detected_make": "Suzuki", "detected_model": "Swift", "detected_year": 2010, "detected_mileage_km": 96131, "detected_engine": "1.3i 68kW 4X4", "condition_note": "Отличное состояние, первый владелец из Германии, полный привод, подтвержденный малый пробег 96 тыс. км, полная история обслуживания у дилера Suzuki, два комплекта резины.", "estimated_market_used_czk": 145000, "deal_score": 7, "summary_ru": "Suzuki Swift 2010 года с редким полным приводом и маленьким пробегом 96 тыс. км. Цена 118 900 Kč при рыночной медиане около 129–145 тыс. Kč дает отличный потенциал для быстрой перепродажи.", "check_and_bargain": "Проверить днище на предмет коррозии, работу муфты 4x4 и подвеску; торг до 110 000 Kč за счет чешского оформления (STK/evidenční kontrola)."}
-[01:18:48 +176s]   — не проходит критерии: price_ratio=0.82>0.75
-[01:18:48 +176s]   → открываю лот: Suzuki Swift 3 gen. 2006 (50000 Kč)
-[01:18:51 +179s]   ответила модель: gemini-3.5-flash-lite (deal_score=7)
-[01:18:51 +179s]   Gemini: {"is_target_item": true, "is_broken": false, "is_liquid": true, "detected_make": "Suzuki", "detected_model": "Swift", "detected_year": 2006, "detected_mileage_km": 197000, "detected_engine": "1.3 DOHC M13B 68kW", "condition_note": "Хорошее техническое состояние после большого обслуживания (сцепление, грм, тормоза, подвеска), новая STK до 11/2028. Из минусов: шумит подшипник в КПП, есть возрастная коррозия порогов.", "estimated_market_used_czk": 70000, "deal_score": 7, "summary_ru": "Suzuki Swift 2006 года с пробегом 197 тыс. км и свежей STK. Цена 50 000 Kč при рыночной около 70 000 Kč оставляет хорошую маржу даже с учетом ремонта коробки.", "check_and_bargain": "Проверить коробку передач и состояние порогов на подъемнике, торговаться на замену подшипника КПП."}
-[01:18:51 +179s]   ✅ ВЫГОДНАЯ НАХОДКА — отправляю в Telegram
-[01:18:53 +181s]   → открываю лот: Suzuki SWIFT 1.3I 69KW 4x4 Club (139900 Kč)
-[01:18:57 +185s]   ответила модель: gemini-3.5-flash-lite (deal_score=6)
-[01:18:57 +185s]   Gemini: {"is_target_item": true, "is_broken": false, "is_liquid": true, "detected_make": "Suzuki", "detected_model": "Swift", "detected_year": 2013, "detected_mileage_km": 68471, "detected_engine": "1.3i 69kW 4x4", "condition_note": "Отличное состояние, один владелец, маленький подтвержденный пробег, полный привод и богатая комплектация включая подогрев сидений.", "estimated_market_used_czk": 160000, "deal_score": 6, "summary_ru": "Suzuki Swift 2013 года с полным приводом и небольшим пробегом 68 тыс. км продается за 139 900 Kč. Хорошая ликвидность и чешский учет делают его отличным вариантом для быстрой перепродажи с маржой около 15-20 тысяч.", "check_and_bargain": "Проверить днище на предмет коррозии, работу муфты 4x4 и историю по сервисной книге, торг на оформление до 130 000 Kč."}
-[01:18:57 +185s]   — не проходит критерии: score=6<7, price_ratio=0.87>0.75
-[01:18:57 +185s]   → открываю лот: SUZUKI SWIFT 1.3i 1 MAJITEL SERVIS. (88000 Kč)
-[01:19:01 +189s]   ответила модель: gemini-3.5-flash-lite (deal_score=5)
-[01:19:01 +189s]   Gemini: {"is_target_item": true, "is_broken": false, "is_liquid": true, "detected_make": "Suzuki", "detected_model": "Swift", "detected_year": 2009, "detected_mileage_km": 159000, "detected_engine": "1.3i 68kW", "condition_note": "Первый владелец, сервисная книжка, немецкие документы для постановки на учет, хорошее состояние.", "estimated_market_used_czk": 95000, "deal_score": 5, "summary_ru": "Suzuki Swift 2009 года с пробегом 159 000 км и мотором 1.3i. Цена 88 000 Kč близка к рыночной для машины с немецкими документами под растаможку.", "check_and_bargain": "Проверить состояние кузова на наличие коррозии и работу подвески, просить торг 5-8 тысяч на чешскую регистрацию и STK."}
-[01:19:01 +189s]   — не проходит критерии: score=5<7, price_ratio=0.93>0.75, saving=7000<15000
-[01:19:02 +190s]   → открываю лот: SUZUKI SWIFT 1.3, 4x4, 2010 (98000 Kč)
-[01:19:06 +194s]   ответила модель: gemini-3.5-flash-lite (deal_score=7)
-[01:19:06 +194s]   Gemini: {"is_target_item": true, "is_broken": false, "is_liquid": true, "detected_make": "Suzuki", "detected_model": "Swift", "detected_year": 2010, "detected_mileage_km": 152000, "detected_engine": "1.3 4x4 66kW", "condition_note": "Velice pěkný stav, udržované, rakouské doklady s možností přihlášení, pohon 4x4", "estimated_market_used_czk": 125000, "deal_score": 7, "summary_ru": "Suzuki Swift 1.3 4x4 2010 года с пробегом 152 тыс. км в хорошем состоянии. Цена 98 000 Kč ниже рынка, но требует расходов на чешскую регистрацию.", "check_and_bargain": "Проверить днище на коррозию, работу полного привода и подлинность документов, на оформление CZ STK просить скидку до 90000 Kč."}
-[01:19:06 +194s]   — не проходит критерии: price_ratio=0.78>0.75
-[01:19:06 +194s]   → открываю лот: Suzuki Swift 1,3 DDiS 51 kW 4/100 km (57000 Kč)
-[01:19:13 +201s]   ответила модель: gemini-3.5-flash-lite (deal_score=5)
-[01:19:13 +201s]   Gemini: {"is_target_item": true, "is_broken": false, "is_liquid": true, "detected_make": "Suzuki", "detected_model": "Swift", "detected_year": 2007, "detected_mileage_km": 168000, "detected_engine": "1.3 DDiS 51 kW", "condition_note": "Очень хорошее техническое и визуальное состояние, новая STK до 10/2027, чешское происхождение.", "estimated_market_used_czk": 70000, "deal_score": 5, "summary_ru": "Suzuki Swift 1.3 DDiS 2007 года с пробегом 168 000 км в хорошем состоянии и с новой STK. Цена 57 000 крон чуть ниже рыночной медианы (69 000 крон), что дает неплохую маржу для быстрой перепродажи.", "check_and_bargain": "Проверить состояние турбины и топливной системы дизеля, на месте можно попробовать скинуть 5-7 тысяч на мелкие расходники."}
-[01:19:13 +201s]   — не проходит критерии: score=5<7, price_ratio=0.81>0.75, saving=13000<15000
-[01:19:13 +201s]   → открываю лот: SUZUKI SWIFT 1.2VVTi 69KW ●4x4● JEN ●75.000 KM●ROK 2016 (169000 Kč)
-[01:19:16 +204s]   ответила модель: gemini-3.5-flash-lite (deal_score=7)
-[01:19:16 +204s]   Gemini: {"is_target_item": true, "is_broken": false, "is_liquid": true, "detected_make": "Suzuki", "detected_model": "Swift", "detected_year": 2016, "detected_mileage_km": 75000, "detected_engine": "1.2 VVTi 69 kW 4x4", "condition_note": "Хорошее техническое состояние, атмосферный мотор, полный привод, небольшой пробег 75 тыс. км, из дефектов — мелкие вмятины от града на крыше и капоте.", "estimated_market_used_czk": 195000, "deal_score": 7, "summary_ru": "Suzuki Swift 2016 года с полным приводом и маленьким пробегом 75 тыс. км продается за 169 000 Kč при рыночной цене около 195 000 Kč. Косметический дефект от града легко позволяет заработать на перепродаже.", "check_and_bargain": "Проверить геометрию и следы града на кузове, убедиться в работе полный привод 4x4, просить скидку 5-10 тысяч на устранение вмятин без покраски."}
-[01:19:16 +204s]   — не проходит критерии: price_ratio=0.87>0.75
-[01:19:16 +204s]   → открываю лот: Suzuki swift 1.3 GLX 4x4 = Bez korozie, Top Stav = (82000 Kč)
-[01:19:20 +208s]   ответила модель: gemini-3.5-flash-lite (deal_score=7)
-[01:19:20 +208s]   Gemini: {"is_target_item": true, "is_broken": false, "is_liquid": true, "detected_make": "Suzuki", "detected_model": "Swift", "detected_year": 0, "detected_mileage_km": 194600, "detected_engine": "1.3 Benzín 4x4 67kW", "condition_note": "Импорт из Италии, заявлен идеальный кузов без коррозии, технически исправен, но требуется постановка на учет в Чехии.", "estimated_market_used_czk": 110000, "deal_score": 7, "summary_ru": "Suzuki Swift 1.3 4x4 из Италии без пробега по Чехии и без коррозии за 82 000 Kč. Прибыльное предложение с учетом ликвидности полного привода, но требует затрат на чешский техосмотр и регистрацию.", "check_and_bargain": "Проверить днище, работу муфты 4x4 и документы для легализации в ČR, торг до 75 000 Kč на расходы по оформлению."}
-[01:19:20 +208s]   ✅ ВЫГОДНАЯ НАХОДКА — отправляю в Telegram
-[01:19:22 +210s]   → открываю лот: Suzuki Swift 1.3i CZ,Klima, Serviska,Výhřevy (69000 Kč)
-[01:19:26 +214s]   ответила модель: gemini-3.5-flash-lite (deal_score=7)
-[01:19:26 +214s]   Gemini: {"is_target_item": true, "is_broken": false, "is_liquid": true, "detected_make": "Suzuki", "detected_model": "Swift", "detected_year": 2006, "detected_mileage_km": 143562, "detected_engine": "1.3 benzín 67kW", "condition_note": "Původ CZ, pravidelný servis u dealera Suzuki, nová spojka (2025), STK do 06/2028, vizuálně i technicky hezký stav.", "estimated_market_used_czk": 85000, "deal_score": 7, "summary_ru": "Suzuki Swift 1.3 (2006) с чешским происхождением, родным пробегом 143 тыс. км и свежей заменой сцепления. Цена 69 000 Kč ниже рынка с учетом отличной истории обслуживания и долгого STK.", "check_and_bargain": "Проверить подвеску и состояние кузова на подъемнике у дилера Suzuki, торг символический до 65 000 Kč."}
-[01:19:26 +214s]   — не проходит критерии: price_ratio=0.81>0.75
-[01:19:26 +214s]   → открываю лот: SUZUKI  Swift 1.3 benzín+LPG (69000 Kč)
-[01:19:33 +221s]   ответила модель: gemini-3.5-flash-lite (deal_score=5)
-[01:19:33 +221s]   Gemini: {"is_target_item": true, "is_broken": false, "is_liquid": true, "detected_make": "Suzuki", "detected_model": "Swift", "detected_year": 2005, "detected_mileage_km": 212000, "detected_engine": "1.3 benzín+LPG 68kW", "condition_note": "Хорошее состояние, рабочая клима, LPG, литые диски с комплектом резины, фаркоп.", "estimated_market_used_czk": 75000, "deal_score": 5, "summary_ru": "Suzuki Swift 1.3 LPG 2005 года с пробегом 212 тыс. км в хорошем состоянии. Цена продавца 69 000 Kč близка к рыночной медиане, маржа минимальна.", "check_and_bargain": "Проверить работу газовой установки (LPG), наличие ревизии и состояние кузова на предмет коррозии. Торговаться до 60 000 Kč из-за пробега."}
-[01:19:33 +221s]   — не проходит критерии: score=5<7, price_ratio=0.92>0.75, saving=6000<15000
-[01:19:33 +221s] Категория Bazoš [стр.2]: https://auto.bazos.cz/?hledat=Suzuki+Swift&start=40
-[01:19:36 +224s]   карточек: 40, подходит по цене: 20, новых: 0
-[01:19:36 +224s] Категория Bazoš [стр.1]: https://auto.bazos.cz/?hledat=Suzuki+SX4
-[01:19:38 +226s]   карточек: 40, подходит по цене: 14, новых: 10
-[01:19:38 +226s]   × prodám nová al kola 17 5x114,3 na SUZUKI: отдельная деталь в заголовке: «al kola»
-[01:19:38 +226s]   × prodám nová al kola 17 5x114,3 na SUZUKI: отдельная деталь в заголовке: «al kola»
-[01:19:38 +226s]   → открываю лот: Suzuki SX4 1.6i 88kW 4x4 (170000 Kč)
-[01:19:44 +232s]   ответила модель: gemini-3.5-flash-lite (deal_score=6)
-[01:19:44 +232s]   Gemini: {"is_target_item": true, "is_broken": false, "is_liquid": true, "detected_make": "Suzuki", "detected_model": "SX4", "detected_year": 2012, "detected_mileage_km": 94000, "detected_engine": "1.6i 88kW", "condition_note": "Отличное состояние, чешское происхождение, второй владелец, полная сервисная история, STK до 2028 года.", "estimated_market_used_czk": 185000, "deal_score": 6, "summary_ru": "Suzuki SX4 2012 года с полным приводом, маленьким пробегом 94 тыс. км и понятной историей. Цена в 170 000 крон близка к рыночной, но хорошая ликвидность модели и состояние оставляют небольшую маржу для перепродажи.", "check_and_bargain": "Проверить работу муфты полного привода и состояние днища на подъемник, просить скидку 10 тысяч на базовое ТО."}
-[01:19:44 +232s]   — не проходит критерии: score=6<7, price_ratio=0.92>0.75
-[01:19:44 +232s]   × nová al kola 17 5x114,3 na SUZUKI + 215 55 17: отдельная деталь в заголовке: «al kola»
-[01:19:44 +232s]   → открываю лот: Suzuki SX4 S-Cross, 1,6 benzín, 2015, autorizovaný servis (195000 Kč)
-[01:19:48 +236s]   ответила модель: gemini-3.5-flash-lite (deal_score=6)
-[01:19:48 +236s]   Gemini: {"is_target_item": true, "is_broken": false, "is_liquid": true, "detected_make": "Suzuki", "detected_model": "SX4 S-Cross", "detected_year": 2015, "detected_mileage_km": 129100, "detected_engine": "1.6 benzín", "condition_note": "Двигатель 1.6 атмосферник, хорошее техническое состояние, обслужен у официального дилера. Есть косметический дефект: трещина на пластиковом переднем правом крыле, мелкие сколы на капоте.", "estimated_market_used_czk": 235000, "deal_score": 6, "summary_ru": "Suzuki SX4 S-Cross 2015 года с проверенным атмосферным мотором и пробегом 129 тыс. км продается за 195 000 Kč при рыночной цене около 235 000 Kč. С учетом мелкого дефекта крыла и быстрой ликвидности предложение интересное для перепродажи с маржой.", "check_and_bargain": "Проверить геометрию и целостность правого крыла под пластиком, историю обслуживания в базе дилера; просить скидку 10-15 тыс. Kč на устранение дефекта крыла."}
-[01:19:48 +236s]   — не проходит критерии: score=6<7, price_ratio=0.83>0.75
-[01:19:48 +236s]   → открываю лот: Prodej automobilu (62000 Kč)
-[01:19:52 +240s]   ответила модель: gemini-3.5-flash-lite (deal_score=7)
-[01:19:52 +240s]   Gemini: {"is_target_item": true, "is_broken": false, "is_liquid": true, "detected_make": "Suzuki", "detected_model": "SX4", "detected_year": 2007, "detected_mileage_km": 180868, "detected_engine": "1.6 benzín", "condition_note": "Нормальное техническое состояние, мотор в порядке, сделан антикор подкрылков и днища, привод передний, есть возрастные следы эксплуатации.", "estimated_market_used_czk": 90000, "deal_score": 7, "summary_ru": "Suzuki SX4 2007 года с пробегом 180 868 км продается за 62 000 Kč при рыночной цене около 90 000 Kč. Автомобиль на ходу с действующим STK до конца 2027 года, монопривод, хорошее соотношение цены и ликвидности.", "check_and_bargain": "Проверить подвеску и состояние днища после антикора, просить скидку до 55 000 Kč на мелкие возрастные нюансы."}
-[01:19:52 +240s]   ✅ ВЫГОДНАЯ НАХОДКА — отправляю в Telegram
-[01:19:53 +241s]   → открываю лот: Suzuki SX4 4x4 (105000 Kč)
-[01:20:01 +249s]   ответила модель: gemini-3.5-flash-lite (deal_score=6)
-[01:20:01 +249s]   Gemini: {"is_target_item": true, "is_broken": false, "is_liquid": true, "detected_make": "Suzuki", "detected_model": "SX4", "detected_year": 2010, "detected_mileage_km": 180000, "detected_engine": "1.9 DDiS 88kw", "condition_note": "Хорошая комплектация с полным приводом и длинным STK до 10/2028, но пробег выше среднего по рынку для этого года.", "estimated_market_used_czk": 135000, "deal_score": 6, "summary_ru": "Suzuki SX4 4x4 2010 года с дизельным мотором 1.9 DDiS и пробегом 180 000 км. Цена ниже рыночной медианы, что оставляет хорошую маржу для перепродажи.", "check_and_bargain": "Проверить работу полного привода, состояние турбины и сажевого фильтра, торг на месте 5-10 тысяч крон."}
-[01:20:01 +249s]   — не проходит критерии: score=6<7, price_ratio=0.78>0.75
-[01:20:01 +249s]   → открываю лот: Fiat SEDICI 1.6i 16V Confort 4WD, Klima, 4X4, TOP KM (149999 Kč)
-[01:20:05 +253s]   модель gemini-3.5-flash-lite: HTTP 503
-[01:20:16 +264s]   ответила модель: gemini-3-flash-preview (deal_score=6)
-[01:20:16 +264s]   Gemini: {"is_target_item": true, "is_broken": false, "is_liquid": true, "detected_make": "Fiat", "detected_model": "Sedici", "detected_year": 2012, "detected_mileage_km": 117828, "detected_engine": "1.6i 16V 88kW", "condition_note": "1. majitel, servisní knížka, STK do 8/2027, pohon 4x4 s uzávěrkou, po výměně oleje a filtrů.", "estimated_market_used_czk": 185000, "deal_score": 6, "summary_ru": "Ликвидный полноприводный кроссовер 2012 года от 1-го владельца с сервисным прошлым; отличный вариант для перепродажи благодаря высокому спросу на 4х4 в Чехии.", "check_and_bargain": "Проверить муфту 4WD и наличие коррозии на задних арках/порогах; торговаться до 138-140к за счет дороги."}
-[01:20:16 +264s]   — не проходит критерии: score=6<7, price_ratio=0.81>0.75
-[01:20:16 +264s]   → открываю лот: Suzuki SX4 1.6 79 kW,4x4,ČR,2.MAJ,TAŽNÉ (129900 Kč)
-[01:20:18 +266s]   модель gemini-3-flash-preview: HTTP 429 (суточный лимит)
-[01:20:24 +272s]   модель gemini-flash-latest: HTTP 503
-[01:20:27 +275s]   модель gemini-2.5-flash-lite: HTTP 404
-[01:20:27 +275s]   ✗ модель gemini-2.5-flash-lite добавлена в блэклист (404)
-[01:20:27 +275s] ⏱ время прогона исчерпано (gemini) — Bazoš завершён
-[01:20:28 +276s]   Sbazar [phrase=Škoda Superb]: 6 лотов, новых: 0
-[01:20:30 +278s]   Sbazar [phrase=Superb 2.0 TDI]: 9 лотов, новых: 0
-[01:20:30 +278s]   Sbazar [phrase=Superb 1.9 TDI]: 5 лотов, новых: 0
-[01:20:31 +279s]   Sbazar [phrase=Škoda Yeti]: 9 лотов, новых: 0
-[01:20:32 +280s]   Sbazar [phrase=Škoda Roomster]: 8 лотов, новых: 0
-[01:20:34 +282s]   Sbazar [phrase=Škoda Rapid]: 8 лотов, новых: 0
-[01:20:35 +283s]   Sbazar [phrase=Toyota]: 4 лотов, новых: 0
-[01:20:35 +283s]   Sbazar [phrase=Toyota Corolla]: 8 лотов, новых: 0
-[01:20:37 +285s]   Sbazar [phrase=Toyota Auris]: 8 лотов, новых: 0
-[01:20:38 +286s]   Sbazar [phrase=Toyota Avensis]: 10 лотов, новых: 0
-[01:20:39 +287s]   Sbazar [phrase=Toyota Yaris]: 8 лотов, новых: 0
-[01:20:40 +288s]   Sbazar [phrase=Toyota Camry]: 4 лотов, новых: 0
-[01:20:41 +289s]   Sbazar [phrase=Toyota RAV4]: 9 лотов, новых: 5
-[01:20:41 +289s]   × 18"-HEZKÉ ALU DISKY 5x114.3 TOYOTA RAV 4 +ČIDLA: отдельная деталь в заголовке: «DISKY»
-[01:20:41 +289s]   × Nová zimní sada Toyota RAV 4 - 225/65 R17 vč. TPMS: запчасти/аренда: «zimní sada»
-[01:20:41 +289s]   → открываю лот: Toyota Rav 4 2.0TDI 85kw 4x4 r.2004 (97777 Kč)
-[01:20:47 +295s]   ответила модель: gemini-3.5-flash-lite (deal_score=1)
-[01:20:47 +295s]   Gemini: {"is_target_item": false, "is_broken": true, "is_liquid": false, "detected_make": "Toyota", "detected_model": "RAV4", "detected_year": 2004, "detected_mileage_km": 0, "detected_engine": "2.0 D-4D", "condition_note": "В тексте объявления содержится только ошибка загрузки страницы (ошибка парсинга антифрода/капчи Seznam), технические детали по машине отсутствуют. Указан несуществующий для данной модели индекс 2.0TDI вместо 2.0 D-4D.", "estimated_market_used_czk": 90000, "deal_score": 1, "summary_ru": "⚠️ Ошибка объявления: в тексте содержится техническая ошибка парсинга вместо описания автомобиля. Покупка по такому объявлению невозможна.", "check_and_bargain": "Невозможно оценить автомобиль из-за отсутствия данных в объявлении."}
-[01:20:47 +295s]   — не проходит критерии: not_target_item, is_broken=true, not_liquid, score=1<7, price_ratio=1.09>0.75, saving=-7777<15000
-[01:20:47 +295s]   × 17"-ZIMNÍ OBUTÁ ALU KOLA 5x114.3 ORIGI TOYOTA RAV4: отдельная деталь в заголовке: «ALU KOLA»
-[01:20:48 +296s]   → открываю лот: Toyota RAV4 (80000 Kč)
-[01:20:54 +302s]   модель gemini-3.5-flash-lite: HTTP 503
-[01:21:20 +328s]   модель gemini-flash-latest: таймаут 25 с
-[01:21:20 +328s]   модель gemini-2.5-flash: HTTP 404
-[01:21:20 +328s]   ✗ модель gemini-2.5-flash добавлена в блэклист (404)
-[01:21:20 +328s]   ✗ ни одна модель не ответила
-[01:21:20 +328s]   ✗ Gemini не дал ответ, лот будет проверен позже
-[01:21:20 +328s]   Sbazar [phrase=Toyota Prius]: 9 лотов, новых: 2
-[01:21:21 +329s]   → открываю лот: Toyota prius (74000 Kč)
-[01:21:28 +336s]   ответила модель: gemini-3.5-flash-lite (deal_score=1)
-[01:21:28 +336s]   Gemini: {"is_target_item": false, "is_broken": true, "is_liquid": false, "detected_make": "Toyota", "detected_model": "Prius", "detected_year": 0, "detected_mileage_km": 0, "detected_engine": "", "condition_note": "Текст объявления содержит техническую ошибку загрузки страницы парсера (ошибка Seznam CMP, блокировка VPN/расширений). Реальное состояние, год, пробег и мотор по тексту определить невозможно.", "estimated_market_used_czk": 129900, "deal_score": 1, "summary_ru": "⚠️ Возможен скам или техническая ошибка: описание содержит системный сбой парсера вместо данных об автомобиле. Год, пробег и реальное состояние полностью отсутствуют.", "check_and_bargain": "Невозможно оценить авто из-за сбоя в описании, требуется открыть оригинальное объявление на Sbazar."}
-[01:21:28 +336s]   — не проходит критерии: not_target_item, is_broken=true, not_liquid, score=1<7
-[01:21:28 +336s]   → открываю лот: Toyota Prius (129900 Kč)
-[01:21:32 +340s]   ответила модель: gemini-3.5-flash-lite (deal_score=1)
-[01:21:32 +340s]   Gemini: {"is_target_item": false, "is_broken": false, "is_liquid": false, "detected_make": "Toyota", "detected_model": "Prius", "detected_year": 0, "detected_mileage_km": 0, "detected_engine": "Hybrid", "condition_note": "В тексте объявления содержатся только технические ошибки парсинга сайта Seznam (ошибка загрузки скрипта CMP), реальное описание и состояние автомобиля отсутствуют.", "estimated_market_used_czk": 129900, "deal_score": 1, "summary_ru": "⚠️ Невозможно оценить автомобиль: текст объявления заблокирован системной ошибкой парсера, отсутствуют данные о годе и пробеге.", "check_and_bargain": "Требуется запросить у продавца нормальное описание, фото, VIN, год выпуска и реальный пробег."}
-[01:21:32 +340s]   — не проходит критерии: not_target_item, not_liquid, score=1<7, price_ratio=1.00>0.75, saving=0<15000
-[01:21:33 +341s]   Sbazar [phrase=Honda]: 10 лотов, новых: 0
-[01:21:34 +342s]   Sbazar [phrase=Honda Civic]: 4 лотов, новых: 0
-[01:21:35 +343s]   Sbazar [phrase=Honda Accord]: 5 лотов, новых: 0
-[01:21:36 +344s]   Sbazar [phrase=Honda CR-V]: 5 лотов, новых: 4
-[01:21:36 +344s]   → открываю лот: Honda CR-V 4x4 (59000 Kč)
-[01:21:43 +351s]   ответила модель: gemini-3.5-flash-lite (deal_score=1)
-[01:21:43 +351s]   Gemini: {"is_target_item": false, "is_broken": true, "is_liquid": false, "detected_make": "Honda", "detected_model": "CR-V", "detected_year": 0, "detected_mileage_km": 0, "detected_engine": "Не указан", "condition_note": "В тексте объявления содержится только системная ошибка загрузки страницы (ошибка антибота/прокси Seznam.cz), данные об автомобиле, годе, пробеге и состоянии отсутствуют.", "estimated_market_used_czk": 60000, "deal_score": 1, "summary_ru": "⚠️ Возможен скам или техническая ошибка: в тексте объявления нет описания автомобиля, только блокировка скрипта Seznam.cz.", "check_and_bargain": "Объявление нечитаемо, требуется получить корректный текст или ссылку у продавца."}
-[01:21:43 +351s]   — не проходит критерии: not_target_item, is_broken=true, not_liquid, score=1<7, price_ratio=0.98>0.75, saving=1000<15000
-[01:21:43 +351s]   → открываю лот: HONDA CR-V (60000 Kč)
-[01:21:46 +354s]   ответила модель: gemini-3.5-flash-lite (deal_score=1)
-[01:21:46 +354s]   Gemini: {"is_target_item": false, "is_broken": true, "is_liquid": false, "detected_make": "Honda", "detected_model": "CR-V", "detected_year": 0, "detected_mileage_km": 0, "detected_engine": "Не указан", "condition_note": "В тексте объявления содержатся только технические ошибки загрузки страницы (ошибки парсинга CMP/Seznam и блокировки скриптов), данные об автомобиле отсутствуют.", "estimated_market_used_czk": 60000, "deal_score": 1, "summary_ru": "⚠️ Объявление не содержит информации об автомобиле из-за технической ошибки загрузки страницы (ошибка парсинга скриптов Seznam). Анализ невозможен.", "check_and_bargain": "Невозможно оценить из-за отсутствия данных в объявлении."}
-[01:21:46 +354s]   — не проходит критерии: not_target_item, is_broken=true, not_liquid, score=1<7, price_ratio=1.00>0.75, saving=0<15000
-[01:21:46 +354s]   → открываю лот: Honda CR-V 2.2i-DTEC 110kW, 4x4 - záruka do 2028 (155000 Kč)
-[01:21:52 +360s]   ответила модель: gemini-3.5-flash-lite (deal_score=1)
-[01:21:52 +360s]   Gemini: {"is_target_item": false, "is_broken": true, "is_liquid": false, "detected_make": "Honda", "detected_model": "CR-V", "detected_year": 0, "detected_mileage_km": 0, "detected_engine": "2.2i-DTEC", "condition_note": "В тексте объявления содержится только системная ошибка загрузки страницы (ошибка Cloudflare/Seznam CMP), реальное состояние, год и пробег машины из текста извлечь невозможно.", "estimated_market_used_czk": 140000, "deal_score": 1, "summary_ru": "⚠️ Ошибка парсинга: текст объявления поврежден системной заглушкой, из-за чего невозможно определить реальный год выпуска, пробег и состояние автомобиля.", "check_and_bargain": "Невозможно оценить автомобиль из-за технической ошибки в объявлении, требуется запросить корректные данные у продавца."}
-[01:21:52 +360s]   — не проходит критерии: not_target_item, is_broken=true, not_liquid, score=1<7, price_ratio=1.11>0.75, saving=-15000<15000
-[01:21:52 +360s]   × 4x al kola 5x114.3 + pneu 245/45 R19: отдельная деталь в заголовке: «al kola»
-[01:21:53 +361s]   Sbazar [phrase=Honda Jazz]: 1 лотов, новых: 0
-[01:21:54 +362s]   Sbazar [phrase=Mazda]: 6 лотов, новых: 6
-[01:21:54 +362s]   → открываю лот: Mazda 3 1.6i 16V 77 kW, po TK 12/2028, 1.majitel (69900 Kč)
-[01:21:59 +367s]   ответила модель: gemini-3.5-flash-lite (deal_score=6)
-[01:21:59 +367s]   Gemini: {"is_target_item": true, "is_broken": false, "is_liquid": true, "detected_make": "Mazda", "detected_model": "3", "detected_year": 2008, "detected_mileage_km": 180000, "detected_engine": "1.6i 77 kW", "condition_note": "В тексте объявления содержатся только технические ошибки парсинга страницы (ошибки загрузки скриптов и антибот-защиты), реальное состояние по тексту неизвестно, но указан свежий техосмотр до 12/2028 и один владелец.", "estimated_market_used_czk": 95000, "deal_score": 6, "summary_ru": "Mazda 3 1.6i с новым техосмотром до конца 2028 года и одним владельцем. При цене продавца 69 900 Kč есть хороший потенциал для быстрой перепродажи с маржой.", "check_and_bargain": "Проверить на наличие коррозии порогов и арок, послушать работу мотора, торг до 60 000 Kč."}
-[01:21:59 +367s]   — не проходит критерии: score=6<7
-[01:22:00 +368s]   × Mazda 2 na díly: запчасти/аренда: «na díly»
-[01:22:00 +368s]   → открываю лот: MAZDA CX-5 SKYACTIV 110kW DIGIKLIMA XENONY TAŽNÉ (149900 Kč)
-[01:22:06 +374s]   ответила модель: gemini-3.5-flash-lite (deal_score=1)
-[01:22:06 +374s]   Gemini: {"is_target_item": false, "is_broken": false, "is_liquid": false, "detected_make": "Mazda", "detected_model": "CX-5", "detected_year": 0, "detected_mileage_km": 0, "detected_engine": "110kW SkyActiv", "condition_note": "В тексте объявления содержится только ошибка загрузки страницы (ошибка антибот-защиты Seznam CMP), реальное описание и состояние автомобиля отсутствуют.", "estimated_market_used_czk": 220000, "deal_score": 1, "summary_ru": "В объявлении техническая ошибка загрузки данных вместо описания машины, состояние и реальный пробег неизвестны.", "check_and_bargain": "Объявление недоступно для анализа, требуется открыть исходную страницу."}
-[01:22:06 +374s]   — не проходит критерии: not_target_item, not_liquid, score=1<7
-[01:22:06 +374s]   → открываю лот: Mazda 2, 1.5 Skyactiv (66 kW) (152900 Kč)
-[01:22:12 +380s]   ответила модель: gemini-3.5-flash-lite (deal_score=1)
-[01:22:12 +380s]   Gemini: {"is_target_item": false, "is_broken": false, "is_liquid": false, "detected_make": "Mazda", "detected_model": "2", "detected_year": 0, "detected_mileage_km": 0, "detected_engine": "1.5 Skyactiv (66 kW)", "condition_note": "В тексте объявления содержится только ошибка загрузки страницы (блокировка CMP/VPN), реальное описание и характеристики автомобиля отсутствуют.", "estimated_market_used_czk": 150000, "deal_score": 1, "summary_ru": "⚠️ Ошибка загрузки данных: в тексте объявления нет описания, только техническая ошибка со страницы Sbazar. Невозможно оценить состояние, год и пробег автомобиля.", "check_and_bargain": "Требуется открыть объявление заново без блокировщиков и проверить реальное наличие машины, STK и сервистку."}
-[01:22:12 +380s]   — не проходит критерии: not_target_item, not_liquid, score=1<7, price_ratio=1.02>0.75, saving=-2900<15000
-[01:22:12 +380s]   × Prodám Mazdu 323F BA 2.0 V6: пустая карточка
-[01:22:13 +381s]   → открываю лот: Mazda 3,benzin 1,6.r.v.2010 (99990 Kč)
-[01:22:18 +386s]   ответила модель: gemini-3.5-flash-lite (deal_score=5)
-[01:22:18 +386s]   Gemini: {"is_target_item": true, "is_broken": false, "is_liquid": true, "detected_make": "Mazda", "detected_model": "3", "detected_year": 2010, "detected_mileage_km": 0, "detected_engine": "1.6 benzin", "condition_note": "В объявлении текст ошибки парсера (ошибка загрузки страницы Seznam CMP), реальное состояние кузова и пробег неизвестны из-за технического сбоя на сайте, требуется звонок продавцу.", "estimated_market_used_czk": 120000, "deal_score": 5, "summary_ru": "Mazda 3 2010 года с двигателем 1.6 бензин выставлена за 99 990 крон, однако в тексте описания содержится ошибка загрузки страницы и нет данных о пробеге. Цена выглядит интересной, но состояние кузова (болезнь этих моделей — коррозия арки/пороги) и пробег нужно уточнять по телефону.", "check_and_bargain": "Проверить наличие ржавчины на порогах и арках, уточнить пробег и состояние ходовой, торг на месте 5-10 тысяч крон."}
-[01:22:18 +386s]   — не проходит критерии: score=5<7, price_ratio=0.83>0.75
-[01:22:19 +387s]   Sbazar [phrase=Mazda 3]: 6 лотов, новых: 4
-[01:22:19 +387s]   → открываю лот: Mazda 3 (45000 Kč)
-[01:22:25 +393s]   модель gemini-3.5-flash-lite: HTTP 503
-[01:22:51 +419s]   ответила модель: gemini-flash-latest (deal_score=4)
-[01:22:51 +419s]   Gemini: {"is_target_item": true, "is_broken": false, "is_liquid": true, "detected_make": "Mazda", "detected_model": "3", "detected_year": 0, "detected_mileage_km": 0, "detected_engine": "", "condition_note": "Описание не загрузилось из-за ошибки скрапинга; данные о годе, моторе и состоянии отсутствуют.", "estimated_market_used_czk": 50000, "deal_score": 4, "summary_ru": "Описание объявления не загрузилось (ошибка парсера). За 45 000 Kč обычно продаётся первое поколение (BK), без данных по кузову и технике сделка не ясна.", "check_and_bargain": "Открыть ссылку вручную, проверить пороги/арки на коррозию, срок STK и торговаться до 35 000 Kč."}
-[01:22:51 +419s]   — не проходит критерии: score=4<7, price_ratio=0.90>0.75, saving=5000<15000
-[01:22:51 +419s]   → открываю лот: Mazda 3, 1.4DOHC (49000 Kč)
-[01:22:53 +421s] ⏱ время прогона исчерпано (gemini) — Sbazar завершён
-[01:22:53 +421s] Сводка: карточек=910, не по цене=640, новых=76, дублей=3, стоп-фильтр=15, пустых=1, выше медианы=0, Gemini=54 (ok=51), TG=9
-[01:22:53 +421s] Проход завершён за 421 с
+[01:31:10 +0s] Старт авто-монитора. База: /home/runner/work/car-monitor-bot/car-monitor-bot/cars_seen.db
+[01:31:10 +0s] Модели Gemini (доступные ключу): gemini-3.1-flash-lite, gemini-3.1-flash-lite-preview, gemini-3.5-flash-lite, gemini-3-flash-preview, gemini-flash-latest, gemini-2.5-flash-lite, gemini-2.5-flash
+[01:31:10 +0s] Категория Bazoš [стр.1]: https://auto.bazos.cz/?hledat=Subaru
+[01:31:13 +2s]   карточек: 40, подходит по цене: 11, новых: 9
+[01:31:13 +2s]   → открываю лот: Subaru XV, 2.0d 4X4 kůže kamera vyhřívané sedačky (99900 Kč)
+[01:31:19 +8s]   ответила модель: gemini-3.1-flash-lite (deal_score=8)
+[01:31:19 +8s]   Gemini: {"is_target_item": true, "is_broken": false, "is_liquid": true, "detected_make": "Subaru", "detected_model": "XV", "detected_year": 2012, "detected_mileage_km": 251700, "detected_engine": "2.0d 108kW", "condition_note": "Автомобиль в хорошем техническом состоянии с подтвержденным большим списком недавних вложений в подвеску и трансмиссию, однако пробег двигателя (136к) при одометре 251к требует тщательной проверки истории замены ДВС.", "estimated_market_used_czk": 135000, "deal_score": 8, "summary_ru": "Subaru XV 2012 года с дизельным двигателем и богатой комплектацией. Цена 99 900 Kč значительно ниже рынка для обслуженного полноприводного кроссовера, что оставляет хорошую маржу для перепродажи.", "check_and_bargain": "Проверить документы на замену двигателя, работу DPF и сцепления; торговаться аргументируя высоким пробегом кузова и специфичностью дизеля Subaru."}
+[01:31:19 +8s]   ✅ ВЫГОДНАЯ НАХОДКА — отправляю в Telegram
+[01:31:20 +10s]   → открываю лот: Subaru Forester (87000 Kč)
+[01:31:23 +12s]   модель gemini-3.1-flash-lite: HTTP 429 (суточный лимит)
+[01:31:40 +29s]   ответила модель: gemini-3.1-flash-lite-preview (deal_score=7)
+[01:31:40 +29s]   Gemini: {"is_target_item": true, "is_broken": false, "is_liquid": true, "detected_make": "Subaru", "detected_model": "Forester", "detected_year": 2009, "detected_mileage_km": 229000, "detected_engine": "2.0 benzin 110kW", "condition_note": "Авто на ходу с рабочим LPG и свежим STK, есть косметические дефекты.", "estimated_market_used_czk": 115000, "deal_score": 7, "summary_ru": "Subaru Forester 2009 с честным пробегом и ГБО — ликвидный вариант для перепродажи. Цена ниже рынка на 25-30%, что позволяет заработать при минимальных косметических вложениях.", "check_and_bargain": "Проверить состояние задних арок, работу системы LPG и наличие эмульсии в масле; просить скидку до 80 000 CZK на химчистку."}
+[01:31:40 +29s]   — не проходит критерии: price_ratio=0.76>0.75
+[01:31:40 +29s]   → открываю лот: Dodge Nitro 2.8 CRD (65000 Kč)
+[01:31:42 +31s]   модель gemini-3.1-flash-lite-preview: HTTP 429 (суточный лимит)
+[01:31:49 +39s]   ответила модель: gemini-3.5-flash-lite (deal_score=5)
+[01:31:49 +39s]   Gemini: {"is_target_item": true, "is_broken": false, "is_liquid": false, "detected_make": "Dodge", "detected_model": "Nitro", "detected_year": 2007, "detected_mileage_km": 0, "detected_engine": "2.8 CRD 130kW", "condition_note": "Авто на ходу, с действующим STK до 01/2028, комплектация с механикой и задним приводом, два комплекта колес, кондиционер работает.", "estimated_market_used_czk": 85000, "deal_score": 5, "summary_ru": "Dodge Nitro 2007 года с мотором 2.8 CRD за 65 000 крон при рыночной цене около 85 000 крон. Ликвидность модели в Чехии слабая из-за заднего привода и специфики бренда.", "check_and_bargain": "Проверить работу мотора, трансмиссии и состояние рамы на наличие коррозии; просить скидку до 60 000 крон."}
+[01:31:49 +39s]   — не проходит критерии: not_liquid, score=5<7, price_ratio=0.76>0.75
+[01:31:49 +39s]   → открываю лот: Subaru Forester 2.0 D     4x4     model 2016 (110000 Kč)
+[01:31:52 +42s]   ответила модель: gemini-3.5-flash-lite (deal_score=8)
+[01:31:52 +42s]   Gemini: {"is_target_item": true, "is_broken": false, "is_liquid": true, "detected_make": "Subaru", "detected_model": "Forester", "detected_year": 2016, "detected_mileage_km": 285000, "detected_engine": "2.0 D (108 kW)", "condition_note": "Авто после крупного сервиса, мотор Euro 6 без мочевины работает ровно, ходовая и полный привод в норме, по кузову много косметики, но без коррозии.", "estimated_market_used_czk": 180000, "deal_score": 8, "summary_ru": "Subaru Forester 2016 года с пробегом 285 тыс. км продается за 110 000 Kč при рыночной цене около 180 000 Kč. С учетом свежего сервиса и косметических дефектов по кузову это отличный вариант под перепродажу с хорошей маржой.", "check_and_bargain": "Проверить работу сцепления, форсунок и турбины, осмотреть следы недавнего ремонта; торг минимальный из-за низкой стартовой цены."}
+[01:31:52 +42s]   ✅ ВЫГОДНАЯ НАХОДКА — отправляю в Telegram
+[01:31:54 +43s]   × Orig. alu kola Toyota bZ4X 18" 5x114,3 235/60/18 (: отдельная деталь в заголовке: «alu kola»
+[01:31:54 +43s]   × Subaru Legacy, XV, Impreza,  alu kola 7Jx17 ET 55 : отдельная деталь в заголовке: «alu kola»
+[01:31:54 +43s]   × Subaru Outback,, XV,  Forester alu kola 7Jx17 ET 4: отдельная деталь в заголовке: «alu kola»
+[01:31:54 +43s]   × Subaru Legacy, Impraza, XV alu kola 7Jx17 ET 55 (L: дубль по отпечатку
+[01:31:54 +43s]   × Subaru XV, Outback, Forester alu kola 7Jx17 ET 48 : отдельная деталь в заголовке: «alu kola»
+[01:31:54 +43s] Категория Bazoš [стр.2]: https://auto.bazos.cz/?hledat=Subaru&start=40
+[01:31:56 +46s]   карточек: 40, подходит по цене: 11, новых: 0
+[01:31:56 +46s] Категория Bazoš [стр.1]: https://auto.bazos.cz/?hledat=Subaru+Forester
+[01:32:00 +49s]   карточек: 40, подходит по цене: 8, новых: 4
+[01:32:00 +49s]   × Subaru Forester , XV, Outback, alu kola 7Jx17 ET 4: отдельная деталь в заголовке: «alu kola»
+[01:32:00 +49s]   → открываю лот: 4x4 offroad (25000 Kč)
+[01:32:04 +54s]   ответила модель: gemini-3.5-flash-lite (deal_score=1)
+[01:32:04 +54s]   Gemini: {"is_target_item": false, "is_broken": true, "is_liquid": false, "detected_make": "Toyota", "detected_model": "Rav4", "detected_year": 0, "detected_mileage_km": 0, "detected_engine": "", "condition_note": "Это не объявление о продаже конкретного автомобиля, а запрос покупателя на поиск машины для леса (Hledám / Koupím).", "estimated_market_used_czk": 0, "deal_score": 1, "summary_ru": "Это не предложение о продаже машины, а чей-то спрос на покупку автомобиля 4x4. Автодилеру тут покупать нечего.", "check_and_bargain": "Объявление не является предложением о продаже."}
+[01:32:04 +54s]   — не проходит критерии: not_target_item, is_broken=true, not_liquid, score=1<7, no_market
+[01:32:04 +54s]   → открываю лот: Subaru Forester 2.5XT (99999 Kč)
+[01:32:07 +57s]   ответила модель: gemini-3.5-flash-lite (deal_score=6)
+[01:32:07 +57s]   Gemini: {"is_target_item": true, "is_broken": false, "is_liquid": true, "detected_make": "Subaru", "detected_model": "Forester", "detected_year": 2009, "detected_mileage_km": 282000, "detected_engine": "2.5i 169kW", "condition_note": "Forester SH9 с турбомотором 2.5XT и автоматом, пробег 282 тыс. км, STK до 05/2028, полный привод AWD.", "estimated_market_used_czk": 135000, "deal_score": 6, "summary_ru": "Subaru Forester 2.5XT 2009 года с пробегом 282 000 км. Цена 99 999 Kč ниже рынка, но мотор 2.5 турбо требует внимания к состоянию.", "check_and_bargain": "Проверить турбину, коробку, утечки масла и работу двигателя; торг минимальный из-за низкой цены."}
+[01:32:07 +57s]   — не проходит критерии: score=6<7
+[01:32:07 +57s]   × letní kola subaru: отдельная деталь в заголовке: «kola»
+[01:32:07 +57s] Категория Bazoš [стр.2]: https://auto.bazos.cz/?hledat=Subaru+Forester&start=40
+[01:32:10 +60s]   карточек: 40, подходит по цене: 8, новых: 0
+[01:32:10 +60s] Категория Bazoš [стр.1]: https://auto.bazos.cz/?hledat=Subaru+Impreza
+[01:32:12 +62s]   карточек: 40, подходит по цене: 8, новых: 5
+[01:32:12 +62s]   × Subaru Impreza 1.5R 4x4: запчасти/аренда: «nosič kol»
+[01:32:12 +62s]   → открываю лот: Subaru Impreza GT (165000 Kč)
+[01:32:16 +66s]   ответила модель: gemini-3.5-flash-lite (deal_score=7)
+[01:32:16 +66s]   Gemini: {"is_target_item": true, "is_broken": false, "is_liquid": true, "detected_make": "Subaru", "detected_model": "Impreza GT", "detected_year": 1998, "detected_mileage_km": 220000, "detected_engine": "2.0 Turbo", "condition_note": "Zainstalovaný motor od T Doudy, krátká STi převodovka 4:44 se samosvorem, jednotka Prodrive. Karoserie má korozi na pravém zadním lemu, jinak klobouky zdravé, nová přední náprava a brzdy.", "estimated_market_used_czk": 210000, "deal_score": 7, "summary_ru": "Subaru Impreza GT 1998 kombi s vyměněným motorem a STi převodovkou, nájezd 220 tis. km. Vyžaduje pozornost na zadní lem kvůli korozi, ale s touto specifikací a cenou 165 000 Kč nabízí dobrý potenciál pro rychlý prodej.", "check_and_bargain": "Zkontrolovat stav korozi na lemu a podvozku, funkčnost motoru a převodovky T Douda, zkusit srazit na 155 000 Kč kvůli karosářským pracím."}
+[01:32:16 +66s]   — не проходит критерии: price_ratio=0.79>0.75
+[01:32:16 +66s]   → открываю лот: Subaru Impreza 2.0 D (55000 Kč)
+[01:32:20 +70s]   ответила модель: gemini-3.5-flash-lite (deal_score=4)
+[01:32:20 +70s]   Gemini: {"is_target_item": true, "is_broken": false, "is_liquid": false, "detected_make": "Subaru", "detected_model": "Impreza", "detected_year": 2010, "detected_mileage_km": 249306, "detected_engine": "2.0 D 110 kW", "condition_note": "Дизельный оппозитный двигатель EE20 имеет дурную славу из-за проблем с коленвалом, плюс есть коррозия 5-й двери и пробег выше среднего. STK действует до апреля 2027 года.", "estimated_market_used_czk": 85000, "deal_score": 4, "summary_ru": "Subaru Impreza 2.0 D 2010 года с пробегом 249 тыс. км продается за 55 000 Kč при рыночной цене около 85 000 Kč. Низкая цена обусловлена проблемным дизельным мотором и коррозией, поэтому ликвидность очень низкая.", "check_and_bargain": "Проверить работу двигателя на холодную, состояние сцепления и маховика, наличие ржавчины на днище; торг здесь минимален из-за изначально бросовой цены."}
+[01:32:20 +70s]   — не проходит критерии: not_liquid, score=4<7
+[01:32:20 +70s]   → открываю лот: SUBARU IMPREZA 1,6i 84kw AWD Euro5 servis DPH 2014 (175000 Kč)
+[01:32:27 +77s]   ответила модель: gemini-3.5-flash-lite (deal_score=6)
+[01:32:27 +77s]   Gemini: {"is_target_item": true, "is_broken": false, "is_liquid": true, "detected_make": "Subaru", "detected_model": "Impreza", "detected_year": 2014, "detected_mileage_km": 161487, "detected_engine": "1.6i 84kW", "condition_note": "Автомобиль из Швейцарии, растаможен, полный комплект документов для постановки на учет, с возможностью вычета НДС (DPH). Состояние по описанию хорошее, клима рабочая, полный привод AWD.", "estimated_market_used_czk": 195000, "deal_score": 6, "summary_ru": "Subaru Impreza 2014 года с пробегом 161 тыс. км и полным приводом продается за 175 000 Kč при рыночной цене около 195 000 Kč. Небольшой дисконт позволяет заработать при перепродаже с учетом затрат на регистрацию в CZ.", "check_and_bargain": "Проверить состояние днища на предмет коррозии из Швейцарии, работу трансмиссии AWD и наличие документов для STK; просить торг на чешское оформление 5000 Kč."}
+[01:32:27 +77s]   — не проходит критерии: score=6<7, price_ratio=0.90>0.75
+[01:32:27 +77s]   → открываю лот: Závodní podvozek D2 Super Racing Subaru Impreza N12 04-07 (44999 Kč)
+[01:32:31 +80s]   ответила модель: gemini-3.5-flash-lite (deal_score=1)
+[01:32:31 +80s]   Gemini: {"is_target_item": false, "is_broken": false, "is_liquid": false, "detected_make": "Subaru", "detected_model": "Impreza", "detected_year": 0, "detected_mileage_km": 0, "detected_engine": "STI", "condition_note": "Продается новый спортивный подвесной комплект D2 Super Racing для Subaru Impreza N12 (04-07), а не целый автомобиль.", "estimated_market_used_czk": 0, "deal_score": 1, "summary_ru": "В объявлении продается только тюнинговый подвесной комплект D2 Super Racing для Subaru Impreza, а не сам автомобиль.", "check_and_bargain": "Неприменимо для покупки автомобиля."}
+[01:32:31 +80s]   — не проходит критерии: not_target_item, not_liquid, score=1<7, no_market
+[01:32:31 +80s] Категория Bazoš [стр.2]: https://auto.bazos.cz/?hledat=Subaru+Impreza&start=40
+[01:32:33 +83s]   карточек: 40, подходит по цене: 8, новых: 0
+[01:32:33 +83s] Категория Bazoš [стр.1]: https://auto.bazos.cz/?hledat=Mitsubishi
+[01:32:35 +85s]   карточек: 40, подходит по цене: 13, новых: 10
+[01:32:35 +85s]   → открываю лот: Mitsubishi Outlander 2.2D 4x4 7MÍST SERVISKA KAMERA (199900 Kč)
+[01:32:39 +88s]   ответила модель: gemini-3.5-flash-lite (deal_score=6)
+[01:32:39 +88s]   Gemini: {"is_target_item": true, "is_broken": false, "is_liquid": true, "detected_make": "Mitsubishi", "detected_model": "Outlander", "detected_year": 2012, "detected_mileage_km": 188589, "detected_engine": "2.2 DI-D 110kW", "condition_note": "Хорошее состояние, 7 мест, полный привод, немецкое происхождение, полная история обслуживания, STK до 2028 года.", "estimated_market_used_czk": 220000, "deal_score": 6, "summary_ru": "Mitsubishi Outlander 2012 года с дизелем 2.2 и пробегом 188 тыс. км в хорошей комплектации на 7 мест. Цена продавца 199 900 крон близка к рыночной, но есть небольшой потенциал для маржи при быстрой перепродаже.", "check_and_bargain": "Проверить работу полного привода и сцепления, состояние сажевого фильтра (DPF), просить скидку 10-15 тысяч на возможное ТО."}
+[01:32:39 +88s]   — не проходит критерии: score=6<7, price_ratio=0.91>0.75
+[01:32:39 +88s]   × Mitsubishi Outlander 2.2D 4x4 7MÍST KAMERA SERVISK: дубль по отпечатку
+[01:32:39 +88s]   × Mitsubishi Outlander 2.2D 110 kW 7MÍST KAMERA SERV: дубль по отпечатку
+[01:32:39 +88s]   → открываю лот: Mitsubishi Lancer sportback r.v.2008 1,8i 105kw (69000 Kč)
+[01:32:43 +93s]   ответила модель: gemini-3.5-flash-lite (deal_score=8)
+[01:32:43 +93s]   Gemini: {"is_target_item": true, "is_broken": false, "is_liquid": true, "detected_make": "Mitsubishi", "detected_model": "Lancer Sportback", "detected_year": 2008, "detected_mileage_km": 146000, "detected_engine": "1.8i 105kW", "condition_note": "Хорошее техническое состояние, свежий STK, небольшой пробег для своего года, но есть косметический дефект — лущится верхний слой лака.", "estimated_market_used_czk": 110000, "deal_score": 8, "summary_ru": "Mitsubishi Lancer Sportback 2008 года с бензиновым мотором 1.8 и пробегом всего 146 тыс. км продается за 69 000 Kč при рыночной цене около 110 000 Kč. Отличный вариант для быстрой перепродажи с учетом свежего STK и косметического дефекта лака.", "check_and_bargain": "Проверить состояние ЛКП и наличие ржавчины по кузову, работу подвески; торг на покраску элементов."}
+[01:32:43 +93s]   ✅ ВЫГОДНАЯ НАХОДКА — отправляю в Telegram
+[01:32:45 +94s]   → открываю лот: Mitsubishi Outlander 2.0 d,rv2008,4x4,123 kw,koup.ČR,TZ (59900 Kč)
+[01:32:48 +98s]   ответила модель: gemini-3.5-flash-lite (deal_score=7)
+[01:32:48 +98s]   Gemini: {"is_target_item": true, "is_broken": false, "is_liquid": true, "detected_make": "Mitsubishi", "detected_model": "Outlander", "detected_year": 2008, "detected_mileage_km": 339000, "detected_engine": "2.0 DI-D 123 kW", "condition_note": "Авто на ходу, полный привод, чешское происхождение, свежий техосмотр до 11/28, но большой пробег 339 тыс. км и дизельный мотор Volkswagen насос-форсунка.", "estimated_market_used_czk": 85000, "deal_score": 7, "summary_ru": "Mitsubishi Outlander 2008 года с пробегом 339 тыс. км и полным приводом продается за 59900 Kč при рыночной цене около 85000 Kč. Свежий STK до 11/28 и český původ делают машину привлекательной под быстрый перекуп при небольшой марже.", "check_and_bargain": "Проверить работу турбины, форсунок, сцепления и состояние полного привода; просить скидку до 5000 Kč на мелкие косяки."}
+[01:32:48 +98s]   ✅ ВЫГОДНАЯ НАХОДКА — отправляю в Telegram
+[01:32:50 +100s]   → открываю лот: Mitsubishi Lancer 1.8Di-d, rok 2013. Nová STK. (59999 Kč)
+[01:32:53 +103s]   модель gemini-3.5-flash-lite: HTTP 503
+[01:32:57 +106s]   модель gemini-3-flash-preview: HTTP 429 (суточный лимит)
+[01:33:20 +130s]   ответила модель: gemini-flash-latest (deal_score=8)
+[01:33:20 +130s]   Gemini: {"is_target_item": true, "is_broken": false, "is_liquid": true, "detected_make": "Mitsubishi", "detected_model": "Lancer", "detected_year": 2013, "detected_mileage_km": 212000, "detected_engine": "1.8 Di-D", "condition_note": "Хорошее рабочее состояние, новая STK, 1 владелец, всё исправно, косметические дефекты по кузову", "estimated_market_used_czk": 98000, "deal_score": 8, "summary_ru": "Рестайлинговый Lancer 2013 года на дизеле со свежей STK выставлен ощутимо ниже рынка. Высокий потенциал маржи при перепродаже даже с учётом косметических недостатков.", "check_and_bargain": "Проверить уровень масла на разжижение (DPF), состояние форсунок, турбины и ржавчину заднего подрамника; торговаться до 52 000–55 000 Kč на косметику."}
+[01:33:20 +130s]   ✅ ВЫГОДНАЯ НАХОДКА — отправляю в Telegram
+[01:33:22 +132s]   → открываю лот: Prodám/vyměním Chrysler Sebring LXi coupé, 3.0 V6 (89000 Kč)
+[01:33:26 +136s]   ответила модель: gemini-3.5-flash-lite (deal_score=5)
+[01:33:26 +136s]   Gemini: {"is_target_item": true, "is_broken": false, "is_liquid": false, "detected_make": "Chrysler", "detected_model": "Sebring Coupé", "detected_year": 2001, "detected_mileage_km": 88500, "detected_engine": "3.0 V6", "condition_note": "Pojízdný projekt, vzácná manuální převodovka, interiérově velmi zachovalý, ale bez STK, nutný servis náplní a výfuku.", "estimated_market_used_czk": 85000, "deal_score": 5, "summary_ru": "Chrysler Sebring Coupé 3.0 V6 2001 с редкой механикой и маленьким пробегом 88,5 тыс. км. Цена по рынку, требует вложений на STK и обслуживание, ликвидность низкая из-за специфики американского купе.", "check_and_bargain": "Проверить состояние двигателя, коррозию днища и электрику, торговаться на стоимость прохождения STK и замены выхлопа."}
+[01:33:26 +136s]   — не проходит критерии: not_liquid, score=5<7, price_ratio=1.05>0.75, saving=-4000<15000
+[01:33:26 +136s]   × ORIGINAL ALU KOLA MITSUBISHI OUTLANDER 225/55/18: отдельная деталь в заголовке: «ALU KOLA»
+[01:33:26 +136s]   → открываю лот: Peugeot 4007 2.2 HDI 115kw Automat Exclusive Tažné 4x4 7míst (124999 Kč)
+[01:33:30 +140s]   модель gemini-3.5-flash-lite: HTTP 503
+[01:33:47 +157s]   ответила модель: gemini-flash-latest (deal_score=5)
+[01:33:47 +157s]   Gemini: {"is_target_item": true, "is_broken": false, "is_liquid": true, "detected_make": "Peugeot", "detected_model": "4007", "detected_year": 2010, "detected_mileage_km": 179000, "detected_engine": "2.2 HDI 115 kW", "condition_note": "Импорт из Австрии с новой STK, сервис-книга, максимальная комплектация Exclusive 7 мест, фаркоп, 4x4.", "estimated_market_used_czk": 145000, "deal_score": 5, "summary_ru": "Peugeot 4007 2010 года 4x4 на 7 мест в богатой комплектации и с адекватным пробегом. Цена близка к рынку, маржа для перекупщика невелика без существенного торга.", "check_and_bargain": "Проверить коробку DCS на пинки, DPF, форсунки и коррозию снизу (Австрия); торговаться до 115 000 Kč."}
+[01:33:47 +157s]   — не проходит критерии: score=5<7, price_ratio=0.86>0.75
+[01:33:47 +157s]   → открываю лот: Mitsubishi ASX 1.8 diesel 2011 4x4 (99000 Kč)
+[01:33:59 +169s]   ответила модель: gemini-flash-latest (deal_score=7)
+[01:33:59 +169s]   Gemini: {"is_target_item": true, "is_broken": false, "is_liquid": true, "detected_make": "Mitsubishi", "detected_model": "ASX", "detected_year": 2011, "detected_mileage_km": 0, "detected_engine": "1.8 DI-D", "condition_note": "Куплено новым в ЧР, один владелец, заявлено хорошее состояние, пробег не указан", "estimated_market_used_czk": 135000, "deal_score": 7, "summary_ru": "Mitsubishi ASX 2011 4x4 от 1 владельца за 99 000 Kč — выгодный вход в полноприводный кроссовер с запасом маржи, если пробег адекватный.", "check_and_bargain": "Проверить реальный пробег, разжижение масла соляркой (DPF), турбину и коррозию снизу; торговаться до 90 000 Kč."}
+[01:33:59 +169s]   ✅ ВЫГОДНАЯ НАХОДКА — отправляю в Telegram
+[01:34:01 +171s] Категория Bazoš [стр.2]: https://auto.bazos.cz/?hledat=Mitsubishi&start=40
+[01:34:04 +174s]   карточек: 40, подходит по цене: 13, новых: 0
+[01:34:04 +174s] Категория Bazoš [стр.1]: https://auto.bazos.cz/?hledat=Mitsubishi+Lancer
+[01:34:07 +176s]   карточек: 40, подходит по цене: 15, новых: 13
+[01:34:07 +176s]   × Originál alu kola Mitsubishi ASX 5x114,3 zimní: отдельная деталь в заголовке: «alu kola»
+[01:34:07 +176s]   → открываю лот: MITSUBISHI LANCER 1.8i 105kW (109900 Kč)
+[01:34:10 +180s]   ответила модель: gemini-3.5-flash-lite (deal_score=6)
+[01:34:10 +180s]   Gemini: {"is_target_item": true, "is_broken": false, "is_liquid": true, "detected_make": "Mitsubishi", "detected_model": "Lancer", "detected_year": 2009, "detected_mileage_km": 173510, "detected_engine": "1.8i 105kW", "condition_note": "Хорошее техническое состояние, свежий STK до 2028 года, новые детали выуска и аккумулятор, немецкое происхождение, без ДТП.", "estimated_market_used_czk": 135000, "deal_score": 6, "summary_ru": "Mitsubishi Lancer 2009 года с пробегом 173 тыс. км и мотором 1.8i. Автомобиль в хорошем состоянии со свежим STK и обслуженной выхлопной системой, цена ниже рынка позволяет рассчитывать на быструю перепродажу.", "check_and_bargain": "Проверить подвеску и состояние кузова на предмет коррозии, торговаться на замену масла и фильтров, закладывать 5000 Kč на мелкие доработки."}
+[01:34:10 +180s]   — не проходит критерии: score=6<7, price_ratio=0.81>0.75
+[01:34:10 +180s]   → открываю лот: MITSUBISHI LANCER EVO 7 / 8 / 9 – BREMBO RACING GR. N VO – Z (39900 Kč)
+[01:34:14 +184s]   ответила модель: gemini-3.5-flash-lite (deal_score=1)
+[01:34:14 +184s]   Gemini: {"is_target_item": false, "is_broken": false, "is_liquid": false, "detected_make": "Mitsubishi", "detected_model": "Lancer", "detected_year": 0, "detected_mileage_km": 0, "detected_engine": "Závodní brzdy", "condition_note": "Nové, nepoužité závodní zadní brzdové kotouče Brembo Racing Gr. N VO pro Lancer EVO 7/8/9.", "estimated_market_used_czk": 0, "deal_score": 1, "summary_ru": "В объявлении продаются только новые гоночные задние тормозные диски Brembo для Mitsubishi Lancer Evolution, а не автомобиль.", "check_and_bargain": "Неприменимо, так как продаются запчасти."}
+[01:34:14 +184s]   — не проходит критерии: not_target_item, not_liquid, score=1<7, no_market
+[01:34:14 +184s]   × alu kola 5x114,3 r19 Hyundai, Kia, Mazda: отдельная деталь в заголовке: «alu kola»
+[01:34:14 +184s]   × Mitsubishi Lancer Evolution VIII – plastový přední: отдельная деталь в заголовке: «nárazník»
+[01:34:14 +184s]   × Motor 1.6 MIVEC (4A92) - 99 000 km: отдельная деталь в заголовке: «Motor»
+[01:34:14 +184s]   → открываю лот: Mitsubishi Lancer 1.5 (2011) (100000 Kč)
+[01:34:23 +193s]   ответила модель: gemini-3.5-flash-lite (deal_score=6)
+[01:34:23 +193s]   Gemini: {"is_target_item": true, "is_broken": false, "is_liquid": true, "detected_make": "Mitsubishi", "detected_model": "Lancer", "detected_year": 2011, "detected_mileage_km": 161000, "detected_engine": "1.5 MIVEC 80 kW", "condition_note": "Кузов без коррозии, обслужен, из дефектов только loupající se lak (облезающий лак), два комплекта колес.", "estimated_market_used_czk": 125000, "deal_score": 6, "summary_ru": "Mitsubishi Lancer 2011 года с пробегом 161 000 км в хорошем техническом состоянии и с двумя комплектами колес. Цена в 100 000 Kč ниже рынка с учетом косметического дефекта лака.", "check_and_bargain": "Проверить состояние лакокрасочного покрытия и днища, торг до 90 000 Kč за счет косметики."}
+[01:34:23 +193s]   — не проходит критерии: score=6<7, price_ratio=0.80>0.75
+[01:34:23 +193s]   × Prodávám Mitsubishi Lancer 1.8 105kW 2009 148234km: не на ходу/битое: «havarované»
+[01:34:23 +193s]   → открываю лот: Mitsubishi lancer 1.8 2008 (75000 Kč)
+[01:34:29 +199s]   ответила модель: gemini-3.5-flash-lite (deal_score=7)
+[01:34:29 +199s]   Gemini: {"is_target_item": true, "is_broken": false, "is_liquid": true, "detected_make": "Mitsubishi", "detected_model": "Lancer", "detected_year": 2008, "detected_mileage_km": 240000, "detected_engine": "1.8 benzín", "condition_note": "Хорошее ухоженное состояние, кожаный салон, заменена цепь ГРМ и тормоза, пробег около 240 тыс. км.", "estimated_market_used_czk": 105000, "deal_score": 7, "summary_ru": "Mitsubishi Lancer X 2008 года с двигателем 1.8 бензин и пробегом 240 тыс. км продается за 75 000 Kč при рыночной стоимости около 105 000 Kč. Авто на ходу, с хорошим обслуживанием, что дает отличный потенциал для быстрой перепродажи с маржой.", "check_and_bargain": "Проверить работу двигателя и состояние подвески, спросить про наличие второго комплекта колес и попробовать скинуть 5 000 Kč за мелкие возрастные нюансы."}
+[01:34:29 +199s]   ✅ ВЫГОДНАЯ НАХОДКА — отправляю в Telegram
+[01:34:31 +200s]   × Kapota Mitsubishi Lancer Evolution VIII: отдельная деталь в заголовке: «Kapota»
+[01:34:31 +200s]   × Mitsubishi Lancer Evolution VIII – halogenová svět: отдельная деталь в заголовке: «světla»
+[01:34:31 +200s]   → открываю лот: Mitsubishi Lancer 1.6 Mivec rok 2016 málo najeto (175000 Kč)
+[01:34:34 +204s]   модель gemini-3.5-flash-lite: HTTP 503
+[01:34:50 +220s]   ответила модель: gemini-flash-latest (deal_score=4)
+[01:34:50 +220s]   Gemini: {"is_target_item": true, "is_broken": false, "is_liquid": true, "detected_make": "Mitsubishi", "detected_model": "Lancer", "detected_year": 2016, "detected_mileage_km": 112000, "detected_engine": "1.6 MIVEC (86 kW)", "condition_note": "Хорошее состояние, чешский учёт, сервисная книжка, свежий техосмотр, без срочных вложений", "estimated_market_used_czk": 185000, "deal_score": 4, "summary_ru": "Рестайлинговый Lancer 2016 года с надёжным атмосферником и небольшим пробегом, но цена 175 000 Kč близка к рынку, поэтому для перекупа маржа минимальна.", "check_and_bargain": "Проверить коррозию днища и скрытых полостей, износ сцепления; сбивать цену до 150 000–155 000 Kč с учётом расстояния."}
+[01:34:50 +220s]   — не проходит критерии: score=4<7, price_ratio=0.95>0.75, saving=10000<15000
+[01:34:50 +220s]   → открываю лот: Mitsubishi Lancer Sportback 1,6i (90000 Kč)
+[01:35:02 +232s]   ответила модель: gemini-flash-latest (deal_score=6)
+[01:35:02 +232s]   Gemini: {"is_target_item": true, "is_broken": false, "is_liquid": true, "detected_make": "Mitsubishi", "detected_model": "Lancer Sportback", "detected_year": 2012, "detected_mileage_km": 180000, "detected_engine": "1.6 MIVEC 86 kW", "condition_note": "Куплен в Чехии, сервисная книжка, новая сцепка, свежее масло, заявлено хорошее состояние", "estimated_market_used_czk": 115000, "deal_score": 6, "summary_ru": "Lancer Sportback 2012 года с надежным бензиновым мотором 1.6 по адекватной цене ниже рынка. Неплохой вариант для перепродажи, но маржу слегка ограничивает большое расстояние (300 км).", "check_and_bargain": "Проверить коррозию арок и днища, состояние катализатора и сцепления; торговаться до 80 000–82 000 Kč с учетом дороги."}
+[01:35:02 +232s]   — не проходит критерии: score=6<7, price_ratio=0.78>0.75
+[01:35:02 +232s] Категория Bazoš [стр.2]: https://auto.bazos.cz/?hledat=Mitsubishi+Lancer&start=40
+[01:35:05 +234s]   карточек: 40, подходит по цене: 15, новых: 0
+[01:35:05 +234s] Категория Bazoš [стр.1]: https://auto.bazos.cz/?hledat=Mitsubishi+Outlander
+[01:35:07 +237s]   карточек: 40, подходит по цене: 11, новых: 5
+[01:35:07 +237s]   → открываю лот: Mitsubishi Outlander 4x4 2.2 DI-D - 7 míst (185000 Kč)
+[01:35:12 +242s]   ответила модель: gemini-3.5-flash-lite (deal_score=6)
+[01:35:12 +242s]   Gemini: {"is_target_item": true, "is_broken": false, "is_liquid": true, "detected_make": "Mitsubishi", "detected_model": "Outlander", "detected_year": 2014, "detected_mileage_km": 175510, "detected_engine": "2.2 DI-D 110kW", "condition_note": "Pěkný stav, po 2. majiteli, původ CZ, 7 míst, 4x4, tažné zařízení, STK do 02/2028, bez nutných investic.", "estimated_market_used_czk": 210000, "deal_score": 6, "summary_ru": "Mitsubishi Outlander 2014 года с пробегом 175 тыс. км в чешской версии на 7 мест и с полнымприводом. Цена 185 000 Kč ниже рынка, авто выглядит ухоженным и ликвидным.", "check_and_bargain": "Проверить работу полного привода и сцепления, заложить торг на 5-10 тысяч крон из-за летней резины."}
+[01:35:12 +242s]   — не проходит критерии: score=6<7, price_ratio=0.88>0.75
+[01:35:12 +242s]   → открываю лот: Mitsubishi Outlander 2,2 Di, r.v. 2012, 4x4, automat (142000 Kč)
+[01:35:16 +246s]   ответила модель: gemini-3.5-flash-lite (deal_score=6)
+[01:35:16 +246s]   Gemini: {"is_target_item": true, "is_broken": false, "is_liquid": true, "detected_make": "Mitsubishi", "detected_model": "Outlander", "detected_year": 2012, "detected_mileage_km": 0, "detected_engine": "2.2 Di", "condition_note": "Po servisu, 7 míst, tažné zařízení, první majitel, DPH.", "estimated_market_used_czk": 175000, "deal_score": 6, "summary_ru": "Mitsubishi Outlander 2012 с дизелем 2.2 Di и полным приводом продается за 142 000 Kč при рыночной цене около 175 000 Kč. Хорошая комплектация с фаркопом и 7 местами, но пробег не указан.", "check_and_bargain": "Проверить работу автомата и полного привода, состояние сажевого фильтра (DPF) и форсунок, просить скидку 5-10 тысяч на возможные скрытые дефекты."}
+[01:35:16 +246s]   — не проходит критерии: score=6<7, price_ratio=0.81>0.75
+[01:35:16 +246s]   → открываю лот: SUV Mitsubishi Outlander r.v.2015 2.2 DI-D 4x4, 176 000Kč (176000 Kč)
+[01:35:27 +256s]   ответила модель: gemini-3.5-flash-lite (deal_score=7)
+[01:35:27 +256s]   Gemini: {"is_target_item": true, "is_broken": false, "is_liquid": true, "detected_make": "Mitsubishi", "detected_model": "Outlander", "detected_year": 2015, "detected_mileage_km": 216000, "detected_engine": "2.2 DI-D 110 kW", "condition_note": "Výborný technický i vizuální stav, nehavarované, původní lak, 7 míst, 4x4, STK do 7/2028, po servisu.", "estimated_market_used_czk": 215000, "deal_score": 7, "summary_ru": "Mitsubishi Outlander 2015 2.2 DI-D 4x4 с пробегом 216 тыс. км в отличном состоянии и на 7 мест. Цена 176 000 Kč ниже рынка, отличный вариант для перепродажи с хорошей маржей.", "check_and_bargain": "Проверить работу полного привода и сцепления, закладывать мелкий торг на оформление."}
+[01:35:27 +256s]   — не проходит критерии: price_ratio=0.82>0.75
+[01:35:27 +256s]   → открываю лот: OUTLANDER  2.0 Di-D 4WD, r.10, 7míst, TAŽNÉ, VÝBAVA (139999 Kč)
+[01:35:29 +259s]   модель gemini-3.5-flash-lite: HTTP 503
+[01:35:58 +287s]   модель gemini-flash-latest: таймаут 25 с
+[01:35:58 +287s] ⏱ время прогона исчерпано (gemini) — Bazoš завершён
+[01:35:59 +289s]   Sbazar [phrase=Mazda 6]: 6 лотов, новых: 5
+[01:35:59 +289s]   → открываю лот: Mazda 6, 2,2 D SKYACTIVE, VÝHŘEV NOSIČ (179990 Kč)
+[01:36:05 +295s]   ответила модель: gemini-3.5-flash-lite (deal_score=1)
+[01:36:05 +295s]   Gemini: {"is_target_item": false, "is_broken": true, "is_liquid": false, "detected_make": "Mazda", "detected_model": "6", "detected_year": 0, "detected_mileage_km": 0, "detected_engine": "2.2 D SKYACTIV", "condition_note": "В тексте объявления содержится ошибка загрузки страницы (ошибка антибот-системы Seznam CMP), реальные данные о пробеге, годе выпуска и техническом состоянии отсутствуют.", "estimated_market_used_czk": 180000, "deal_score": 1, "summary_ru": "⚠️ Ошибка парсинга: в тексте объявления вместо описания автомобиля находится техническая ошибка загрузки страницы (блок антибот-защиты Seznam). Год, пробег и состояние неизвестны, покупка по такой информации невозможна.", "check_and_bargain": "Невозможно проверить состояние из-за ошибки в объявлении, требуется запросить корректную информацию у продавца."}
+[01:36:05 +295s]   — не проходит критерии: not_target_item, is_broken=true, not_liquid, score=1<7, price_ratio=1.00>0.75, saving=10<15000
+[01:36:05 +295s]   → открываю лот: Mazda 6, 2.5 i 125Kw (115000 Kč)
+[01:36:11 +301s]   ответила модель: gemini-3.5-flash-lite (deal_score=1)
+[01:36:11 +301s]   Gemini: {"is_target_item": false, "is_broken": true, "is_liquid": false, "detected_make": "Mazda", "detected_model": "6", "detected_year": 0, "detected_mileage_km": 0, "detected_engine": "2.5 i 125Kw", "condition_note": "В тексте объявления содержится только системная ошибка блокировки скрипта (Cloudflare/Seznam CMP), реальное описание и техническое состояние автомобиля отсутствуют.", "estimated_market_used_czk": 130000, "deal_score": 1, "summary_ru": "⚠️ Возможен скам: В объявлении вместо описания машины указана ошибка загрузки страницы и блокировки скриптов, данные о годе и пробеге полностью отсутствуют.", "check_and_bargain": "Невозможно оценить состояние из-за ошибки в объявлении, требуется связаться с продавцом и запросить корректные данные."}
+[01:36:11 +301s]   — не проходит критерии: not_target_item, is_broken=true, not_liquid, score=1<7, price_ratio=0.88>0.75
+[01:36:11 +301s]   → открываю лот: Mazda 6 r.v. 2007 (45000 Kč)
+[01:36:15 +305s]   модель gemini-3.5-flash-lite: HTTP 503
+[01:36:17 +307s]   модель gemini-2.5-flash-lite: HTTP 404
+[01:36:17 +307s]   ✗ модель gemini-2.5-flash-lite добавлена в блэклист (404)
+[01:36:22 +311s]   модель gemini-2.5-flash: HTTP 404
+[01:36:22 +311s]   ✗ модель gemini-2.5-flash добавлена в блэклист (404)
+[01:36:22 +311s]   ✗ ни одна модель не ответила
+[01:36:22 +311s]   ✗ Gemini не дал ответ, лот будет проверен позже
+[01:36:23 +312s]   → открываю лот: Mazda 6 (85000 Kč)
+[01:36:26 +316s]   модель gemini-flash-latest: HTTP 503
+[01:36:26 +316s]   ✗ ни одна модель не ответила
+[01:36:26 +316s]   ✗ Gemini не дал ответ, лот будет проверен позже
+[01:36:26 +316s]   → открываю лот: Mazda 6, 2.5 i 125Kw Dynamic (114000 Kč)
+[01:36:29 +318s]   ✗ ни одна модель не ответила
+[01:36:29 +318s]   ✗ Gemini не дал ответ, лот будет проверен позже
+[01:36:30 +319s]   Sbazar [phrase=Nissan]: 7 лотов, новых: 7
+[01:36:30 +319s]   → открываю лот: NISSAN JUKE 1.5 DCI 81kw, 81000 KM, 1.MAJITELKA (158000 Kč)
+[01:36:33 +322s]   ✗ ни одна модель не ответила
+[01:36:33 +322s]   ✗ Gemini не дал ответ, лот будет проверен позже
+[01:36:33 +322s]   → открываю лот: Nissan LEAF, 80Kw SL  1-Majitel (134000 Kč)
+[01:36:35 +325s]   ✗ ни одна модель не ответила
+[01:36:35 +325s]   ✗ Gemini не дал ответ, лот будет проверен позже
+[01:36:35 +325s]   → открываю лот: Nissan Micra, 1.2 ACENTA (59000 Kč)
+[01:36:38 +328s]   ответила модель: gemini-3.5-flash-lite (deal_score=1)
+[01:36:38 +328s]   Gemini: {"is_target_item": false, "is_broken": true, "is_liquid": false, "detected_make": "Nissan", "detected_model": "Micra", "detected_year": 0, "detected_mileage_km": 0, "detected_engine": "1.2 ACENTA", "condition_note": "В тексте объявления содержатся только ошибки загрузки страницы (проблемы с CMP Seznam / VPN / блокировщиками), данные об автомобиле отсутствуют.", "estimated_market_used_czk": 0, "deal_score": 1, "summary_ru": "⚠️ Ошибка загрузки объявления: текст содержит технические ошибки скрипта Seznam, реальное состояние автомобиля неизвестно.", "check_and_bargain": "Объявление не содержит полезной информации, осмотр невозможен."}
+[01:36:38 +328s]   — не проходит критерии: not_target_item, is_broken=true, not_liquid, score=1<7, no_market
+[01:36:38 +328s]   → открываю лот: Nissan Qashqai, 1.6dCi 4WD Tažné Kamera ČR (198000 Kč)
+[01:36:44 +334s]   ответила модель: gemini-3.5-flash-lite (deal_score=6)
+[01:36:44 +334s]   Gemini: {"is_target_item": true, "is_broken": false, "is_liquid": true, "detected_make": "Nissan", "detected_model": "Qashqai", "detected_year": 2015, "detected_mileage_km": 180000, "detected_engine": "1.6 dCi 4WD", "condition_note": "Описание заблокировано защитой сайта (Cloudflare/Seznam CMP), но по заголовку это популярный кроссовер с полным приводом, фаркопом и камерой.", "estimated_market_used_czk": 210000, "deal_score": 6, "summary_ru": "Nissan Qashqai 1.6dCi 4WD 2015 года выпуска с полным приводом. Цена продавца 198 000 крон находится чуть ниже рыночной медианы, что дает небольшой потенциал для перепродажи.", "check_and_bargain": "Проверить работу полный привод (4WD), состояние цепи ГРМ и форсунок, торговаться на замену масла и фильтров."}
+[01:36:44 +334s]   — не проходит критерии: score=6<7, price_ratio=0.94>0.75, saving=12000<15000
+[01:36:44 +334s]   → открываю лот: Nissan Juke, 1.5DCI 1.MAJITEL KOUP.ČR NAVI (149900 Kč)
+[01:36:55 +344s]   ответила модель: gemini-3.5-flash-lite (deal_score=5)
+[01:36:55 +344s]   Gemini: {"is_target_item": true, "is_broken": false, "is_liquid": true, "detected_make": "Nissan", "detected_model": "Juke", "detected_year": 2013, "detected_mileage_km": 180000, "detected_engine": "1.5 dCi", "condition_note": "В тексте объявления системная ошибка парсера сайта (о блокировке расширений/VPN), реальное состояние по тексту неизвестно, но комплектация 1.MAJITEL KOUP.ČR NAVI указывает на чешское происхождение и первого владельца.", "estimated_market_used_czk": 155000, "deal_score": 5, "summary_ru": "Nissan Juke с дизелем 1.5 dCi продается за 149 900 Kč при чешской истории от первого владельца. Цена близка к рыночной, маржа будет небольшой.", "check_and_bargain": "Проверить реальный пробег и состояние топливной системы dCi, просить торг на 10-15 тыс. Kč из-за отсутствия деталей в описании."}
+[01:36:55 +344s]   — не проходит критерии: score=5<7, price_ratio=0.97>0.75, saving=5100<15000
+[01:36:55 +344s]   → открываю лот: Nissan Qashqai, 1.6dCi 96KW Acenta 3/2013 (185000 Kč)
+[01:36:59 +349s]   ответила модель: gemini-3.5-flash-lite (deal_score=4)
+[01:36:59 +349s]   Gemini: {"is_target_item": true, "is_broken": false, "is_liquid": true, "detected_make": "Nissan", "detected_model": "Qashqai", "detected_year": 2013, "detected_mileage_km": 0, "detected_engine": "1.6 dCi", "condition_note": "В тексте объявления содержатся технические ошибки загрузки страницы (ошибки скриптов Seznam CMP), реальное состояние кузова и салона неизвестно, пробег в описании не указан.", "estimated_market_used_czk": 175000, "deal_score": 4, "summary_ru": "Nissan Qashqai 2013 года с мотором 1.6 dCi продается за 185000 Kč при отсутствии данных о пробеге и состоянии в тексте из-за технической ошибки сайта.", "check_and_bargain": "Требуется связаться с продавцом для уточнения пробега, проверки сервисной книги, состояния турбины и цепи ГРМ; просить торг от 10000 Kč из-за неизвестного реального состояния."}
+[01:36:59 +349s]   — не проходит критерии: score=4<7, price_ratio=1.06>0.75, saving=-10000<15000
+[01:36:59 +349s]   × Nissan Qashqai, 2.0i +2 MAN 1MAJ TAŽNÉ KAMERA: дубль по отпечатку
+[01:37:00 +350s]   Sbazar [phrase=Nissan Qashqai]: 9 лотов, новых: 6
+[01:37:00 +350s]   → открываю лот: NOVÁ akola 17 5x114,3 NISSAN JUKE PULSAR QASHQAI (22000 Kč)
+[01:37:04 +353s]   ответила модель: gemini-3.5-flash-lite (deal_score=1)
+[01:37:04 +353s]   Gemini: {"is_target_item": false, "is_broken": false, "is_liquid": false, "detected_make": "Nissan", "detected_model": "Juke", "detected_year": 0, "detected_mileage_km": 0, "detected_engine": "", "condition_note": "Продаются новые колесные диски (alu kola), а не автомобиль.", "estimated_market_used_czk": 0, "deal_score": 1, "summary_ru": "В объявлении продаются только новые колесные диски для Nissan Juke/Pulsar/Qashqai, а не сам автомобиль.", "check_and_bargain": "Неприменимо, так как продаются запчасти/аксессуары."}
+[01:37:04 +353s]   — не проходит критерии: not_target_item, not_liquid, score=1<7, no_market
+[01:37:04 +353s]   → открываю лот: 16 5X114,3 DUSTER QASHQAI SPORTAGE SANTA FE (12500 Kč)
+[01:37:07 +357s]   ответила модель: gemini-3.5-flash-lite (deal_score=1)
+[01:37:07 +357s]   Gemini: {"is_target_item": false, "is_broken": false, "is_liquid": false, "detected_make": "", "detected_model": "Sada disků / Kola", "detected_year": 0, "detected_mileage_km": 0, "detected_engine": "", "condition_note": "В объявлении продаются только колёсные диски (16 5X114,3), а не автомобиль.", "estimated_market_used_czk": 0, "deal_score": 1, "summary_ru": "⚠️ Это не автомобиль, а комплект колёсных дисков (разболтовка 5x114.3) для кроссоверов. Покупка машины не планируется.", "check_and_bargain": "Неприменимо, продаются запчасти (диски)."}
+[01:37:07 +357s]   — не проходит критерии: not_target_item, not_liquid, score=1<7, no_market
+[01:37:07 +357s]   × prodám NOVÁ al kola 18 5x114,3 na NISSAN: отдельная деталь в заголовке: «al kola»
+[01:37:07 +357s]   × prodám NOVÁ al kola 18 5x114,3 na NISSAN: отдельная деталь в заголовке: «al kola»
+[01:37:07 +357s]   × 16" -ZIMNÍ OBUTÁ KOLA 5x114.3 NISSAN PULSAR+ ČIDLA: отдельная деталь в заголовке: «KOLA»
+[01:37:07 +357s]   × 4x al kola 5x114.3 + pneu zimní 215/65 R16: отдельная деталь в заголовке: «al kola»
+[01:37:08 +358s]   Sbazar [phrase=Suzuki]: 5 лотов, новых: 5
+[01:37:08 +358s]   → открываю лот: Suzuki Swift, 1.2i (69 kW), 4x4, klima (142900 Kč)
+[01:37:11 +361s]   модель gemini-3.5-flash-lite: HTTP 503
+[01:37:40 +389s]   модель gemini-flash-latest: таймаут 25 с
+[01:37:40 +389s]   ✗ ни одна модель не ответила
+[01:37:40 +389s]   ✗ Gemini не дал ответ, лот будет проверен позже
+[01:37:40 +389s]   → открываю лот: Suzuki Swift, 1.3 (68 kW), 4x4, 96 tis. km (118900 Kč)
+[01:37:50 +400s]   ответила модель: gemini-3.5-flash-lite (deal_score=6)
+[01:37:50 +400s]   Gemini: {"is_target_item": true, "is_broken": false, "is_liquid": true, "detected_make": "Suzuki", "detected_model": "Swift", "detected_year": 0, "detected_mileage_km": 96000, "detected_engine": "1.3 (68 kW) 4x4", "condition_note": "В тексте объявления сработала защита Cloudflare/Seznam CMP, подробного описания нет, но указан редкий полный привод и небольшой пробег 96 тыс. км.", "estimated_market_used_czk": 130000, "deal_score": 6, "summary_ru": "Suzuki Swift 1.3 4x4 с пробегом 96 тыс. км выставлен за 118 900 Kč при рыночной медиане около 129 400 Kč. Небольшая экономия есть, но из-за отсутствия нормального описания нужно внимательно проверять техническое состояние.", "check_and_bargain": "Проверить работу полного привода (муфта/кардан), наличие коррозии по днищу и порогам, просить торг на свежее STK и базовое ТО в пределах 5000 Kč."}
+[01:37:50 +400s]   — не проходит критерии: score=6<7, price_ratio=0.91>0.75, saving=11100<15000
+[01:37:51 +401s]   → открываю лот: Suzuki Samurai 1.3 (45000 Kč)
+[01:37:55 +405s]   ответила модель: gemini-3.5-flash-lite (deal_score=1)
+[01:37:55 +405s]   Gemini: {"is_target_item": false, "is_broken": true, "is_liquid": false, "detected_make": "Suzuki", "detected_model": "Samurai", "detected_year": 0, "detected_mileage_km": 0, "detected_engine": "1.3", "condition_note": "В тексте объявления содержится только системная ошибка загрузки страницы (ошибка антибот-защиты Seznam CMP), реальное описание автомобиля и его состояние отсутствуют.", "estimated_market_used_czk": 80000, "deal_score": 1, "summary_ru": "⚠️ Возможен скам: В объявлении вместо описания автомобиля находится техническая ошибка загрузки скрипта, реальные данные о машине и её состоянии отсутствуют.", "check_and_bargain": "Невозможно оценить состояние из-за ошибки в тексте, требуется связаться с продавцом для получения корректной информации."}
+[01:37:55 +405s]   — не проходит критерии: not_target_item, is_broken=true, not_liquid, score=1<7
+[01:37:55 +405s]   → открываю лот: Suzuki Grand Vitara 2.0i 103kw 4x4 (119000 Kč)
+[01:38:06 +416s]   ответила модель: gemini-3.5-flash-lite (deal_score=6)
+[01:38:06 +416s]   Gemini: {"is_target_item": true, "is_broken": false, "is_liquid": true, "detected_make": "Suzuki", "detected_model": "Grand Vitara", "detected_year": 2006, "detected_mileage_km": 180000, "detected_engine": "2.0i 103kW", "condition_note": "Описание заблокировано системной ошибкой загрузки страницы, ориентируемся на стандартное состояние модели с учетом цены 119000 Kč.", "estimated_market_used_czk": 145000, "deal_score": 6, "summary_ru": "Suzuki Grand Vitara 2.0i 4x4 по цене 119 000 Kč выглядит интересным предложением для чешского рынка, так как живые экземпляры обычно стоят дороже. Требуется проверка технического состояния из-за отсутствия детального описания в объявлении.", "check_and_bargain": "Проверить работу полный привод (4x4), состояние рамы на предмет коррозии и цепи ГРМ; торг на базовое ТО."}
+[01:38:06 +416s]   — не проходит критерии: score=6<7, price_ratio=0.82>0.75
+[01:38:06 +416s]   → открываю лот: Suzuki Ignis, 1.3 i 69Kw 4x4 (69000 Kč)
+[01:38:09 +419s]   модель gemini-3.5-flash-lite: HTTP 503
+[01:38:13 +423s]   модель gemini-flash-latest: HTTP 503
+[01:38:13 +423s]   ✗ ни одна модель не ответила
+[01:38:13 +423s]   ✗ Gemini не дал ответ, лот будет проверен позже
+[01:38:13 +423s] ⏱ время прогона исчерпано (sbazar) — Sbazar остановлен
+[01:38:13 +423s] Сводка: карточек=560, не по цене=412, новых=69, дублей=4, стоп-фильтр=19, пустых=0, выше медианы=0, Gemini=45 (ok=37), TG=7
+[01:38:13 +423s] Проход завершён за 423 с
