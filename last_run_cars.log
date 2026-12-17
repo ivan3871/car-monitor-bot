@@ -1,332 +1,313 @@
-[01:45:50 +0s] Старт авто-монитора. База: /home/runner/work/car-monitor-bot/car-monitor-bot/cars_seen.db
-[01:45:50 +0s] Модели Gemini (доступные ключу): gemini-3.5-flash-lite, gemini-3-flash-preview, gemini-flash-latest, gemini-3.1-flash-lite, gemini-3.1-flash-lite-preview
-[01:45:50 +0s] Категория Bazoš [стр.1]: https://auto.bazos.cz/?hledat=Hyundai+i30
-[01:45:53 +2s]   карточек: 40, подходит по цене: 21, новых: 0
-[01:45:53 +2s] Категория Bazoš [стр.2]: https://auto.bazos.cz/?hledat=Hyundai+i30&start=40
-[01:45:56 +6s]   карточек: 40, подходит по цене: 21, новых: 0
-[01:45:56 +6s] Категория Bazoš [стр.1]: https://auto.bazos.cz/?hledat=Hyundai+i20
-[01:45:59 +9s]   карточек: 40, подходит по цене: 23, новых: 19
-[01:45:59 +9s]   → открываю лот: HYUNDAI i20 1.2 i BENZÍN KLIMA EL OKNA PUVOD ČR i 20 (149800 Kč)
-[01:46:02 +12s]   ответила модель: gemini-3.5-flash-lite (deal_score=5)
-[01:46:02 +12s]   Gemini: {"is_target_item": true, "is_broken": false, "is_liquid": true, "detected_make": "Hyundai", "detected_model": "i20", "detected_year": 2016, "detected_mileage_km": 112717, "detected_engine": "1.2 i 55 kW", "condition_note": "Автомобиль в хорошем состоянии, чешское происхождение, сервисная книжка, STK до 09/2027.", "estimated_market_used_czk": 155000, "deal_score": 5, "summary_ru": "Hyundai i20 2016 года с пробегом 112 тыс. км и чешской историей. Цена соответствует рыночной медиане, маржа при перепродаже будет минимальной.", "check_and_bargain": "Проверить историю сервиса и состояние кузова, просить скидку на мелкие дефекты до 10 000 Kč."}
-[01:46:02 +12s]   — не проходит критерии: score=5<7, price_ratio=0.97>0.75, saving=5200<15000
-[01:46:02 +12s]   → открываю лот: HYUNDAI i 20 1.2 i BENZÍN NAJETO JEN 48 TIS KM (174800 Kč)
-[01:46:10 +20s]   ответила модель: gemini-3.5-flash-lite (deal_score=5)
-[01:46:10 +20s]   Gemini: {"is_target_item": true, "is_broken": false, "is_liquid": true, "detected_make": "Hyundai", "detected_model": "i20", "detected_year": 2015, "detected_mileage_km": 48741, "detected_engine": "1.2 i 55 kW", "condition_note": "Автомобиль в хорошем состоянии с минимальным пробегом для своего года (менее 49 тыс. км), чешское происхождение, сервисная книжка и действующий STK до 08/2027.", "estimated_market_used_czk": 185000, "deal_score": 5, "summary_ru": "Hyundai i20 2015 года с бензиновым мотором 1.2 л и пробегом всего 48 тыс. км. Цена 174 800 Kč близка к рыночной, маржа при перепродаже будет небольшой из-за изначального позиционирования продавца под автокредит.", "check_and_bargain": "Проверить ЛКП, историю по CZ документу (Cebia), попробовать скинуть 5-10 тысяч на оформление."}
-[01:46:10 +20s]   — не проходит критерии: score=5<7, price_ratio=0.94>0.75, saving=10200<15000
-[01:46:10 +20s]   → открываю лот: Hyundai i20, 1.2i, ČR původ, rok 2017, klima (99990 Kč)
-[01:46:16 +26s]   ответила модель: gemini-3.5-flash-lite (deal_score=7)
-[01:46:16 +26s]   Gemini: {"is_target_item": true, "is_broken": false, "is_liquid": true, "detected_make": "Hyundai", "detected_model": "i20", "detected_year": 2017, "detected_mileage_km": 172000, "detected_engine": "1.2i", "condition_note": "Автомобиль на ходу, чешское происхождение, комплектация с кондиционером, пробег 172 тыс. км соответствует возрасту.", "estimated_market_used_czk": 135000, "deal_score": 7, "summary_ru": "Hyundai i20 2017 года с пробегом 172 тыс. км продается за 99 990 крон при рыночной стоимости около 135 тыс. Отличный ликвидный вариант с хорошим потенциалом для перепродажи.", "check_and_bargain": "Проверить состояние подвески и тормозов, сделать диагностику двигателя, торг на месте до 90 000 крон."}
-[01:46:16 +26s]   ✅ ВЫГОДНАЯ НАХОДКА — отправляю в Telegram
-[01:46:19 +28s]   → открываю лот: HYUNDAI i20 1.2 i BENZÍN NAJETO JEN 68 TIS OD 1.MAJ TAŽNÉ (179800 Kč)
-[01:46:22 +32s]   ответила модель: gemini-3.5-flash-lite (deal_score=5)
-[01:46:22 +32s]   Gemini: {"is_target_item": true, "is_broken": false, "is_liquid": true, "detected_make": "Hyundai", "detected_model": "i20", "detected_year": 2017, "detected_mileage_km": 68216, "detected_engine": "1.2 i 55 kW", "condition_note": "Хорошее состояние, один владелец, сервисная книжка, чешское происхождение, фаркоп, STK до 05/2027.", "estimated_market_used_czk": 175000, "deal_score": 5, "summary_ru": "Hyundai i20 2017 года с низким пробегом 68 тыс. км от первого владельца. Цена продавца близка к рыночной, поэтому высокой маржи при перепродаже не будет.", "check_and_bargain": "Проверить историю по Cebia, состояние кузова и подвески, просить скидку 10-15 тысяч на переоформление."}
-[01:46:22 +32s]   — не проходит критерии: score=5<7, price_ratio=1.03>0.75, saving=-4800<15000
-[01:46:22 +32s]   → открываю лот: Hyundai i20, 1,2i 55kW 1.maj. ČR -- TOP STAV-- (189900 Kč)
-[01:46:30 +39s]   ответила модель: gemini-3.5-flash-lite (deal_score=4)
-[01:46:30 +39s]   Gemini: {"is_target_item": true, "is_broken": false, "is_liquid": true, "detected_make": "Hyundai", "detected_model": "i20", "detected_year": 2018, "detected_mileage_km": 49500, "detected_engine": "1.2i 55kW", "condition_note": "1. majitel, ČR, nebourané, pravidelný servis, top stav", "estimated_market_used_czk": 175000, "deal_score": 4, "summary_ru": "Hyundai i20 2018 года с минимальным пробегом 49.5 тыс. км и историей из ČR. Цена продавца 189 900 крон немного выше реального рынка для быстрой перепродажи.", "check_and_bargain": "Проверить ЛКП и историю CEBIA, просить скидку до 170 000 крон за счет быстрых наличных."}
-[01:46:30 +39s]   — не проходит критерии: score=4<7, price_ratio=1.09>0.75, saving=-14900<15000
-[01:46:30 +39s]   → открываю лот: Hyundai I20 (33000 Kč)
-[01:46:33 +43s]   ответила модель: gemini-3.5-flash-lite (deal_score=8)
-[01:46:33 +43s]   Gemini: {"is_target_item": true, "is_broken": false, "is_liquid": true, "detected_make": "Hyundai", "detected_model": "i20", "detected_year": 2009, "detected_mileage_km": 260235, "detected_engine": "1.4i 73 kW", "condition_note": "Технически в порядке, свежий техосмотр до 9/2028, без коррозии, есть мелкая косметика.", "estimated_market_used_czk": 70000, "deal_score": 8, "summary_ru": "Hyundai i20 2009 года с пробегом 260 тыс. км и свежим STK продается за 33 000 Kč при рыночной цене около 70 000 Kč. Отличный бюджетный вариант с хорошей маржой для перепродажи.", "check_and_bargain": "Проверить работу двигателя и подвески, оценить состояние лакокрасочного покрытия; торг уместен минимальный из-за уже низкой цены."}
-[01:46:33 +43s]   ✅ ВЫГОДНАЯ НАХОДКА — отправляю в Telegram
-[01:46:35 +45s]   → открываю лот: Hyundai i20 1.2, první majitel, 92 000 km (155000 Kč)
-[01:46:39 +49s]   ответила модель: gemini-3.5-flash-lite (deal_score=7)
-[01:46:39 +49s]   Gemini: {"is_target_item": true, "is_broken": false, "is_liquid": true, "detected_make": "Hyundai", "detected_model": "i20", "detected_year": 2019, "detected_mileage_km": 92000, "detected_engine": "1.2 benzín", "condition_note": "První majitel, slušný nájezd, kosmetická vada - promáčklý blatník.", "estimated_market_used_czk": 185000, "deal_score": 7, "summary_ru": "Hyundai i20 2019 года с пробегом 92 000 км от первого владельца и с косметическим дефектом крыла. Цена 155 000 крон при рынке около 185 000 крон дает хорошую маржу для быстрой перепродажи.", "check_and_bargain": "Проверить геометрию и состояние переднего крыла, сделать диагностику ходовой и скинуть 5-10к на покраску."}
-[01:46:39 +49s]   — не проходит критерии: price_ratio=0.84>0.75
-[01:46:39 +49s]   → открываю лот: Škoda Fabia II 1.6 hatchback (79000 Kč)
-[01:46:41 +51s]   × Škoda Fabia II 1.6 hatchback: выше порога медианы (79000 Kč при медиане 65000 Kč, n=31)
-[01:46:41 +51s]   → открываю лот: Hyundai I20 prodám (89000 Kč)
-[01:46:44 +54s]   ответила модель: gemini-3.5-flash-lite (deal_score=7)
-[01:46:44 +54s]   Gemini: {"is_target_item": true, "is_broken": false, "is_liquid": true, "detected_make": "Hyundai", "detected_model": "i20", "detected_year": 2017, "detected_mileage_km": 0, "detected_engine": "1.2", "condition_note": "Мелкие кузовные дефекты на дверях и бампере, в остальном неплохое состояние.", "estimated_market_used_czk": 130000, "deal_score": 7, "summary_ru": "Hyundai i20 2017 года с мотором 1.2 предлагается за 89 000 Kč при рыночной цене около 130 000 Kč. Хороший вариант для перепродажи благодаря низкой входной цене.", "check_and_bargain": "Проверить ЛКП, состояние ходовой и работу двигателя, просить скидку до 80 000 Kč на устранение косметических дефектов."}
-[01:46:44 +54s]   ✅ ВЫГОДНАЯ НАХОДКА — отправляю в Telegram
-[01:46:46 +56s]   → открываю лот: Hyundai i20,1.2i,61kw,rok2015,nová STK. (69999 Kč)
-[01:46:52 +61s]   ответила модель: gemini-3.5-flash-lite (deal_score=9)
-[01:46:52 +61s]   Gemini: {"is_target_item": true, "is_broken": false, "is_liquid": true, "detected_make": "Hyundai", "detected_model": "i20", "detected_year": 2015, "detected_mileage_km": 197000, "detected_engine": "1.2i 61kW", "condition_note": "1. majitel, nová STK, bohatá výbava (tempomat, klima, parkovací senzory), vyší nájezd odpovídá stáří, ale na ceně je obrovská sleva oproti mediánu.", "estimated_market_used_czk": 135000, "deal_score": 9, "summary_ru": "Hyundai i20 2015 года с пробегом 197 тыс. км и новой STK продается всего за 69999 Kč при рыночной медиане около 150 000 Kč. Отличная маржинальная сделка с высокой ликвидностью.", "check_and_bargain": "Проверить работу двигателя и цепь ГРМ, осмотреть кузов на предмет скрытых дефектов; торг минимален из-за изначально бросовой цены."}
-[01:46:52 +61s]   ✅ ВЫГОДНАЯ НАХОДКА — отправляю в Telegram
-[01:46:54 +64s]   → открываю лот: Prodám Hyundai i20, 1,2 benzín,57 Kw, r.v 2010 (63000 Kč)
-[01:47:01 +71s]   ответила модель: gemini-3.5-flash-lite (deal_score=7)
-[01:47:01 +71s]   Gemini: {"is_target_item": true, "is_broken": false, "is_liquid": true, "detected_make": "Hyundai", "detected_model": "i20", "detected_year": 2010, "detected_mileage_km": 150400, "detected_engine": "1.2 benzín 57 kW", "condition_note": "Нормальное рабочее состояние, есть климат, парктроники и свежий техосмотр до 03/2027.", "estimated_market_used_czk": 85000, "deal_score": 7, "summary_ru": "Hyundai i20 2010 года с пробегом 150 тыс. км продается за 63 000 Kč при рыночной цене около 85 000 Kč. Хороший ликвидный вариант для перепродажи с потенциальной маржой.", "check_and_bargain": "Проверить подвеску и работу двигателя, на осмотре просить скидку до 5 000 Kč за мелкие косметические дефекты."}
-[01:47:01 +71s]   ✅ ВЫГОДНАЯ НАХОДКА — отправляю в Telegram
-[01:47:03 +73s]   → открываю лот: Hyundai i20 1.2, koupeno v ČR, 1.majitel, po servisu (140000 Kč)
-[01:47:07 +76s]   ответила модель: gemini-3.5-flash-lite (deal_score=6)
-[01:47:07 +76s]   Gemini: {"is_target_item": true, "is_broken": false, "is_liquid": true, "detected_make": "Hyundai", "detected_model": "i20", "detected_year": 2017, "detected_mileage_km": 166000, "detected_engine": "1.2 55 kW benzín", "condition_note": "Celkově pěkný stav, 1. majitel, koupeno v ČR, po servisu, STK do 06/2027.", "estimated_market_used_czk": 155000, "deal_score": 6, "summary_ru": "Hyundai i20 2017 года с пробегом 166 тыс. км в хорошем состоянии, куплен в Чехии первым владельцем. Цена 140 000 крон дает небольшой запас для быстрой перепродажи.", "check_and_bargain": "Проверить историю сервисной книжки и состояние кузова, торг до 135 000 крон."}
-[01:47:07 +76s]   — не проходит критерии: score=6<7, price_ratio=0.90>0.75
-[01:47:07 +76s]   → открываю лот: Hyundai i20, 1.2i / 1.MAJITEL ČR FACELIFT (179000 Kč)
-[01:47:14 +84s]   ответила модель: gemini-3.5-flash-lite (deal_score=5)
-[01:47:14 +84s]   Gemini: {"is_target_item": true, "is_broken": false, "is_liquid": true, "detected_make": "Hyundai", "detected_model": "i20", "detected_year": 2019, "detected_mileage_km": 98000, "detected_engine": "1.2i 55kW", "condition_note": "Facelift, 1. majitel v ČR, nehavarované dle Cebia, STK do 11/2027, stav velmi dobrý.", "estimated_market_used_czk": 175000, "deal_score": 5, "summary_ru": "Hyundai i20 после рестайлинга 2019 года с пробегом 98 тыс. км и чешской историей. Цена близка к рыночной, поэтому большой маржи для перепродажи тут нет.", "check_and_bargain": "Проверить историю Cebia, состояние ЛКП и ходовой, просить скидку 10-15 тысяч крон на мелкие издержки."}
-[01:47:14 +84s]   — не проходит критерии: score=5<7, price_ratio=1.02>0.75, saving=-4000<15000
-[01:47:14 +84s]   → открываю лот: Škoda Fabia, 1.2 tsi 66 kw (189900 Kč)
-[01:47:17 +86s]   × Škoda Fabia, 1.2 tsi 66 kw: выше порога медианы (189900 Kč при медиане 154450 Kč, n=14)
-[01:47:17 +86s]   → открываю лот: Hyundai i20, 1.2i 62 kW/park. senzory (128900 Kč)
-[01:47:20 +90s]   модель gemini-3.5-flash-lite: HTTP 503
-[01:47:36 +106s]   ответила модель: gemini-3-flash-preview (deal_score=6)
-[01:47:36 +106s]   Gemini: {"is_target_item": true, "is_broken": false, "is_liquid": true, "detected_make": "Hyundai", "detected_model": "i20", "detected_year": 2016, "detected_mileage_km": 148000, "detected_engine": "1.2i 62 kW", "condition_note": "Хорошее состояние, полная сервисная история в официальном сервисе, два комплекта колес, богатая комплектация (подогрев руля и сидений).", "estimated_market_used_czk": 152000, "deal_score": 6, "summary_ru": "Ликвидный городской хэтчбек 2016 года с прозрачной историей и редким для этого класса комфортом (подогрев руля); цена ниже рынка.", "check_and_bargain": "Проверить корректность сервисной книги и работу подогревов; торг до 120 000 Kč обосновать пробегом и импортным происхождением."}
-[01:47:36 +106s]   — не проходит критерии: score=6<7, price_ratio=0.85>0.75
-[01:47:36 +106s]   → открываю лот: Škoda Fabia, 1.0 tsi 70 kw / combi (193900 Kč)
-[01:47:39 +109s]   модель gemini-3-flash-preview: HTTP 429 (суточный лимит)
-[01:47:54 +124s]   ответила модель: gemini-flash-latest (deal_score=6)
-[01:47:54 +124s]   Gemini: {"is_target_item": true, "is_broken": false, "is_liquid": true, "detected_make": "Škoda", "detected_model": "Fabia Combi", "detected_year": 2021, "detected_mileage_km": 113000, "detected_engine": "1.0 TSI 70 kW", "condition_note": "Хорошее состояние, чешское происхождение, без ДТП, кузов универсал.", "estimated_market_used_czk": 235000, "deal_score": 6, "summary_ru": "Škoda Fabia Combi 2021 года с мотором 1.0 TSI и родным чешским происхождением по адекватной цене ниже рынка; модель крайне ликвидна в Чехии.", "check_and_bargain": "Проверить толщину ЛКП, историю ТО, сцепление и турбину; с учётом перекупского формата торговаться до 180 000–185 000 Kč."}
-[01:47:54 +124s]   — не проходит критерии: score=6<7, price_ratio=0.83>0.75
-[01:47:54 +124s]   → открываю лот: Hyundai i20, TOP NÁJEZD - 126 TIS, PLATNÁ STK 27,.bez koroze (57000 Kč)
-[01:47:58 +128s]   ответила модель: gemini-3.5-flash-lite (deal_score=8)
-[01:47:58 +128s]   Gemini: {"is_target_item": true, "is_broken": false, "is_liquid": true, "detected_make": "Hyundai", "detected_model": "i20", "detected_year": 2010, "detected_mileage_km": 126000, "detected_engine": "1.4 57 kW (G4LA)", "condition_note": "Хорошее состояние, без коррозии, новые тормоза и масло, свежая STK до 11/2027.", "estimated_market_used_czk": 85000, "deal_score": 8, "summary_ru": "Hyundai i20 2010 года с пробегом 126 тыс. км в отличном состоянии и с новой STK продается всего за 57 000 Kč. Отличный вариант для быстрой перепродажи с хорошей маржей.", "check_and_bargain": "Проверить подвеску и работу двигателя, торг минимальный из-за и так низкой цены."}
-[01:47:58 +128s]   ✅ ВЫГОДНАЯ НАХОДКА — отправляю в Telegram
-[01:48:00 +130s]   × Peugeot 208 – Automatická převodovka, 200000 km: отдельная деталь в заголовке: «převodovka»
-[01:48:00 +130s]   × Originál alu kola Kia Stonic R17 – 4x100 zimní: отдельная деталь в заголовке: «alu kola»
-[01:48:00 +130s] Категория Bazoš [стр.2]: https://auto.bazos.cz/?hledat=Hyundai+i20&start=40
-[01:48:02 +132s]   карточек: 40, подходит по цене: 23, новых: 0
-[01:48:02 +132s] Категория Bazoš [стр.1]: https://auto.bazos.cz/?hledat=Hyundai+Tucson
-[01:48:05 +135s]   карточек: 40, подходит по цене: 16, новых: 10
-[01:48:05 +135s]   → открываю лот: Hyundai Tucson 1.7CRDi 85kW TRIKOLOR PLUS ČR (199900 Kč)
-[01:48:13 +143s]   ответила модель: gemini-3.5-flash-lite (deal_score=6)
-[01:48:13 +143s]   Gemini: {"is_target_item": true, "is_broken": false, "is_liquid": true, "detected_make": "Hyundai", "detected_model": "Tucson", "detected_year": 2015, "detected_mileage_km": 203321, "detected_engine": "1.7 CRDI 85kW", "condition_note": "Автомобиль из Чехии после обслуживания, с комплектом резины и действующим STK до 11/2027. Пробег выше среднего для этого года, но состояние по описанию хорошее.", "estimated_market_used_czk": 220000, "deal_score": 6, "summary_ru": "Hyundai Tucson 2015 года с пробегом 203 тыс. км предлагается за 199 900 Kč. Цена немного ниже рынка, но пробег выше среднего, что снижает потенциал быстрой маржинальной перепродажи.", "check_and_bargain": "Проверить состояние турбины, сажевого фильтра (DPF) и форсунок, просить скидку 10-15 тысяч крон из-за пробега."}
-[01:48:13 +143s]   — не проходит критерии: score=6<7, price_ratio=0.91>0.75
-[01:48:13 +143s]   → открываю лот: Prodám Hyundai 2.0Cdi (28000 Kč)
-[01:48:16 +146s]   модель gemini-3.5-flash-lite: HTTP 503
-[01:48:20 +150s]   модель gemini-flash-latest: HTTP 429 (суточный лимит)
-[01:48:24 +154s]   модель gemini-3.1-flash-lite: HTTP 429 (суточный лимит)
-[01:48:28 +158s]   модель gemini-3.1-flash-lite-preview: HTTP 429 (суточный лимит)
-[01:48:28 +158s]   ⛔ 3 × HTTP 429 подряд — общий cooldown 30 с
-[01:48:28 +158s]   ✗ Gemini не дал ответ, лот будет проверен позже
-[01:48:28 +158s]   × 4x al kola 5x114.3 + pneu zimní 225/60 R17: запчасти/аренда: «zimní sada»
-[01:48:28 +158s]   → открываю лот: HYUNDAI TUCSON 2,0 CRDI,4X4,136KW,ROK 2017,NAJ 222TKM,AUTOMA (109000 Kč)
-[01:48:32 +161s]   ⏸ Gemini на общем cooldown (ещё 26 с)
-[01:48:32 +161s]   ✗ Gemini не дал ответ, лот будет проверен позже
-[01:48:32 +161s]   × prodám nová al kola 16 5x114,3 na HYUNDAI: отдельная деталь в заголовке: «al kola»
-[01:48:32 +161s]   × prodám nová al kola 17 5x114,3 na HYUNDAI: отдельная деталь в заголовке: «al kola»
-[01:48:32 +161s]   × prodám nová al kola 18 19 5x114,3 na HYUNDAI: отдельная деталь в заголовке: «al kola»
-[01:48:32 +161s]   × prodám nová al kola 17 5x114,3 na HYUNDAI: отдельная деталь в заголовке: «al kola»
-[01:48:32 +161s]   × 4x al kola 5x114.3 17 + pneu zimní 225/60 R17: запчасти/аренда: «zimní sada»
-[01:48:32 +161s]   × prodám nová al kola 18 5x114,3 na HYUNDAI: отдельная деталь в заголовке: «al kola»
-[01:48:32 +161s] Категория Bazoš [стр.2]: https://auto.bazos.cz/?hledat=Hyundai+Tucson&start=40
-[01:48:35 +165s]   карточек: 40, подходит по цене: 16, новых: 2
-[01:48:35 +165s] Категория Bazoš [стр.1]: https://auto.bazos.cz/?hledat=Hyundai+i40
-[01:48:37 +167s]   карточек: 40, подходит по цене: 21, новых: 17
-[01:48:37 +167s]   → открываю лот: Hyundai i40 KOMBI, 2017, PLNÁ VÝBAVA, NOVÁ STK (150000 Kč)
-[01:48:39 +169s]   ⏸ Gemini на общем cooldown (ещё 18 с)
-[01:48:39 +169s]   ✗ Gemini не дал ответ, лот будет проверен позже
-[01:48:39 +169s]   → открываю лот: Hyundai i40 kombi 1,7 CRDi - nová STK (90000 Kč)
-[01:48:42 +172s]   ⏸ Gemini на общем cooldown (ещё 16 с)
-[01:48:42 +172s]   ✗ Gemini не дал ответ, лот будет проверен позже
-[01:48:42 +172s]   → открываю лот: Hyundai i40 1.7 CRDi kombi – 100 kW (167000 Kč)
-[01:48:44 +174s]   ⏸ Gemini на общем cooldown (ещё 14 с)
-[01:48:44 +174s]   ✗ Gemini не дал ответ, лот будет проверен позже
-[01:48:44 +174s]   × prodám nová al kola 18 5x114,3 na HYUNDAI: отдельная деталь в заголовке: «al kola»
-[01:48:44 +174s]   × prodám nová al kola 17 5x114,3 na HYUNDAI: отдельная деталь в заголовке: «al kola»
-[01:48:44 +174s]   → открываю лот: Hyundai I40  1,7 CRDI  Automat RV 2017 (195000 Kč)
-[01:48:47 +177s]   ⏸ Gemini на общем cooldown (ещё 11 с)
-[01:48:47 +177s]   ✗ Gemini не дал ответ, лот будет проверен позже
-[01:48:47 +177s]   × ALU KOLA HYUNDAI 5X114.3 R19 TUCSON: отдельная деталь в заголовке: «ALU KOLA»
-[01:48:47 +177s]   → открываю лот: Prodám-Sadu zimních kol Hyundai/KIA 5x114,3mm,ET43,5 (10999 Kč)
-[01:48:50 +179s]   ⏸ Gemini на общем cooldown (ещё 8 с)
-[01:48:50 +179s]   ✗ Gemini не дал ответ, лот будет проверен позже
-[01:48:50 +179s]   × 17" Elektrony MAZDA 5x114,3 s letnymi pneu 215/50 : отдельная деталь в заголовке: «pneu»
-[01:48:50 +179s]   × ALU kola 5x114,3 R17 (P662 , P663): отдельная деталь в заголовке: «ALU kola»
-[01:48:50 +179s]   → открываю лот: Hyundai i40, 1.7CRDi, 100kw (135000 Kč)
-[01:48:52 +181s]   ⏸ Gemini на общем cooldown (ещё 6 с)
-[01:48:52 +181s]   ✗ Gemini не дал ответ, лот будет проверен позже
-[01:48:52 +181s]   → открываю лот: Hyundai i40 1.7CRDi D4FD Hlava (15000 Kč)
-[01:48:54 +184s]   ⏸ Gemini на общем cooldown (ещё 3 с)
-[01:48:54 +184s]   ✗ Gemini не дал ответ, лот будет проверен позже
-[01:48:54 +184s]   → открываю лот: Hyundai i40 1,7 CRDi TAŽNÉ ZAŘÍZENÍ (65900 Kč)
-[01:48:57 +187s]   ⏸ Gemini на общем cooldown (ещё 1 с)
-[01:48:57 +187s]   ✗ Gemini не дал ответ, лот будет проверен позже
-[01:48:57 +187s]   → открываю лот: Hyundai i40 CW 1.7 CRDi Family A/T (194155 Kč)
-[01:49:01 +191s]   ответила модель: gemini-3.5-flash-lite (deal_score=5)
-[01:49:01 +191s]   Gemini: {"is_target_item": true, "is_broken": false, "is_liquid": true, "detected_make": "Hyundai", "detected_model": "i40 CW", "detected_year": 2014, "detected_mileage_km": 187916, "detected_engine": "1.7 CRDi", "condition_note": "Хорошая комплектация Family с автоматом, пробег для 2014 года адекватный, машина находится на Словакии.", "estimated_market_used_czk": 185000, "deal_score": 5, "summary_ru": "Hyundai i40 CW 2014 года с дизелем 1.7 CRDi и пробегом 188 тыс. км предлагается по цене чуть выше рынка с учетом доставки из Словакии. Маржа будет минимальной.", "check_and_bargain": "Проверить работу АКПП, состояние сажевого фильтра и подвески, просить скидку на перегон и чешский техосмотр."}
-[01:49:01 +191s]   — не проходит критерии: score=5<7, price_ratio=1.05>0.75, saving=-9155<15000
-[01:49:01 +191s]   → открываю лот: 5x114,3 R18 originál alu sada Hyundai ix35 - TOP STAV (10000 Kč)
-[01:49:07 +197s]   ответила модель: gemini-3.5-flash-lite (deal_score=1)
-[01:49:07 +197s]   Gemini: {"is_target_item": false, "is_broken": false, "is_liquid": false, "detected_make": "Hyundai", "detected_model": "ix35", "detected_year": 2010, "detected_mileage_km": 0, "detected_engine": "", "condition_note": "Продается комплект оригинальных легкосплавных дисков R18 от Hyundai ix35 в отличном состоянии (без царапин и окисления, хранились на чердаке).", "estimated_market_used_czk": 0, "deal_score": 1, "summary_ru": "В объявлении продаются только колесные диски R18 для Hyundai ix35, а не автомобиль. Позиция не является целевым транспортным средством для перепродажи машин.", "check_and_bargain": "Проверить геометрию дисков и отсутствие скрытых трещин, торг уместен на стоимость бензина при самовывозе."}
-[01:49:07 +197s]   — не проходит критерии: not_target_item, not_liquid, score=1<7, no_market
-[01:49:07 +197s]   → открываю лот: Hyundai i40 1.7crdi (140000 Kč)
-[01:49:15 +205s]   ответила модель: gemini-3.5-flash-lite (deal_score=6)
-[01:49:15 +205s]   Gemini: {"is_target_item": true, "is_broken": false, "is_liquid": true, "detected_make": "Hyundai", "detected_model": "i40", "detected_year": 2012, "detected_mileage_km": 166000, "detected_engine": "1.7 CRDI", "condition_note": "Хорошая комплектация, обслужен мотор (масло, EGR, заслонки, ДМРВ), есть косметические дефекты по кузову.", "estimated_market_used_czk": 165000, "deal_score": 6, "summary_ru": "Hyundai i40 2012 года с пробегом 166 000 км и богатой комплектацией. Цена ниже рынка, учитывая проведенный мелкий сервис и косметические дефекты.", "check_and_bargain": "Проверить работу турбины, форсунок и состояние сажевого фильтра, сбивать цену за косметику по кузову до 130 000 Kč."}
-[01:49:15 +205s]   — не проходит критерии: score=6<7, price_ratio=0.85>0.75
-[01:49:15 +205s]   × Hyundai i40, 1.6 16v, 1majitel, splátky: запчасти/аренда: «sada kol»
-[01:49:15 +205s] Категория Bazoš [стр.2]: https://auto.bazos.cz/?hledat=Hyundai+i40&start=40
-[01:49:18 +208s]   карточек: 40, подходит по цене: 21, новых: 8
-[01:49:18 +208s] Категория Bazoš [стр.1]: https://auto.bazos.cz/?hledat=Kia+Ceed
-[01:49:20 +210s]   карточек: 40, подходит по цене: 10, новых: 0
-[01:49:20 +210s] Категория Bazoš [стр.2]: https://auto.bazos.cz/?hledat=Kia+Ceed&start=40
-[01:49:22 +212s]   карточек: 40, подходит по цене: 10, новых: 0
-[01:49:22 +212s] Категория Bazoš [стр.1]: https://auto.bazos.cz/?hledat=Kia+Rio
-[01:49:25 +215s]   карточек: 40, подходит по цене: 21, новых: 15
-[01:49:25 +215s]   → открываю лот: Kia Rio 1.2 benzin+LPG-Klima,SERVISKA,Po Servisu (134999 Kč)
-[01:49:31 +221s]   ответила модель: gemini-3.5-flash-lite (deal_score=6)
-[01:49:31 +221s]   Gemini: {"is_target_item": true, "is_broken": false, "is_liquid": true, "detected_make": "Kia", "detected_model": "Rio", "detected_year": 2015, "detected_mileage_km": 135000, "detected_engine": "1.2 benzín+LPG", "condition_note": "Отличное состояние, заводское LPG, без коррозии, после ТО, новая STK до 2028 года.", "estimated_market_used_czk": 140000, "deal_score": 6, "summary_ru": "Kia Rio 2015 года с пробегом 135 000 км и заводским LPG в отличном состоянии и свежей STK. Цена соответствует рынку, быстрая перепродажа за счет экономичного топлива.", "check_and_bargain": "Проверить работу газовой системы и документы на баллон, торг у капота на 5-10 тысяч крон."}
-[01:49:31 +221s]   — не проходит критерии: score=6<7, price_ratio=0.96>0.75, saving=5001<15000
-[01:49:31 +221s]   → открываю лот: Prodám Kia Rio 1.25 CVVT, 2020, nehavarovaná, prověřeno CEBI (149000 Kč)
-[01:49:36 +226s]   ответила модель: gemini-3.5-flash-lite (deal_score=6)
-[01:49:36 +226s]   Gemini: {"is_target_item": true, "is_broken": false, "is_liquid": true, "detected_make": "Kia", "detected_model": "Rio", "detected_year": 2020, "detected_mileage_km": 164000, "detected_engine": "1.25 CVVT 62 kW", "condition_note": "Nehavarovaná, prověřená Cebia, udržovaný stav, 2 majitelé.", "estimated_market_used_czk": 175000, "deal_score": 6, "summary_ru": "Kia Rio 2020 с пробегом 164 тыс. км в хорошем состоянии и с проверенной историей Cebia. Цена 149 000 Kč ниже рынка на 15%, что позволяет заработать при перепродаже.", "check_and_bargain": "Проверить ходовую и кузов толщиномером, запросить скидку на возможное ТО из-за пробега."}
-[01:49:36 +226s]   — не проходит критерии: score=6<7, price_ratio=0.85>0.75
-[01:49:36 +226s]   × Kia Rio 1,0 GDI: запчасти/аренда: «náhradní díly»
-[01:49:36 +226s]   × Kia Rio 2021, 1.2: запчасти/аренда: «náhradní díly»
-[01:49:36 +226s]   → открываю лот: Kia Rio 1,6 i 82kW KLIMA 1. MAJITEL 37.209 KM (69900 Kč)
-[01:49:43 +233s]   ответила модель: gemini-3.5-flash-lite (deal_score=8)
-[01:49:43 +233s]   Gemini: {"is_target_item": true, "is_broken": false, "is_liquid": true, "detected_make": "Kia", "detected_model": "Rio", "detected_year": 2007, "detected_mileage_km": 37209, "detected_engine": "1.6 i 82kW", "condition_note": "Отличное состояние, один владелец, подтвержденный минимальный пробег 37 тыс. км, без ДТП.", "estimated_market_used_czk": 110000, "deal_score": 8, "summary_ru": "Kia Rio 2007 года с редким для этого возраста микропробегом 37 тыс. км и бодрым мотором 1.6 л. Цена 69 900 Kč значительно ниже рынка для такого состояния, что дает отличную маржу при перепродаже.", "check_and_bargain": "Проверить состояние кузова на предмет скрытой коррозии из-за долгого стояния, посмотреть подвеску и тормоза. Торг минимальный или символический, цена и так вкусная."}
-[01:49:43 +233s]   ✅ ВЫГОДНАЯ НАХОДКА — отправляю в Telegram
-[01:49:45 +235s]   → открываю лот: Kia Rio, 1,25 CVVT Comfort (89900 Kč)
-[01:49:51 +241s]   ответила модель: gemini-3.5-flash-lite (deal_score=6)
-[01:49:51 +241s]   Gemini: {"is_target_item": true, "is_broken": false, "is_liquid": true, "detected_make": "Kia", "detected_model": "Rio", "detected_year": 2015, "detected_mileage_km": 204450, "detected_engine": "1.25 CVVT 61 kW", "condition_note": "Автомобиль на ходу, пробег выше среднего для этого года (204 тыс. км), но комплектация неплохая (подогрев сидений, руля). Цена продавца ниже медианы рынка.", "estimated_market_used_czk": 115000, "deal_score": 6, "summary_ru": "Kia Rio 2015 года с пробегом 204 тыс. км продается за 89 900 Kč при рыночной стоимости около 115 000 Kč. Хороший вариант для быстрой перепродажи в бюджетном сегменте.", "check_and_bargain": "Проверить подвеску, работу двигателя и состояние кузова на предмет коррозии, торговаться на замену расходников до 80 000 Kč."}
-[01:49:51 +241s]   — не проходит критерии: score=6<7, price_ratio=0.78>0.75
-[01:49:52 +242s]   → открываю лот: KIA RIO 1.25 CVVT | ROK 2018 | BENZÍN | MANUÁL (140000 Kč)
-[01:49:57 +247s]   ответила модель: gemini-3.5-flash-lite (deal_score=6)
-[01:49:57 +247s]   Gemini: {"is_target_item": true, "is_broken": false, "is_liquid": true, "detected_make": "Kia", "detected_model": "Rio", "detected_year": 2018, "detected_mileage_km": 163000, "detected_engine": "1.25 CVVT бензин", "condition_note": "Авто на ходу, регулярный сервис у официального дилера, новые тормоза и масло, свежий STK до 07/2028.", "estimated_market_used_czk": 155000, "deal_score": 6, "summary_ru": "Kia Rio 2018 года с пробегом 163 000 км в хорошем состоянии и с прозрачной историей обслуживания. Цена 140 000 крон дает небольшую маржу для быстрой перепродажи.", "check_and_bargain": "Проверить состояние подвески и ЛКП, просить скидку на мелкие следы эксплуатации до 130 000 крон."}
-[01:49:57 +247s]   — не проходит критерии: score=6<7, price_ratio=0.90>0.75
-[01:49:57 +247s]   → открываю лот: Kia Rio,1.25 CVVT 63kW, ČR, Serv. (149000 Kč)
-[01:50:03 +252s]   ответила модель: gemini-3.5-flash-lite (deal_score=6)
-[01:50:03 +252s]   Gemini: {"is_target_item": true, "is_broken": false, "is_liquid": true, "detected_make": "Kia", "detected_model": "Rio", "detected_year": 2013, "detected_mileage_km": 41975, "detected_engine": "1.25 CVVT 63kW", "condition_note": "Ojeté, stav odpovídá nízkému nájezdu 41975 km, český původ, CEBIA, dobrá výbava. Interiér i exteriér by měly být ve velmi zachovalém stavu.", "estimated_market_used_czk": 165000, "deal_score": 6, "summary_ru": "Kia Rio 2013 с родным чешским происхождением и экстремально малым пробегом 42 тыс. км выставлена за 149 000 Kč. Ликвидный городской хэтчбек с потенциалом быстрой перепродажи.", "check_and_bargain": "Проверить историю CEBIA, состояние тормозов и резины из-за редкой езды; торг на минимальное ТО до 5 000 Kč."}
-[01:50:03 +252s]   — не проходит критерии: score=6<7, price_ratio=0.90>0.75
-[01:50:03 +252s]   → открываю лот: Prodám vymnenim kia Rio 1.4 benzin   71kw  benzin rv 2007 (14500 Kč)
-[01:50:09 +259s]   ответила модель: gemini-3.5-flash-lite (deal_score=9)
-[01:50:09 +259s]   Gemini: {"is_target_item": true, "is_broken": false, "is_liquid": true, "detected_make": "Kia", "detected_model": "Rio", "detected_year": 2007, "detected_mileage_km": 124000, "detected_engine": "1.4 benzin 71kw", "condition_note": "Авто после крупного обслуживания (свечи, масло, батарея, тормоза, кондиционер, радиатор, генератор), новая STK, зимняя резина, без инвестиций.", "estimated_market_used_czk": 35000, "deal_score": 9, "summary_ru": "Kia Rio 2007 года с пробегом 124 тыс. км продается всего за 14 500 Kč при рыночной стоимости около 35 000 Kč. Отличное состояние после большого обслуживания и с новой STK дает отличную маржу для перепродажи.", "check_and_bargain": "Проверить работу кондиционера и состояние подвески, торг здесь минимален из-за изначально бросовой цены."}
-[01:50:09 +259s]   ✅ ВЫГОДНАЯ НАХОДКА — отправляю в Telegram
-[01:50:12 +262s]   → открываю лот: Kia Rio 1.25i CVVT - Serviska (99000 Kč)
-[01:50:15 +265s]   модель gemini-3.5-flash-lite: HTTP 503
-[01:50:15 +265s]   ✗ ни одна модель не ответила
-[01:50:15 +265s]   ✗ Gemini не дал ответ, лот будет проверен позже
-[01:50:15 +265s]   → открываю лот: Kia Rio 1.25i 62 kW klimatizace 65tkm 2011 nové ČR serviska (124900 Kč)
-[01:50:17 +267s]   ✗ ни одна модель не ответила
-[01:50:17 +267s]   ✗ Gemini не дал ответ, лот будет проверен позже
-[01:50:17 +267s]   → открываю лот: Prodam Kia Rio 1.4 benzin (14999 Kč)
-[01:50:19 +269s]   ✗ ни одна модель не ответила
-[01:50:19 +269s]   ✗ Gemini не дал ответ, лот будет проверен позже
-[01:50:19 +269s]   × 17" Originál Kia Stonic 4x100 NOVÁ ZIMNÍ SADA: запчасти/аренда: «zimní sada»
-[01:50:19 +269s]   → открываю лот: Kia Rio,1.25 CVVT 62kW, ČR, Klima, ALU (119000 Kč)
-[01:50:22 +271s]   ✗ ни одна модель не ответила
-[01:50:22 +271s]   ✗ Gemini не дал ответ, лот будет проверен позже
-[01:50:22 +271s]   → открываю лот: Kia Rio 1,4i 80 kW ČR 6x rychlost, 81 tisíc km (144900 Kč)
-[01:50:24 +274s]   ✗ ни одна модель не ответила
-[01:50:24 +274s]   ✗ Gemini не дал ответ, лот будет проверен позже
-[01:50:24 +274s] ⏱ время прогона исчерпано (bazos) — Bazoš завершён
-[01:50:26 +276s]   Sbazar [phrase=Suzuki Swift]: 4 лотов, новых: 3
-[01:50:26 +276s]   → открываю лот: Suzuki Swift, 1.2i (69 kW), 4x4, klima (142900 Kč)
-[01:50:31 +281s]   ✗ ни одна модель не ответила
-[01:50:31 +281s]   ✗ Gemini не дал ответ, лот будет проверен позже
-[01:50:31 +281s]   → открываю лот: Suzuki Swift, 1.6 100KW SPORT KEYLES GO (189900 Kč)
-[01:50:34 +284s]   ✗ ни одна модель не ответила
-[01:50:34 +284s]   ✗ Gemini не дал ответ, лот будет проверен позже
-[01:50:34 +284s]   → открываю лот: Také na splátky Suzuki Swift 4X4 1.2 69kW (179000 Kč)
-[01:50:37 +287s]   ответила модель: gemini-3.5-flash-lite (deal_score=4)
-[01:50:37 +287s]   Gemini: {"is_target_item": true, "is_broken": false, "is_liquid": true, "detected_make": "Suzuki", "detected_model": "Swift", "detected_year": 0, "detected_mileage_km": 0, "detected_engine": "1.2 69kW 4X4", "condition_note": "В тексте объявления содержатся только технические ошибки загрузки сайта, реальное состояние автомобиля по тексту неизвестно, но предлагается полноприводная версия.", "estimated_market_used_czk": 150000, "deal_score": 4, "summary_ru": "Suzuki Swift 1.2 4X4 с неизвестным годом и пробегом из-за ошибки в тексте объявления. Цена 179 000 Kč немного выше рыночной медианы.", "check_and_bargain": "Проверить работу системы полного привода, состояние кузова на предмет коррозии и реальный пробег, требовать скидку до 140-150 тыс. Kč."}
-[01:50:37 +287s]   — не проходит критерии: score=4<7, price_ratio=1.19>0.75, saving=-29000<15000
-[01:50:38 +288s]   Sbazar [phrase=Suzuki SX4]: 2 лотов, новых: 2
-[01:50:38 +288s]   × prodám nová al kola 17 5x114,3 na SUZUKI: отдельная деталь в заголовке: «al kola»
-[01:50:38 +288s]   → открываю лот: Suzuki SX4 (135000 Kč)
-[01:50:44 +294s]   ответила модель: gemini-3.5-flash-lite (deal_score=1)
-[01:50:44 +294s]   Gemini: {"is_target_item": false, "is_broken": false, "is_liquid": false, "detected_make": "Suzuki", "detected_model": "SX4", "detected_year": 0, "detected_mileage_km": 0, "detected_engine": "", "condition_note": "В тексте объявления содержится ошибка загрузки страницы (ошибка антибота Seznam CMP), реальное описание и характеристики автомобиля отсутствуют.", "estimated_market_used_czk": 130000, "deal_score": 1, "summary_ru": "Suzuki SX4 с нечитаемым из-за ошибки скрапинга объявлением. Из-за отсутствия данных о годе, пробеге и состоянии покупка невозможна.", "check_and_bargain": "Требуется заново открыть объявление и проверить реальное состояние кузова, мотора и наличие документов."}
-[01:50:44 +294s]   — не проходит критерии: not_target_item, not_liquid, score=1<7, price_ratio=1.04>0.75, saving=-5000<15000
-[01:50:45 +295s]   Sbazar [phrase=Subaru]: 2 лотов, новых: 2
-[01:50:45 +295s]   → открываю лот: Subaru Forester, 2.0 110 kW 4x4 SLEVA (119000 Kč)
-[01:50:51 +301s]   ответила модель: gemini-3.5-flash-lite (deal_score=4)
-[01:50:51 +301s]   Gemini: {"is_target_item": true, "is_broken": false, "is_liquid": true, "detected_make": "Subaru", "detected_model": "Forester", "detected_year": 0, "detected_mileage_km": 0, "detected_engine": "2.0 110 kW", "condition_note": "В тексте объявления содержатся только системные ошибки блокировки VPN/браузера (Seznam CMP), реальное описание и пробег не загрузились.", "estimated_market_used_czk": 139000, "deal_score": 4, "summary_ru": "Subaru Forester 2.0 110 kW за 119 000 Kč. Из-за ошибки загрузки страницы точный год и пробег неизвестны, поэтому покупка связана с повышенными рисками.", "check_and_bargain": "Проверить состояние кузова на ржавчину, работу полного привода и двигателя, запросить точный пробег и год у продавца."}
-[01:50:51 +301s]   — не проходит критерии: score=4<7, price_ratio=0.86>0.75
-[01:50:51 +301s]   → открываю лот: Subaru Justy AWD 1.3i,69kw.R.V.5/2005.Km 101 000. (59000 Kč)
-[01:50:55 +305s]   ответила модель: gemini-3.5-flash-lite (deal_score=6)
-[01:50:55 +305s]   Gemini: {"is_target_item": true, "is_broken": false, "is_liquid": true, "detected_make": "Subaru", "detected_model": "Justy", "detected_year": 2005, "detected_mileage_km": 101000, "detected_engine": "1.3i 69kW", "condition_note": "Автомобиль 2005 года с небольшим для своего возраста пробегом 101 тыс. км, полный привод (AWD), мотор 1.3i (69 кВт, по сути Suzuki Ignis). В тексте объявления содержится стандартная заглушка капчи/ошибки Seznam (CMP), но основные данные указаны в названии.", "estimated_market_used_czk": 75000, "deal_score": 6, "summary_ru": "Subaru Justy 1.3i AWD 2005 года с пробегом 101 тыс. км предлагается за 59 000 Kč. Цена ниже рынка на 15-20%, полный привод делает авто ликвидным зимой.", "check_and_bargain": "Проверить состояние рамы и арок на коррозию, работу полного привода и сцепления, торг до 5000 Kč."}
-[01:50:55 +305s]   — не проходит критерии: score=6<7, price_ratio=0.79>0.75
-[01:50:56 +306s]   Sbazar [phrase=Subaru Forester]: 5 лотов, новых: 4
-[01:50:56 +306s]   → открываю лот: Subaru Forester (110000 Kč)
-[01:51:01 +311s]   ответила модель: gemini-3.5-flash-lite (deal_score=1)
-[01:51:01 +311s]   Gemini: {"is_target_item": false, "is_broken": true, "is_liquid": false, "detected_make": "Subaru", "detected_model": "Forester", "detected_year": 0, "detected_mileage_km": 0, "detected_engine": "neznámý", "condition_note": "В тексте объявления содержится ошибка загрузки страницы (ошибка CMP Seznam, VPN/блокировщики), характеристики и состояние автомобиля неизвестны.", "estimated_market_used_czk": 110000, "deal_score": 1, "summary_ru": "⚠️ Возможен скам или техническая ошибка: текст объявления заблокирован системным сообщением антибот-системы Seznam, данные автомобиля отсутствуют.", "check_and_bargain": "Объявление нечитаемо, требуется открыть оригинал на Sbazar и проверить машину лично."}
-[01:51:01 +311s]   — не проходит критерии: not_target_item, is_broken=true, not_liquid, score=1<7, price_ratio=1.00>0.75, saving=0<15000
-[01:51:01 +311s]   → открываю лот: Subaru Forester (64000 Kč)
-[01:51:07 +317s]   ответила модель: gemini-3.5-flash-lite (deal_score=1)
-[01:51:07 +317s]   Gemini: {"is_target_item": false, "is_broken": true, "is_liquid": false, "detected_make": "Subaru", "detected_model": "Forester", "detected_year": 0, "detected_mileage_km": 0, "detected_engine": "", "condition_note": "В тексте объявления содержится только системная ошибка загрузки страницы (ошибка скрипта CMP Seznam / VPN / блокировщик рекламы), реальное состояние и характеристики автомобиля неизвестны.", "estimated_market_used_czk": 0, "deal_score": 1, "summary_ru": "⚠️ Возможен скам или техническая ошибка: текст объявления поврежден из-за проблем с загрузкой страницы на Sbazar, данные автомобиля отсутствуют.", "check_and_bargain": "Невозможно оценить автомобиль из-за сбоя в тексте объявления, требуется открыть исходную ссылку."}
-[01:51:07 +317s]   — не проходит критерии: not_target_item, is_broken=true, not_liquid, score=1<7, no_market
-[01:51:07 +317s]   → открываю лот: Subaru Forester (199000 Kč)
-[01:51:12 +321s]   ответила модель: gemini-3.5-flash-lite (deal_score=1)
-[01:51:12 +321s]   Gemini: {"is_target_item": false, "is_broken": true, "is_liquid": false, "detected_make": "Subaru", "detected_model": "Forester", "detected_year": 0, "detected_mileage_km": 0, "detected_engine": "", "condition_note": "В тексте объявления содержатся только технические ошибки загрузки страницы (ошибка скрипта Seznam CMP), данных об автомобиле, годе выпуска, пробеге и состоянии нет.", "estimated_market_used_czk": 150000, "deal_score": 1, "summary_ru": "Объявление повреждено системной ошибкой парсинга, реальные данные об автомобиле отсутствуют.", "check_and_bargain": "Невозможно оценить из-за ошибки в тексте объявления."}
-[01:51:12 +321s]   — не проходит критерии: not_target_item, is_broken=true, not_liquid, score=1<7, price_ratio=1.33>0.75, saving=-49000<15000
-[01:51:12 +321s]   → открываю лот: Subaru Forester (80000 Kč)
-[01:51:17 +327s]   ответила модель: gemini-3.5-flash-lite (deal_score=4)
-[01:51:17 +327s]   Gemini: {"is_target_item": true, "is_broken": false, "is_liquid": true, "detected_make": "Subaru", "detected_model": "Forester", "detected_year": 0, "detected_mileage_km": 0, "detected_engine": "neznámý", "condition_note": "V textu inzerátu je pouze chybová hláška o blokování skriptů (Cloudflare/Seznam CMP), chybí reálný popis stavu, rok i nájezd.", "estimated_market_used_czk": 120000, "deal_score": 4, "summary_ru": "Subaru Forester s neznámým stavem, rokem výroby i nájezdem kvůli chybě v popisu inzerátu. Při ceně 80 000 Kč je nutné ověřit stav motoru, koroze a platnost STK přímo u prodejce.", "check_and_bargain": "Nutno ověřit funkčnost motoru, přítomnost koroze podvozku a platnost STK; zkusit slevit 10-15 tisíc Kč dle stavu."}
-[01:51:17 +327s]   — не проходит критерии: score=4<7
-[01:51:18 +328s]   Sbazar [phrase=Subaru Impreza]: 6 лотов, новых: 6
-[01:51:19 +328s]   → открываю лот: Subaru Impreza (40000 Kč)
-[01:51:23 +333s]   ответила модель: gemini-3.5-flash-lite (deal_score=1)
-[01:51:23 +333s]   Gemini: {"is_target_item": false, "is_broken": true, "is_liquid": false, "detected_make": "Subaru", "detected_model": "Impreza", "detected_year": 0, "detected_mileage_km": 0, "detected_engine": "neznámý", "condition_note": "В тексте объявления содержатся только технические ошибки загрузки страницы (ошибки VPN, прокси, скриптов Seznam.cz), данные об автомобиле отсутствуют.", "estimated_market_used_czk": 120000, "deal_score": 1, "summary_ru": "⚠️ Ошибка парсинга: в тексте объявления нет данных об автомобиле, только технический сбой страницы.", "check_and_bargain": "Объявление не содержит информации, осмотр невозможен."}
-[01:51:23 +333s]   — не проходит критерии: not_target_item, is_broken=true, not_liquid, score=1<7
-[01:51:23 +333s]   → открываю лот: Karbonové výplně dveří tapecírunky Subaru Impreza (11999 Kč)
-[01:51:28 +338s]   ответила модель: gemini-3.5-flash-lite (deal_score=1)
-[01:51:28 +338s]   Gemini: {"is_target_item": false, "is_broken": false, "is_liquid": false, "detected_make": "Subaru", "detected_model": "Impreza", "detected_year": 0, "detected_mileage_km": 0, "detected_engine": "", "condition_note": "В объявлении продаются только карбоновые дверные карты (tapecirunky), а не автомобиль.", "estimated_market_used_czk": 0, "deal_score": 1, "summary_ru": "⚠️ Это не автомобиль, а запчасть — карбоновые дверные карты на Subaru Impreza. Предложение неинтересно для перепродажи машин в рамках бюджета.", "check_and_bargain": "Неприменимо, так как продаются запчасти."}
-[01:51:28 +338s]   — не проходит критерии: not_target_item, not_liquid, score=1<7, no_market
-[01:51:28 +338s]   × Subaru Impreza 1.5R 4x4: дубль по отпечатку
-[01:51:28 +338s]   → открываю лот: Motory Subaru Forester Outback Impreza (23400 Kč)
-[01:51:36 +346s]   ответила модель: gemini-3.5-flash-lite (deal_score=1)
-[01:51:36 +346s]   Gemini: {"is_target_item": false, "is_broken": true, "is_liquid": false, "detected_make": "Subaru", "detected_model": "Forester", "detected_year": 0, "detected_mileage_km": 0, "detected_engine": "", "condition_note": "В объявлении продаются только двигатели (Motory Subaru), а не целый автомобиль. Текст объявления заблокирован защитой сайта (ошибка загрузки скрипта сезнома).", "estimated_market_used_czk": 0, "deal_score": 1, "summary_ru": "⚠️ Это не автомобиль целиком, а объявление о продаже запчастей (двигателей) с техническим сбоем на странице. Покупка целикового авто в рамках бюджета по этому объявлению невозможна.", "check_and_bargain": "Объявление не относится к продаже автомобиля, покупка нецелесообразна."}
-[01:51:36 +346s]   — не проходит критерии: not_target_item, is_broken=true, not_liquid, score=1<7, no_market
-[01:51:36 +346s]   × Motory Subaru Forester Outback Impreza: дубль по отпечатку
-[01:51:37 +347s]   → открываю лот: Sedačky Subaru impreza (19000 Kč)
-[01:51:41 +351s]   ответила модель: gemini-3.5-flash-lite (deal_score=1)
-[01:51:41 +351s]   Gemini: {"is_target_item": false, "is_broken": false, "is_liquid": false, "detected_make": "Subaru", "detected_model": "Impreza", "detected_year": 0, "detected_mileage_km": 0, "detected_engine": "neznámý", "condition_note": "V inzerátu se prodávají pouze sedačky, nikoliv celé vozidlo.", "estimated_market_used_czk": 0, "deal_score": 1, "summary_ru": "В объявлении продаются только автомобильные сиденья от Subaru Impreza, а не машина целиком. Данный товар не представляет интереса для перепродажи автомобиля.", "check_and_bargain": "Товар не является автомобилем, покупка для перепродажи невозможна."}
-[01:51:41 +351s]   — не проходит критерии: not_target_item, not_liquid, score=1<7, no_market
-[01:51:42 +352s]   Sbazar [phrase=Mitsubishi]: 5 лотов, новых: 5
-[01:51:42 +352s]   → открываю лот: Mitsubishi Colt, 1.3i (70 kW), nová STK (88900 Kč)
-[01:51:46 +356s]   ответила модель: gemini-3.5-flash-lite (deal_score=4)
-[01:51:46 +356s]   Gemini: {"is_target_item": true, "is_broken": false, "is_liquid": true, "detected_make": "Mitsubishi", "detected_model": "Colt", "detected_year": 0, "detected_mileage_km": 0, "detected_engine": "1.3i (70 kW)", "condition_note": "В тексте объявления содержатся только технические ошибки загрузки сайта Seznam/CMP, реальное состояние кузова и пробег неизвестны, но указана новая STK.", "estimated_market_used_czk": 85000, "deal_score": 4, "summary_ru": "Mitsubishi Colt 1.3i с новой STK по цене 88 900 Kč. Из-за сбоя в описании отсутствуют данные о годе выпуска и пробеге, что не позволяет подтвердить выгодность сделки.", "check_and_bargain": "Проверить реальный пробег и год, состояние кузова на предмет ржавчины, торг на базовое ТО."}
-[01:51:46 +356s]   — не проходит критерии: score=4<7, price_ratio=1.05>0.75, saving=-3900<15000
-[01:51:46 +356s]   → открываю лот: Mitsubishi Outlander, 2.2 DI-D (130 kW), 4x4 (168900 Kč)
-[01:51:53 +363s]   ответила модель: gemini-3.5-flash-lite (deal_score=4)
-[01:51:53 +363s]   Gemini: {"is_target_item": true, "is_broken": false, "is_liquid": true, "detected_make": "Mitsubishi", "detected_model": "Outlander", "detected_year": 0, "detected_mileage_km": 0, "detected_engine": "2.2 DI-D (130 kW)", "condition_note": "В тексте объявления содержится только системная ошибка загрузки страницы (ошибка антибота Seznam CMP), реальное состояние, год и пробег не указаны.", "estimated_market_used_czk": 180000, "deal_score": 4, "summary_ru": "Mitsubishi Outlander с мотором 2.2 DI-D 4x4. Из-за технической ошибки на сайте отсутствуют данные о годе и пробеге, поэтому покупка вслепую несет высокие риски.", "check_and_bargain": "Требуется связаться с продавцом для уточнения года, пробега и реального состояния; проверить двигатель, топливную систему и полный привод."}
-[01:51:53 +363s]   — не проходит критерии: score=4<7, price_ratio=0.94>0.75, saving=11100<15000
-[01:51:53 +363s]   × Mitsubishi Outlander, 2.2D 4x4 7MÍST KAMERA SERVIS: дубль по отпечатку
-[01:51:53 +363s]   × ZIMNÍ SADA MITSUBISHI ASX 16" FALKEN 215/70 TPMS: запчасти/аренда: «zimní sada»
-[01:51:54 +364s]   → открываю лот: MITSUBISHI COLT 1.3 70KW BA,STK, PO SERVISE (34999 Kč)
-[01:51:58 +368s]   ответила модель: gemini-3.5-flash-lite (deal_score=2)
-[01:51:58 +368s]   Gemini: {"is_target_item": false, "is_broken": false, "is_liquid": false, "detected_make": "Mitsubishi", "detected_model": "Colt", "detected_year": 0, "detected_mileage_km": 0, "detected_engine": "1.3 70KW", "condition_note": "В тексте объявления содержится системная ошибка блокировки скрипта (ошибка загрузки cmp.seznam.cz), данные о реальном состоянии, годе и пробеге отсутствуют.", "estimated_market_used_czk": 45000, "deal_score": 2, "summary_ru": "⚠️ Возможен скам: В объявлении вместо описания машины техническая ошибка заглушки сайта. Проверить реальное наличие и состояние автомобиля невозможно.", "check_and_bargain": "Невозможно оценить из-за ошибки в тексте объявления; требуется связаться с продавцом и запросить корректные данные."}
-[01:51:58 +368s]   — не проходит критерии: not_target_item, not_liquid, score=2<7, price_ratio=0.78>0.75, saving=10001<15000
-[01:51:59 +369s]   Sbazar [phrase=Mitsubishi Lancer]: 1 лотов, новых: 1
-[01:52:00 +370s]   → открываю лот: Mitsubishi Lancer (50000 Kč)
-[01:52:05 +375s]   ответила модель: gemini-3.5-flash-lite (deal_score=1)
-[01:52:05 +375s]   Gemini: {"is_target_item": false, "is_broken": true, "is_liquid": false, "detected_make": "Mitsubishi", "detected_model": "Lancer", "detected_year": 0, "detected_mileage_km": 0, "detected_engine": "neznámý", "condition_note": "В тексте объявления содержится только системная ошибка загрузки страницы (проблема с cookies/VPN/скриптами Seznam CMP), технические характеристики и состояние автомобиля отсутствуют.", "estimated_market_used_czk": 80000, "deal_score": 1, "summary_ru": "⚠️ Возможен скам: В объявлении вместо описания автомобиля указана техническая ошибка загрузки сайта, реальное состояние, год и пробег проверить невозможно.", "check_and_bargain": "Невозможно оценить автомобиль из-за ошибки в объявлении, требуется связаться с продавцом и запросить корректную информацию."}
-[01:52:05 +375s]   — не проходит критерии: not_target_item, is_broken=true, not_liquid, score=1<7
-[01:52:07 +376s]   Sbazar [phrase=Mitsubishi Outlander]: 3 лотов, новых: 0
-[01:52:07 +377s]   Sbazar [phrase=Hyundai i30]: 5 лотов, новых: 0
-[01:52:08 +378s]   Sbazar [phrase=Hyundai i20]: 5 лотов, новых: 5
-[01:52:08 +378s]   → открываю лот: Hyundai i20, -55kW KLIMA,REZERVACE (129900 Kč)
-[01:52:13 +383s]   ответила модель: gemini-3.5-flash-lite (deal_score=5)
-[01:52:13 +383s]   Gemini: {"is_target_item": true, "is_broken": false, "is_liquid": true, "detected_make": "Hyundai", "detected_model": "i20", "detected_year": 0, "detected_mileage_km": 0, "detected_engine": "1.2 55kW", "condition_note": "В объявлении текст заблокирован защитой сайта, но указан мотор 55кВт и клима. Год и пробег в тексте не распознаны из-за ошибки парсера.", "estimated_market_used_czk": 135000, "deal_score": 5, "summary_ru": "Hyundai i20 55kW с кондиционером по цене чуть ниже рынка, но без точных данных по году и пробегу. Требуется уточнение состояния и комплектности документов.", "check_and_bargain": "Проверить реальный пробег, состояние кузова и наличие действующего STK, просить скидку 10-15 тысяч крон."}
-[01:52:13 +383s]   — не проходит критерии: score=5<7, price_ratio=0.96>0.75, saving=5100<15000
-[01:52:13 +383s]   → открываю лот: Hyundai i20, 62kW,KLIMA,1.MAJ REZERVACE (79900 Kč)
-[01:52:17 +387s]   ответила модель: gemini-3.5-flash-lite (deal_score=5)
-[01:52:17 +387s]   Gemini: {"is_target_item": true, "is_broken": false, "is_liquid": true, "detected_make": "Hyundai", "detected_model": "i20", "detected_year": 0, "detected_mileage_km": 0, "detected_engine": "62kW", "condition_note": "В тексте объявления содержится ошибка загрузки страницы (ошибка антибот-защиты Seznam CMP), реальное состояние, точный год и пробег по тексту не читаются. Указана пометка 1.MAJ и REZERVACE.", "estimated_market_used_czk": 110000, "deal_score": 5, "summary_ru": "Hyundai i20 с мотором 62kW продается за 79 900 Kč, но из-за ошибки в описании реальный год и пробег неизвестны. Цена выглядит привлекательно, если техническая часть в порядке.", "check_and_bargain": "Проверить реальный пробег и год по dokumentům (TP), состояние подвески и кузова, торг до 5-10 тысяч Kč."}
-[01:52:17 +387s]   — не проходит критерии: score=5<7
-[01:52:17 +387s]   → открываю лот: Hyundai i20 1.2, první majitel, 92 000 km (155000 Kč)
-[01:52:19 +389s]   × Hyundai i20 1.2, první majitel, 92 000 km: выше порога медианы (155000 Kč при медиане 155000 Kč, n=13)
-[01:52:19 +389s]   → открываю лот: HYUNDAI i20 1,2i 57kW Klima - rv.2012 jen 67800km (94990 Kč)
-[01:52:25 +395s]   ответила модель: gemini-3.5-flash-lite (deal_score=6)
-[01:52:25 +395s]   Gemini: {"is_target_item": true, "is_broken": false, "is_liquid": true, "detected_make": "Hyundai", "detected_model": "i20", "detected_year": 2012, "detected_mileage_km": 67800, "detected_engine": "1.2i 57kW", "condition_note": "Автомобиль 2012 года с маленьким для своего возраста пробегом 67800 км, указано наличие кондиционера. Описание на сайте содержит техническую ошибку загрузки (блокировка скрипта Seznam CMP), но ключевые параметры и цена видны в заголовке.", "estimated_market_used_czk": 115000, "deal_score": 6, "summary_ru": "Hyundai i20 2012 года с небольшим пробегом 67 800 км и надежным мотором 1.2i предлагается за 94 990 крон при рыночной стоимости около 115 000 крон. Небольшая скидка позволяет рассчитывать на быструю перепродажу в ликвидном сегменте недорогих городских хэтчбеков.", "check_and_bargain": "Проверить реальное состояние кузова и подвески, запросить историю STK, попробовать скинуть 5 000 крон на мелкие расходники."}
-[01:52:25 +395s]   — не проходит критерии: score=6<7, price_ratio=0.83>0.75
-[01:52:26 +396s]   → открываю лот: Hyundai i20 1.2, koupeno v ČR,1.majitel,po servisu (140000 Kč)
-[01:52:29 +398s]   × Hyundai i20 1.2, koupeno v ČR,1.majitel,po servisu: выше порога медианы (140000 Kč при медиане 155000 Kč, n=13)
-[01:52:29 +399s]   Sbazar [phrase=Hyundai Tucson]: 1 лотов, новых: 1
-[01:52:29 +399s]   → открываю лот: Hyundai Tucson (158000 Kč)
-[01:52:33 +403s]   ответила модель: gemini-3.5-flash-lite (deal_score=1)
-[01:52:33 +403s]   Gemini: {"is_target_item": false, "is_broken": true, "is_liquid": false, "detected_make": "Hyundai", "detected_model": "Tucson", "detected_year": 0, "detected_mileage_km": 0, "detected_engine": "Не указан", "condition_note": "Вместо описания автомобиля в тексте содержится техническая ошибка загрузки страницы (ошибка Cloudflare/Seznam CMP, блокировка VPN/расширений).", "estimated_market_used_czk": 150000, "deal_score": 1, "summary_ru": "⚠️ Ошибка парсинга объявления: в тексте отсутствует информация об автомобиле из-за блокировки скрипта. Покупка вслепую невозможна.", "check_and_bargain": "Проверить реальное наличие машины по ссылке, состояние кузова, мотора и документов при личной встрече."}
-[01:52:33 +403s]   — не проходит критерии: not_target_item, is_broken=true, not_liquid, score=1<7, price_ratio=1.05>0.75, saving=-8000<15000
-[01:52:34 +404s]   Sbazar [phrase=Hyundai i40]: 2 лотов, новых: 2
-[01:52:34 +404s]   × 16"NEJET ZIMNÍ OBUT KOLA 5x114.3 HYUNDAI i40+ČIDLA: отдельная деталь в заголовке: «KOLA»
-[01:52:34 +404s]   × 18"HEZKÁ ZIMNÍ OBUT KOLA 5x114.3 HYUNDAI-i40+ČIDLA: отдельная деталь в заголовке: «KOLA»
-[01:52:35 +405s]   Sbazar [phrase=Kia Ceed]: 7 лотов, новых: 0
-[01:52:36 +406s]   Sbazar [phrase=Kia Rio]: 4 лотов, новых: 4
-[01:52:36 +406s]   → открываю лот: Kia rio (45000 Kč)
-[01:52:40 +410s]   ответила модель: gemini-3.5-flash-lite (deal_score=1)
-[01:52:40 +410s]   Gemini: {"is_target_item": false, "is_broken": true, "is_liquid": false, "detected_make": "Kia", "detected_model": "Rio", "detected_year": 0, "detected_mileage_km": 0, "detected_engine": "neznámý", "condition_note": "В тексте объявления содержится ошибка загрузки страницы (ошибка блокировки скриптов/прокси со стороны Seznam/Sbazar), технические детали парсинга вместо описания автомобиля. Состояние и реальные характеристики неизвестны.", "estimated_market_used_czk": 33000, "deal_score": 1, "summary_ru": "⚠️ Возможен скам или техническая ошибка: вместо описания автомобиля в объявлении отображается текст блокировки или сбоя загрузки страницы Sbazar.cz. Покупать кота в мешке с неизвестным годом, мотором и пробегом нельзя.", "check_and_bargain": "Невозможно проверить из-за технической ошибки в объявлении; требовать корректную ссылку и полное описание."}
-[01:52:40 +410s]   — не проходит критерии: not_target_item, is_broken=true, not_liquid, score=1<7, price_ratio=1.36>0.75, saving=-12000<15000
-[01:52:40 +410s]   → открываю лот: Kia Rio (10000 Kč)
-[01:52:45 +415s]   ответила модель: gemini-3.5-flash-lite (deal_score=1)
-[01:52:45 +415s]   Gemini: {"is_target_item": false, "is_broken": true, "is_liquid": false, "detected_make": "Kia", "detected_model": "Rio", "detected_year": 0, "detected_mileage_km": 0, "detected_engine": "?", "condition_note": "В тексте объявления содержится только системная ошибка загрузки страницы (проблема с CMP / cookies / VPN), информации об автомобиле, годе, пробеге и состоянии нет.", "estimated_market_used_czk": 33000, "deal_score": 1, "summary_ru": "⚠️ Возможен скам или техническая ошибка: в объявлении нет описания автомобиля, только ошибка загрузки скриптов защиты (CMP / VPN). Покупать кота в мешке нельзя.", "check_and_bargain": "Объявление не содержит данных об авто, требуется связаться с продавцом и запросить корректное описание и фото."}
-[01:52:45 +415s]   — не проходит критерии: not_target_item, is_broken=true, not_liquid, score=1<7
-[01:52:45 +415s]   → открываю лот: Kia rio (33000 Kč)
-[01:52:49 +419s]   ответила модель: gemini-3.5-flash-lite (deal_score=1)
-[01:52:49 +419s]   Gemini: {"is_target_item": false, "is_broken": true, "is_liquid": false, "detected_make": "Kia", "detected_model": "Rio", "detected_year": 0, "detected_mileage_km": 0, "detected_engine": "neznámý", "condition_note": "В тексте объявления содержится только техническая ошибка загрузки страницы (проблема с CMP Seznam.cz / VPN / блокировщиками), информация об автомобиле, годе, пробеге и реальном состоянии отсутствует.", "estimated_market_used_czk": 33000, "deal_score": 1, "summary_ru": "⚠️ Возможен скам: В объявлении отсутствует описание автомобиля из-за ошибки загрузки страницы, реальное состояние и характеристики неизвестны.", "check_and_bargain": "Невозможно оценить автомобиль из-за отсутствия данных в объявлении."}
-[01:52:49 +419s]   — не проходит критерии: not_target_item, is_broken=true, not_liquid, score=1<7, price_ratio=1.00>0.75, saving=0<15000
-[01:52:49 +419s]   × 15"HEZKÁ ČERNÁ ZIMNÍ OBUTÁ KOLA 4x100 HYUNDAI i10: отдельная деталь в заголовке: «KOLA»
-[01:52:50 +420s]   Sbazar [phrase=Kia Sportage]: 4 лотов, новых: 3
-[01:52:50 +420s] ⏱ время прогона исчерпано (handle_new_ads) — останавливаю обработку пачки
-[01:52:50 +420s] ⏱ время прогона исчерпано (sbazar) — Sbazar остановлен
-[01:52:50 +420s] Сводка: карточек=890, не по цене=631, новых=109, дублей=3, стоп-фильтр=23, пустых=0, выше медианы=4, Gemini=57 (ok=49), TG=8
-[01:52:50 +420s] Проход завершён за 420 с
+[02:01:37 +0s] Старт авто-монитора. База: /home/runner/work/car-monitor-bot/car-monitor-bot/cars_seen.db
+[02:01:37 +0s] Модели Gemini (доступные ключу): gemini-3.5-flash-lite, gemini-3-flash-preview, gemini-flash-latest, gemini-3.1-flash-lite, gemini-3.1-flash-lite-preview
+[02:01:37 +0s] Категория Bazoš [стр.1]: https://auto.bazos.cz/?hledat=Kia+Sportage
+[02:01:39 +2s]   карточек: 40, подходит по цене: 10, новых: 7
+[02:01:39 +2s]   → открываю лот: Kia Sportage 2.0 benzín, stálá 4x4, nový servis + STK (119000 Kč)
+[02:01:42 +5s]   ответила модель: gemini-3.5-flash-lite (deal_score=7)
+[02:01:42 +5s]   Gemini: {"is_target_item": true, "is_broken": false, "is_liquid": true, "detected_make": "Kia", "detected_model": "Sportage", "detected_year": 2007, "detected_mileage_km": 182000, "detected_engine": "2.0 benzín 104kW", "condition_note": "Отличное состояние, один владелец в ČR, полный сервис, новые тормоза, ГРМ и резина, новая STK до 12/2028.", "estimated_market_used_czk": 150000, "deal_score": 7, "summary_ru": "Kia Sportage 2007 года с надежным бензиновым мотором 2.0 и честным пробегом 182 тыс. км после большого обслуживания и с новой STK. Цена ниже рынка на 20%, отличный вариант для быстрой перепродажи.", "check_and_bargain": "Проверить работу полный привода 4x4 и состояние рамы на предмет коррозии, торг на месте до 110 000 Kč."}
+[02:01:42 +5s]   — не проходит критерии: price_ratio=0.79>0.75
+[02:01:42 +5s]   → открываю лот: Kia Sportage 1.6 BENZÍN 99 kW 2010, tažné, PERFEKT STAV (189000 Kč)
+[02:01:46 +9s]   ответила модель: gemini-3.5-flash-lite (deal_score=6)
+[02:01:46 +9s]   Gemini: {"is_target_item": true, "is_broken": false, "is_liquid": true, "detected_make": "Kia", "detected_model": "Sportage", "detected_year": 2010, "detected_mileage_km": 164233, "detected_engine": "1.6 BENZÍN 99 kW", "condition_note": "Отличное техническое и визуальное состояние, новый STK до конца 2028 года, заменены грм и тормоза, два комплекта колес.", "estimated_market_used_czk": 210000, "deal_score": 6, "summary_ru": "Kia Sportage 2010 года с бензиновым мотором 1.6 л и пробегом 164 тыс. км в отличном состоянии и с новым STK. Цена 189 000 Kč дает небольшой запас для быстрой перепродажи.", "check_and_bargain": "Проверить состояние подвески и работу коробки передач, торг до 180 000 Kč из-за удаленности от Mladá Boleslav."}
+[02:01:46 +9s]   — не проходит критерии: score=6<7, price_ratio=0.90>0.75
+[02:01:46 +9s]   → открываю лот: Nissan Qasqhai 1.6 86kw 7/2013 (79000 Kč)
+[02:01:51 +14s]   ответила модель: gemini-3.5-flash-lite (deal_score=7)
+[02:01:51 +14s]   Gemini: {"is_target_item": true, "is_broken": false, "is_liquid": true, "detected_make": "Nissan", "detected_model": "Qashqai", "detected_year": 2013, "detected_mileage_km": 220500, "detected_engine": "1.6 86kW", "condition_note": "Легко повреждена задняя часть, на движение не влияет, STK до 5/2027.", "estimated_market_used_czk": 130000, "deal_score": 7, "summary_ru": "Nissan Qashqai 2013 года с надежным атмосферным мотором и пробегом 220 тыс. км продается за 79 000 Kč из-за косметического повреждения задней части. При небольших вложениях в кузов есть отличная возможность заработать на перепродаже.", "check_and_bargain": "Осмотреть геометрию задней части и скрытые повреждения под бампером, просить скидку до 7000 Kč на косметический ремонт."}
+[02:01:51 +14s]   ✅ ВЫГОДНАЯ НАХОДКА — отправляю в Telegram
+[02:01:52 +15s]   × prodám ORIGINÁL al kola 18 5x114,3 na KIA: отдельная деталь в заголовке: «al kola»
+[02:01:52 +15s]   × NOVÁ al kola 17 5x114,3 KIA SPORTAGE + letní pneu: отдельная деталь в заголовке: «al kola»
+[02:01:52 +15s]   × prodám nová al kola 17 5x114,3 na KIA: отдельная деталь в заголовке: «al kola»
+[02:01:52 +15s]   × Kia Sportage 1.6 GDI 16V 136: запчасти/аренда: «náhradní díly»
+[02:01:52 +15s] Категория Bazoš [стр.2]: https://auto.bazos.cz/?hledat=Kia+Sportage&start=40
+[02:01:55 +18s]   карточек: 40, подходит по цене: 10, новых: 0
+[02:01:55 +18s] Категория Bazoš [стр.1]: https://auto.bazos.cz/?hledat=Kia+Picanto
+[02:01:57 +20s]   карточек: 40, подходит по цене: 20, новых: 17
+[02:01:57 +20s]   → открываю лот: KIA PICCANTO (54900 Kč)
+[02:02:01 +24s]   ответила модель: gemini-3.5-flash-lite (deal_score=6)
+[02:02:01 +24s]   Gemini: {"is_target_item": true, "is_broken": false, "is_liquid": true, "detected_make": "Kia", "detected_model": "Picanto", "detected_year": 2005, "detected_mileage_km": 150319, "detected_engine": "1.1 48kW", "condition_note": "Отличное техническое состояние после большого предпродажного обслуживания, новые тормоза, сцепление, подвеска и свежий STK.", "estimated_market_used_czk": 75000, "deal_score": 6, "summary_ru": "Kia Picanto 2005 года с пробегом 150 тыс. км находится в отличном состоянии благодаря недавним крупным вложениям в сервис и новому STK. Цена ниже рыночной, что позволяет быстро перепродать автомобиль с небольшой маржой.", "check_and_bargain": "Проверить работу сцепления и подвески по акту выполненных работ, торг на переоформление минимальный."}
+[02:02:01 +24s]   — не проходит критерии: score=6<7
+[02:02:01 +24s]   → открываю лот: Kia Picanto 1.0i,původ CZ,54tkm,Cebia, (79997 Kč)
+[02:02:05 +28s]   ответила модель: gemini-3.5-flash-lite (deal_score=8)
+[02:02:05 +28s]   Gemini: {"is_target_item": true, "is_broken": false, "is_liquid": true, "detected_make": "Kia", "detected_model": "Picanto", "detected_year": 2011, "detected_mileage_km": 54048, "detected_engine": "1.0 MPi 51kW", "condition_note": "Отличное техническое состояние, оригинальный малый пробег, чешское происхождение, не бита и не крашена. Из минусов — бедная комплектация (нет кондиционера и центрального замка), но для города отличный и надежный вариант.", "estimated_market_used_czk": 110000, "deal_score": 8, "summary_ru": "Kia Picanto 2011 года с чешским происхождением и подтвержденным минимальным пробегом 54 тыс. км. При цене 79 997 Kč и рыночной стоимости около 110 тыс. Kč это отличный ликвидный вариант для быстрой перепродажи.", "check_and_bargain": "Проверить ходовую и ЛКП (хотя заявлено в родной краске), торг здесь минимален из-за честной цены и низкого спроса на пустые комплектации, но можно сбить пару тысяч за отсутствие кондиционера."}
+[02:02:05 +28s]   ✅ ВЫГОДНАЯ НАХОДКА — отправляю в Telegram
+[02:02:07 +30s]   × Kia Picanto 1.0 tovární LPG, nový servis + STK, ro: запчасти/аренда: «letní sada»
+[02:02:07 +30s]   → открываю лот: Kia Picanto 1.0i 49kw, r.2022, klima, 1. majitel (103900 Kč)
+[02:02:10 +33s]   ответила модель: gemini-3.5-flash-lite (deal_score=8)
+[02:02:10 +33s]   Gemini: {"is_target_item": true, "is_broken": false, "is_liquid": true, "detected_make": "Kia", "detected_model": "Picanto", "detected_year": 2022, "detected_mileage_km": 124000, "detected_engine": "1.0i 49kW", "condition_note": "Авто на ходу, куплено новым в ČR, 1 владелец, сервисная книжка, 2 ключа. Пробег 124 тыс. км для 2022 года великоват (скорее всего, корпоративное или городское развозное авто), но состояние рабочее.", "estimated_market_used_czk": 150000, "deal_score": 8, "summary_ru": "Kia Picanto 2022 года с пробегом 124 тыс. км предлагается за 103 900 Kč при рыночной цене около 150 000 Kč. Отличная маржа для перепродажи экономичного городского хэтчбека с чешской историей.", "check_and_bargain": "Проверить ходовую и состояние салона после интенсивной эксплуатации, просить скидку 5-10 тысяч на возможную мелкую косметику."}
+[02:02:10 +33s]   ✅ ВЫГОДНАЯ НАХОДКА — отправляю в Telegram
+[02:02:12 +35s]   → открываю лот: Kia Picanto 1.0 (98000 Kč)
+[02:02:15 +38s]   ответила модель: gemini-3.5-flash-lite (deal_score=6)
+[02:02:15 +38s]   Gemini: {"is_target_item": true, "is_broken": false, "is_liquid": true, "detected_make": "Kia", "detected_model": "Picanto", "detected_year": 2014, "detected_mileage_km": 136000, "detected_engine": "1.0", "condition_note": "Хорошее состояние, богатая комплектация Dream Team, пробег 136 тыс. км, новая батарея.", "estimated_market_used_czk": 115000, "deal_score": 6, "summary_ru": "Kia Picanto 2014 года с пробегом 136 тыс. км и хорошей комплектацией Dream Team. Цена 98 000 Kč ниже рынка, что оставляет неплохую маржу для быстрой перепродажи.", "check_and_bargain": "Проверить подвеску и работу электрики, торговаться до 90 000 Kč за счет мелких косметических дефектов."}
+[02:02:15 +38s]   — не проходит критерии: score=6<7, price_ratio=0.85>0.75
+[02:02:15 +38s]   → открываю лот: Kia Picanto 1.0 MPI, 48 kW, ČR (124900 Kč)
+[02:02:19 +42s]   модель gemini-3.5-flash-lite: HTTP 503
+[02:02:30 +53s]   ответила модель: gemini-3-flash-preview (deal_score=3)
+[02:02:30 +53s]   Gemini: {"is_target_item": true, "is_broken": false, "is_liquid": true, "detected_make": "Kia", "detected_model": "Picanto", "detected_year": 2016, "detected_mileage_km": 160000, "detected_engine": "1.0 MPI", "condition_note": "Původ ČR, nová STK do 10/28, bez nehod, vyšší nájezd na malý městský vůz.", "estimated_market_used_czk": 110000, "deal_score": 3, "summary_ru": "Kia Picanto 2016 года с прозрачной историей и свежим ТО, но цена продавца выше рыночной с учётом пробега 160 тыс. км.", "check_and_bargain": "Проверить состояние сцепления и цепи ГРМ; сбивать цену до 95-100 тыс. Kč для получения маржи."}
+[02:02:30 +53s]   — не проходит критерии: score=3<7, price_ratio=1.14>0.75, saving=-14900<15000
+[02:02:30 +53s]   → открываю лот: Kia Picanto (44999 Kč)
+[02:02:39 +62s]   ответила модель: gemini-3-flash-preview (deal_score=8)
+[02:02:39 +62s]   Gemini: {"is_target_item": true, "is_broken": false, "is_liquid": true, "detected_make": "Kia", "detected_model": "Picanto", "detected_year": 2009, "detected_mileage_km": 60000, "detected_engine": "1.1i (48 kW) Benzín", "condition_note": "Первый владелец, сервисная книжка, немецкий импорт, свежий ТО, комплект зимних колес.", "estimated_market_used_czk": 72000, "deal_score": 8, "summary_ru": "Редкий экземпляр 2009 года с реальным пробегом 60к км и прозрачной историей; крайне ликвиден для Чехии благодаря 5 дверям и свежему ТО.", "check_and_bargain": "Проверить дату замены ГРМ по годам, осмотреть пороги на предмет коррозии, торговаться до 40 000 Kč из-за удаленности локации."}
+[02:02:39 +62s]   ✅ ВЫГОДНАЯ НАХОДКА — отправляю в Telegram
+[02:02:41 +63s]   → открываю лот: Kia PICANTO 1.25 CVVT DYNAMICS COMFORT 2015 POUZE 78t.KM (159951 Kč)
+[02:02:43 +66s]   ответила модель: gemini-3.5-flash-lite (deal_score=6)
+[02:02:43 +66s]   Gemini: {"is_target_item": true, "is_broken": false, "is_liquid": true, "detected_make": "Kia", "detected_model": "Picanto", "detected_year": 2015, "detected_mileage_km": 78779, "detected_engine": "1.25 CVVT 63kW", "condition_note": "Отличное состояние, редкий надежный 4-цилиндровый мотор, небольшой пробег, два комплекта колес.", "estimated_market_used_czk": 185000, "deal_score": 6, "summary_ru": "Kia Picanto 2015 года с редким и надежным четырехцилиндровым мотором 1.25 и пробегом всего 78 тыс. км. Цена продавца ниже рынка на 15%, что оставляет хорошую маржу для быстрой перепродажи.", "check_and_bargain": "Проверить историю CarVertical и состояние кузова; торг на оформление до 150 000 Kč."}
+[02:02:43 +66s]   — не проходит критерии: score=6<7, price_ratio=0.86>0.75
+[02:02:43 +66s]   → открываю лот: Kia Picanto 1.0 150KM NAJETO (40500 Kč)
+[02:02:47 +70s]   модель gemini-3.5-flash-lite: HTTP 503
+[02:03:01 +84s]   ответила модель: gemini-3-flash-preview (deal_score=7)
+[02:03:01 +84s]   Gemini: {"is_target_item": true, "is_broken": false, "is_liquid": true, "detected_make": "Kia", "detected_model": "Picanto", "detected_year": 2009, "detected_mileage_km": 150000, "detected_engine": "1.0 benzin", "condition_note": "Dovoz Německo, servisní kniha, 1x klíč, manuální klimatizace, pěkný stav.", "estimated_market_used_czk": 58000, "deal_score": 7, "summary_ru": "Хороший вариант 2009 года с кондиционером и сервисной книжкой; цена привлекательна для перепродажи, несмотря на необходимость регистрации импорта.", "check_and_bargain": "Проверить кузов на коррозию, работу кондиционера и торговаться на покрытие расходов на довозную STK и второй ключ."}
+[02:03:01 +84s]   ✅ ВЫГОДНАЯ НАХОДКА — отправляю в Telegram
+[02:03:02 +85s]   × Nová alu kola KIA 4x100 R14: отдельная деталь в заголовке: «alu kola»
+[02:03:02 +85s]   → открываю лот: Kia Picanto 1.0i (49900 Kč)
+[02:03:06 +89s]   модель gemini-3-flash-preview: HTTP 429 (суточный лимит)
+[02:03:35 +118s]   модель gemini-flash-latest: таймаут 25 с
+[02:03:35 +118s]   модель gemini-3.1-flash-lite: HTTP 429 (суточный лимит)
+[02:03:39 +122s]   модель gemini-3.1-flash-lite-preview: HTTP 429 (суточный лимит)
+[02:03:39 +122s]   ✗ ни одна модель не ответила
+[02:03:39 +122s]   ✗ Gemini не дал ответ, лот будет проверен позже
+[02:03:39 +122s]   × Kia Picanto 1,0: запчасти/аренда: «náhradní díly»
+[02:03:39 +122s]   → открываю лот: Kia Picanto 1.0i 44Kw (24000 Kč)
+[02:03:45 +128s]   ответила модель: gemini-3.5-flash-lite (deal_score=7)
+[02:03:45 +128s]   Gemini: {"is_target_item": true, "is_broken": false, "is_liquid": true, "detected_make": "Kia", "detected_model": "Picanto", "detected_year": 2005, "detected_mileage_km": 102000, "detected_engine": "1.0i 44kW", "condition_note": "Хорошее состояние, свежий техосмотр до 08/2028, небольшой пробег для своих лет.", "estimated_market_used_czk": 45000, "deal_score": 7, "summary_ru": "Kia Picanto 2005 года с пробегом 102 тыс. км и свежим STK продается за 24 000 Kč при рыночной цене около 45 000 Kč. Отличный дешевый поджопник с хорошей маржой при перепродаже.", "check_and_bargain": "Проверить состояние порогов и днища на предмет коррозии, скинуть пару тысяч на оформление."}
+[02:03:45 +128s]   ✅ ВЫГОДНАЯ НАХОДКА — отправляю в Telegram
+[02:03:46 +129s]   → открываю лот: Kia Picanto 1.0-KLIMA-CENTRÁL-POSILOVAČ (94900 Kč)
+[02:03:49 +132s]   ответила модель: gemini-3.5-flash-lite (deal_score=6)
+[02:03:49 +132s]   Gemini: {"is_target_item": true, "is_broken": false, "is_liquid": true, "detected_make": "Kia", "detected_model": "Picanto", "detected_year": 2012, "detected_mileage_km": 92654, "detected_engine": "1.0 50 kW", "condition_note": "Автомобиль в хорошем техническом состоянии с небольшим для своего года пробегом и действующим STK до 07/2027. Продается специализированным дилером Hyundai/Kia с гарантией происхождения и отчетом Cebia.", "estimated_market_used_czk": 115000, "deal_score": 6, "summary_ru": "Kia Picanto 2012 года с пробегом 92 тыс. км и мотором 1.0 л находится в хорошем состоянии. Цена продавца 94 900 Kč ниже рынка, что оставляет неплохую маржу для быстрой перепродажи в Праге.", "check_and_bargain": "Проверить работу 3-цилиндрового мотора, состояние подвески и тормозов, торг на мелкие косметические дефекты до 90 000 Kč."}
+[02:03:49 +132s]   — не проходит критерии: score=6<7, price_ratio=0.83>0.75
+[02:03:49 +132s]   → открываю лот: Kia Picanto 1.0-KLIMA-ISOFIX-CENTRÁL (74900 Kč)
+[02:03:54 +137s]   ответила модель: gemini-3.5-flash-lite (deal_score=4)
+[02:03:54 +137s]   Gemini: {"is_target_item": true, "is_broken": false, "is_liquid": true, "detected_make": "Kia", "detected_model": "Picanto", "detected_year": 2009, "detected_mileage_km": 97000, "detected_engine": "1.1 benzín 48 kW", "condition_note": "Автомобиль в хорошем техническом состоянии с новым STK до 2028 года и относительно небольшим пробегом для своих лет. Продается специализированным дилером, в комплектации есть кондиционер и ISOFIX.", "estimated_market_used_czk": 70000, "deal_score": 4, "summary_ru": "Kia Picanto 2009 года с пробегом 97 тыс. км продается за 74 900 Kč. Цена близка к рыночной для чешской базы, большой маржи при перепродаже не будет.", "check_and_bargain": "Проверить состояние кузова на предмет коррозии и работу кондиционера, попробовать сбить цену на 5-10 тысяч Kč."}
+[02:03:54 +137s]   — не проходит критерии: score=4<7, price_ratio=1.07>0.75, saving=-4900<15000
+[02:03:54 +137s]   × SEAT Mii 4. dveře, klima, nová spojka, 129tkm, vyh: отдельная деталь в заголовке: «dveře»
+[02:03:54 +137s]   → открываю лот: Picanto naftové (44900 Kč)
+[02:03:57 +140s]   модель gemini-3.5-flash-lite: HTTP 503
+[02:04:01 +144s]   модель gemini-flash-latest: HTTP 429 (суточный лимит)
+[02:04:01 +144s]   ✗ ни одна модель не ответила
+[02:04:01 +144s]   ✗ Gemini не дал ответ, лот будет проверен позже
+[02:04:01 +144s] Категория Bazoš [стр.2]: https://auto.bazos.cz/?hledat=Kia+Picanto&start=40
+[02:04:04 +146s]   карточек: 40, подходит по цене: 20, новых: 2
+[02:04:04 +146s] Категория Bazoš [стр.1]: https://auto.bazos.cz/?hledat=Volkswagen
+[02:04:07 +149s]   карточек: 40, подходит по цене: 0, новых: 0
+[02:04:07 +149s] Категория Bazoš [стр.2]: https://auto.bazos.cz/?hledat=Volkswagen&start=40
+[02:04:09 +152s]   карточек: 40, подходит по цене: 0, новых: 0
+[02:04:09 +152s] Категория Bazoš [стр.1]: https://auto.bazos.cz/?hledat=VW+Golf
+[02:04:12 +155s]   карточек: 40, подходит по цене: 14, новых: 0
+[02:04:12 +155s] Категория Bazoš [стр.2]: https://auto.bazos.cz/?hledat=VW+Golf&start=40
+[02:04:14 +157s]   карточек: 40, подходит по цене: 14, новых: 0
+[02:04:14 +157s] Категория Bazoš [стр.1]: https://auto.bazos.cz/?hledat=VW+Passat
+[02:04:17 +160s]   карточек: 40, подходит по цене: 2, новых: 0
+[02:04:17 +160s] Категория Bazoš [стр.2]: https://auto.bazos.cz/?hledat=VW+Passat&start=40
+[02:04:19 +162s]   карточек: 40, подходит по цене: 2, новых: 0
+[02:04:19 +162s] Категория Bazoš [стр.1]: https://auto.bazos.cz/?hledat=BMW
+[02:04:21 +164s]   карточек: 40, подходит по цене: 9, новых: 0
+[02:04:21 +164s] Категория Bazoš [стр.2]: https://auto.bazos.cz/?hledat=BMW&start=40
+[02:04:23 +166s]   карточек: 40, подходит по цене: 9, новых: 0
+[02:04:23 +166s] Категория Bazoš [стр.1]: https://auto.bazos.cz/?hledat=Audi
+[02:04:26 +169s]   карточек: 40, подходит по цене: 6, новых: 0
+[02:04:26 +169s] Категория Bazoš [стр.2]: https://auto.bazos.cz/?hledat=Audi&start=40
+[02:04:29 +172s]   карточек: 40, подходит по цене: 6, новых: 0
+[02:04:29 +172s] Категория Bazoš [стр.1]: https://auto.bazos.cz/?hledat=Mercedes
+[02:04:31 +174s]   карточек: 40, подходит по цене: 5, новых: 0
+[02:04:31 +174s] Категория Bazoš [стр.2]: https://auto.bazos.cz/?hledat=Mercedes&start=40
+[02:04:34 +177s]   карточек: 40, подходит по цене: 5, новых: 0
+[02:04:34 +177s] Категория Bazoš [стр.1]: https://auto.bazos.cz/?hledat=Ford
+[02:04:36 +179s]   карточек: 40, подходит по цене: 14, новых: 0
+[02:04:36 +179s] Категория Bazoš [стр.2]: https://auto.bazos.cz/?hledat=Ford&start=40
+[02:04:39 +182s]   карточек: 40, подходит по цене: 14, новых: 0
+[02:04:39 +182s] Категория Bazoš [стр.1]: https://auto.bazos.cz/?hledat=Ford+Focus
+[02:04:43 +186s]   карточек: 40, подходит по цене: 27, новых: 0
+[02:04:43 +186s] Категория Bazoš [стр.2]: https://auto.bazos.cz/?hledat=Ford+Focus&start=40
+[02:04:45 +188s]   карточек: 40, подходит по цене: 27, новых: 0
+[02:04:45 +188s] Категория Bazoš [стр.1]: https://auto.bazos.cz/?hledat=Renault
+[02:04:47 +190s]   карточек: 40, подходит по цене: 21, новых: 0
+[02:04:47 +190s] Категория Bazoš [стр.2]: https://auto.bazos.cz/?hledat=Renault&start=40
+[02:04:49 +192s]   карточек: 40, подходит по цене: 21, новых: 0
+[02:04:49 +192s] Категория Bazoš [стр.1]: https://auto.bazos.cz/?hledat=Peugeot
+[02:04:52 +194s]   карточек: 40, подходит по цене: 24, новых: 0
+[02:04:52 +194s] Категория Bazoš [стр.2]: https://auto.bazos.cz/?hledat=Peugeot&start=40
+[02:04:54 +197s]   карточек: 40, подходит по цене: 24, новых: 0
+[02:04:54 +197s] Категория Bazoš [стр.1]: https://auto.bazos.cz/
+[02:04:57 +200s]   карточек: 40, подходит по цене: 7, новых: 0
+[02:04:57 +200s] Категория Bazoš [стр.2]: https://auto.bazos.cz/40/
+[02:05:00 +203s]   карточек: 40, подходит по цене: 3, новых: 0
+[02:05:00 +203s] Категория Bazoš [стр.1]: https://auto.bazos.cz/?hledat=%C5%A0koda+Octavia
+[02:05:02 +205s]   карточек: 40, подходит по цене: 3, новых: 0
+[02:05:02 +205s] Категория Bazoš [стр.2]: https://auto.bazos.cz/?hledat=%C5%A0koda+Octavia&start=40
+[02:05:05 +208s]   карточек: 40, подходит по цене: 3, новых: 0
+[02:05:05 +208s] Категория Bazoš [стр.1]: https://auto.bazos.cz/?hledat=Octavia+1.9
+[02:05:07 +210s]   карточек: 40, подходит по цене: 33, новых: 0
+[02:05:07 +210s] Категория Bazoš [стр.2]: https://auto.bazos.cz/?hledat=Octavia+1.9&start=40
+[02:05:10 +213s]   карточек: 40, подходит по цене: 33, новых: 0
+[02:05:10 +213s] Категория Bazoš [стр.1]: https://auto.bazos.cz/?hledat=Octavia+2.0+TDI
+[02:05:13 +216s]   карточек: 40, подходит по цене: 2, новых: 0
+[02:05:13 +216s] Категория Bazoš [стр.2]: https://auto.bazos.cz/?hledat=Octavia+2.0+TDI&start=40
+[02:05:16 +219s]   карточек: 40, подходит по цене: 2, новых: 0
+[02:05:16 +219s] Категория Bazoš [стр.1]: https://auto.bazos.cz/?hledat=Octavia+1.6+MPI
+[02:05:19 +222s]   карточек: 40, подходит по цене: 27, новых: 0
+[02:05:19 +222s] Категория Bazoš [стр.2]: https://auto.bazos.cz/?hledat=Octavia+1.6+MPI&start=40
+[02:05:20 +223s]   карточек: 40, подходит по цене: 27, новых: 0
+[02:05:20 +223s] Категория Bazoš [стр.1]: https://auto.bazos.cz/?hledat=%C5%A0koda+Fabia
+[02:05:23 +226s]   карточек: 40, подходит по цене: 25, новых: 0
+[02:05:23 +226s] Категория Bazoš [стр.2]: https://auto.bazos.cz/?hledat=%C5%A0koda+Fabia&start=40
+[02:05:26 +229s]   карточек: 40, подходит по цене: 25, новых: 0
+[02:05:26 +229s] Категория Bazoš [стр.1]: https://auto.bazos.cz/?hledat=Fabia+1.9+TDI
+[02:05:29 +232s]   карточек: 40, подходит по цене: 20, новых: 0
+[02:05:29 +232s] Категория Bazoš [стр.2]: https://auto.bazos.cz/?hledat=Fabia+1.9+TDI&start=40
+[02:05:32 +235s]   карточек: 40, подходит по цене: 20, новых: 0
+[02:05:32 +235s] Категория Bazoš [стр.1]: https://auto.bazos.cz/?hledat=Fabia+1.4
+[02:05:34 +237s]   карточек: 40, подходит по цене: 34, новых: 0
+[02:05:34 +237s] Категория Bazoš [стр.2]: https://auto.bazos.cz/?hledat=Fabia+1.4&start=40
+[02:05:36 +239s]   карточек: 40, подходит по цене: 34, новых: 0
+[02:05:36 +239s] Категория Bazoš [стр.1]: https://auto.bazos.cz/?hledat=%C5%A0koda+Superb
+[02:05:39 +242s]   карточек: 40, подходит по цене: 1, новых: 0
+[02:05:39 +242s] Категория Bazoš [стр.2]: https://auto.bazos.cz/?hledat=%C5%A0koda+Superb&start=40
+[02:05:41 +244s]   карточек: 40, подходит по цене: 1, новых: 0
+[02:05:41 +244s] Категория Bazoš [стр.1]: https://auto.bazos.cz/?hledat=Superb+2.0+TDI
+[02:05:43 +246s]   карточек: 40, подходит по цене: 0, новых: 0
+[02:05:43 +246s] Категория Bazoš [стр.2]: https://auto.bazos.cz/?hledat=Superb+2.0+TDI&start=40
+[02:05:46 +249s]   карточек: 40, подходит по цене: 0, новых: 0
+[02:05:46 +249s] Категория Bazoš [стр.1]: https://auto.bazos.cz/?hledat=Superb+1.9+TDI
+[02:05:49 +252s]   карточек: 40, подходит по цене: 13, новых: 0
+[02:05:49 +252s] Категория Bazoš [стр.2]: https://auto.bazos.cz/?hledat=Superb+1.9+TDI&start=40
+[02:05:51 +254s]   карточек: 40, подходит по цене: 13, новых: 0
+[02:05:51 +254s] Категория Bazoš [стр.1]: https://auto.bazos.cz/?hledat=%C5%A0koda+Yeti
+[02:05:54 +257s]   карточек: 40, подходит по цене: 24, новых: 0
+[02:05:54 +257s] Категория Bazoš [стр.2]: https://auto.bazos.cz/?hledat=%C5%A0koda+Yeti&start=40
+[02:05:57 +260s]   карточек: 40, подходит по цене: 24, новых: 0
+[02:05:57 +260s] Категория Bazoš [стр.1]: https://auto.bazos.cz/?hledat=%C5%A0koda+Roomster
+[02:06:00 +263s]   карточек: 40, подходит по цене: 24, новых: 0
+[02:06:00 +263s] Категория Bazoš [стр.2]: https://auto.bazos.cz/?hledat=%C5%A0koda+Roomster&start=40
+[02:06:03 +266s]   карточек: 40, подходит по цене: 24, новых: 0
+[02:06:03 +266s] Категория Bazoš [стр.1]: https://auto.bazos.cz/?hledat=%C5%A0koda+Rapid
+[02:06:06 +269s]   карточек: 40, подходит по цене: 24, новых: 0
+[02:06:06 +269s] Категория Bazoš [стр.2]: https://auto.bazos.cz/?hledat=%C5%A0koda+Rapid&start=40
+[02:06:08 +271s]   карточек: 40, подходит по цене: 24, новых: 0
+[02:06:08 +271s] Категория Bazoš [стр.1]: https://auto.bazos.cz/?hledat=Toyota
+[02:06:12 +275s]   карточек: 40, подходит по цене: 13, новых: 0
+[02:06:12 +275s] ⏱ время прогона исчерпано (bazos) — Bazoš завершён
+[02:06:13 +276s]   Sbazar [phrase=Kia Picanto]: 3 лотов, новых: 3
+[02:06:13 +276s]   → открываю лот: Kia Picanto (98000 Kč)
+[02:06:19 +282s]   ответила модель: gemini-3.5-flash-lite (deal_score=1)
+[02:06:19 +282s]   Gemini: {"is_target_item": false, "is_broken": true, "is_liquid": false, "detected_make": "Kia", "detected_model": "Picanto", "detected_year": 0, "detected_mileage_km": 0, "detected_engine": "не указан", "condition_note": "Текст объявления содержит техническую ошибку загрузки страницы Sbazar (ошибка скрипта антифрода/браузера, блокировка сессии или капча). Нормальное описание автомобиля отсутствует, данные о годе, пробеге и состоянии неизвестны.", "estimated_market_used_czk": 0, "deal_score": 1, "summary_ru": "⚠️ Возможен скам: В объявлении вместо описания машины отображается техническая ошибка загрузки сайта Sbazar. Покупать кота в мешке с нераспознанными параметрами нельзя.", "check_and_bargain": "Требовать от продавца нормальное описание, VIN и реальные фото перед любым обсуждением визита."}
+[02:06:19 +282s]   — не проходит критерии: not_target_item, is_broken=true, not_liquid, score=1<7, no_market
+[02:06:19 +282s]   → открываю лот: Kia Picanto 1.0i (49900 Kč)
+[02:06:23 +286s]   ответила модель: gemini-3.5-flash-lite (deal_score=1)
+[02:06:23 +286s]   Gemini: {"is_target_item": false, "is_broken": true, "is_liquid": false, "detected_make": "Kia", "detected_model": "Picanto", "detected_year": 0, "detected_mileage_km": 0, "detected_engine": "1.0i", "condition_note": "В тексте объявления содержится только техническая ошибка загрузки страницы (проблема с CMP Seznam / VPN / блокировщиком), реальные данные о состоянии, годе и пробеге отсутствуют.", "estimated_market_used_czk": 80000, "deal_score": 1, "summary_ru": "⚠️ Ошибка парсинга: в тексте объявления нет информации об автомобиле из-за блокировки скрипта загрузки страницы. Оценка невозможна.", "check_and_bargain": "Невозможно оценить состояние по технической заглушке сайта."}
+[02:06:23 +286s]   — не проходит критерии: not_target_item, is_broken=true, not_liquid, score=1<7
+[02:06:23 +286s]   → открываю лот: Kia Picanto 1.0 MPI, 48 kW, ČR (124900 Kč)
+[02:06:27 +290s]   модель gemini-3.5-flash-lite: HTTP 503
+[02:06:27 +290s]   ✗ ни одна модель не ответила
+[02:06:27 +290s]   ✗ Gemini не дал ответ, лот будет проверен позже
+[02:06:28 +291s]   Sbazar [phrase=Volkswagen]: 1 лотов, новых: 0
+[02:06:29 +292s]   Sbazar [phrase=VW Golf]: 4 лотов, новых: 0
+[02:06:30 +293s]   Sbazar [phrase=VW Passat]: 1 лотов, новых: 0
+[02:06:31 +294s]   Sbazar [phrase=BMW]: 2 лотов, новых: 0
+[02:06:32 +295s]   Sbazar [phrase=Audi]: 4 лотов, новых: 0
+[02:06:32 +295s]   Sbazar [phrase=Mercedes]: 2 лотов, новых: 0
+[02:06:33 +296s]   Sbazar [phrase=Ford]: 7 лотов, новых: 0
+[02:06:34 +297s]   Sbazar [phrase=Ford Focus]: 5 лотов, новых: 0
+[02:06:35 +298s]   Sbazar [phrase=Renault]: 6 лотов, новых: 0
+[02:06:36 +299s]   Sbazar [phrase=Peugeot]: 6 лотов, новых: 0
+[02:06:37 +300s]   Sbazar [phrase=Škoda Octavia]: 9 лотов, новых: 0
+[02:06:38 +301s]   Sbazar [phrase=Octavia 1.9]: 17 лотов, новых: 0
+[02:06:39 +302s]   Sbazar [phrase=Octavia 2.0 TDI]: 11 лотов, новых: 0
+[02:06:41 +303s]   Sbazar [phrase=Octavia 1.6 MPI]: 20 лотов, новых: 0
+[02:06:42 +305s]   Sbazar [phrase=Škoda Fabia]: 11 лотов, новых: 0
+[02:06:42 +305s]   Sbazar [phrase=Fabia 1.9 TDI]: 12 лотов, новых: 0
+[02:06:43 +306s]   Sbazar [phrase=Fabia 1.4]: 22 лотов, новых: 0
+[02:06:44 +307s]   Sbazar [phrase=Škoda Superb]: 6 лотов, новых: 0
+[02:06:46 +308s]   Sbazar [phrase=Superb 2.0 TDI]: 9 лотов, новых: 0
+[02:06:46 +309s]   Sbazar [phrase=Superb 1.9 TDI]: 5 лотов, новых: 0
+[02:06:48 +311s]   Sbazar [phrase=Škoda Yeti]: 9 лотов, новых: 0
+[02:06:49 +312s]   Sbazar [phrase=Škoda Roomster]: 7 лотов, новых: 0
+[02:06:50 +313s]   Sbazar [phrase=Škoda Rapid]: 8 лотов, новых: 0
+[02:06:51 +314s]   Sbazar [phrase=Toyota]: 3 лотов, новых: 0
+[02:06:52 +315s]   Sbazar [phrase=Toyota Corolla]: 8 лотов, новых: 0
+[02:06:53 +316s]   Sbazar [phrase=Toyota Auris]: 8 лотов, новых: 0
+[02:06:54 +317s]   Sbazar [phrase=Toyota Avensis]: 10 лотов, новых: 0
+[02:06:55 +318s]   Sbazar [phrase=Toyota Yaris]: 8 лотов, новых: 0
+[02:06:56 +319s]   Sbazar [phrase=Toyota Camry]: 4 лотов, новых: 0
+[02:06:57 +319s]   Sbazar [phrase=Toyota RAV4]: 9 лотов, новых: 1
+[02:06:57 +319s]   → открываю лот: Toyota RAV4 (80000 Kč)
+[02:06:59 +322s]   модель gemini-3.5-flash-lite: HTTP 503
+[02:06:59 +322s]   ✗ ни одна модель не ответила
+[02:06:59 +322s]   ✗ Gemini не дал ответ, лот будет проверен позже
+[02:07:00 +323s]   Sbazar [phrase=Toyota Prius]: 9 лотов, новых: 0
+[02:07:01 +324s]   Sbazar [phrase=Honda]: 10 лотов, новых: 0
+[02:07:03 +325s]   Sbazar [phrase=Honda Civic]: 4 лотов, новых: 0
+[02:07:04 +327s]   Sbazar [phrase=Honda Accord]: 5 лотов, новых: 0
+[02:07:05 +328s]   Sbazar [phrase=Honda CR-V]: 5 лотов, новых: 0
+[02:07:06 +329s]   Sbazar [phrase=Honda Jazz]: 1 лотов, новых: 0
+[02:07:07 +330s]   Sbazar [phrase=Mazda]: 6 лотов, новых: 0
+[02:07:08 +331s]   Sbazar [phrase=Mazda 3]: 6 лотов, новых: 3
+[02:07:08 +331s]   → открываю лот: Mazda 3, 1.4DOHC (49000 Kč)
+[02:07:10 +333s]   ✗ ни одна модель не ответила
+[02:07:10 +333s]   ✗ Gemini не дал ответ, лот будет проверен позже
+[02:07:10 +333s]   → открываю лот: Mazda 3 (10000 Kč)
+[02:07:13 +336s]   ✗ ни одна модель не ответила
+[02:07:13 +336s]   ✗ Gemini не дал ответ, лот будет проверен позже
+[02:07:13 +336s]   × 17" -KRÁSNÉ ZÁNOVNÍ ALU DISKY 5x114.3 MAZDA+ ČIDLA: отдельная деталь в заголовке: «DISKY»
+[02:07:13 +336s]   Sbazar [phrase=Mazda 6]: 6 лотов, новых: 3
+[02:07:13 +336s]   → открываю лот: Mazda 6 r.v. 2007 (45000 Kč)
+[02:07:16 +339s]   ✗ ни одна модель не ответила
+[02:07:16 +339s]   ✗ Gemini не дал ответ, лот будет проверен позже
+[02:07:16 +339s]   → открываю лот: Mazda 6 (85000 Kč)
+[02:07:19 +341s]   ✗ ни одна модель не ответила
+[02:07:19 +341s]   ✗ Gemini не дал ответ, лот будет проверен позже
+[02:07:19 +341s]   → открываю лот: Mazda 6, 2.5 i 125Kw Dynamic (114000 Kč)
+[02:07:22 +345s]   ответила модель: gemini-3.5-flash-lite (deal_score=1)
+[02:07:22 +345s]   Gemini: {"is_target_item": false, "is_broken": false, "is_liquid": false, "detected_make": "Mazda", "detected_model": "6", "detected_year": 0, "detected_mileage_km": 0, "detected_engine": "2.5 i 125Kw", "condition_note": "В тексте объявления содержится ошибка загрузки страницы (блокировка Seznam CMP/VPN/Adblock), реальное описание и состояние автомобиля отсутствуют.", "estimated_market_used_czk": 140000, "deal_score": 1, "summary_ru": "⚠️ Возможен скам: В объявлении вместо описания машины техническая ошибка заглушки Seznam CMP. Год и пробег неизвестны, покупка вслепую невозможна.", "check_and_bargain": "Невозможно проверить из-за ошибки в тексте объявления, требуется связаться с продавцом и запросить корректную информацию."}
+[02:07:22 +345s]   — не проходит критерии: not_target_item, not_liquid, score=1<7, price_ratio=0.81>0.75
+[02:07:24 +347s]   Sbazar [phrase=Nissan]: 6 лотов, новых: 2
+[02:07:24 +347s]   → открываю лот: NISSAN JUKE 1.5 DCI 81kw, 81000 KM, 1.MAJITELKA (158000 Kč)
+[02:07:27 +350s]   ответила модель: gemini-3.5-flash-lite (deal_score=5)
+[02:07:27 +350s]   Gemini: {"is_target_item": true, "is_broken": false, "is_liquid": true, "detected_make": "Nissan", "detected_model": "Juke", "detected_year": 0, "detected_mileage_km": 81000, "detected_engine": "1.5 dCi", "condition_note": "В тексте объявления содержится ошибка загрузки страницы (ошибка антибота Seznam), но из превью известны мотор 1.5 dCi, пробег 81000 км и первый владелец. Из-за незаполненного года в описании требуется уточнение возраста авто.", "estimated_market_used_czk": 150000, "deal_score": 5, "summary_ru": "Nissan Juke с дизельным мотором 1.5 dCi и небольшим пробегом 81 000 км. Цена в 158 000 Kč находится на уровне верха рынка, поэтому хороший торг затруднен.", "check_and_bargain": "Проверить реальный год выпуска, состояние турбины и форсунок, сбить цену на 10-15 тысяч крон."}
+[02:07:27 +350s]   — не проходит критерии: score=5<7, price_ratio=1.05>0.75, saving=-8000<15000
+[02:07:27 +350s]   → открываю лот: Nissan LEAF, 80Kw SL  1-Majitel (134000 Kč)
+[02:07:31 +354s]   ответила модель: gemini-3.5-flash-lite (deal_score=1)
+[02:07:31 +354s]   Gemini: {"is_target_item": false, "is_broken": false, "is_liquid": false, "detected_make": "Nissan", "detected_model": "Leaf", "detected_year": 0, "detected_mileage_km": 0, "detected_engine": "80kW", "condition_note": "В тексте объявления содержится только системная ошибка загрузки страницы (проблема с CMP/cookies/VPN), отсутствуют данные о годе выпуска, пробеге и реальном техническом состоянии автомобиля.", "estimated_market_used_czk": 130000, "deal_score": 1, "summary_ru": "Объявление содержит ошибку загрузки страницы вместо описания автомобиля, год и пробег не указаны. Покупать в таком виде нельзя из-за высоких рисков.", "check_and_bargain": "Требуется запросить корректное описание, точный год, пробег, состояние батареи и действующий STK."}
+[02:07:31 +354s]   — не проходит критерии: not_target_item, not_liquid, score=1<7, price_ratio=1.03>0.75, saving=-4000<15000
+[02:07:32 +355s]   Sbazar [phrase=Nissan Qashqai]: 9 лотов, новых: 0
+[02:07:33 +356s]   Sbazar [phrase=Suzuki]: 5 лотов, новых: 2
+[02:07:33 +356s]   → открываю лот: Suzuki Swift, 1.2i (69 kW), 4x4, klima (142900 Kč)
+[02:07:37 +360s]   ответила модель: gemini-3.5-flash-lite (deal_score=4)
+[02:07:37 +360s]   Gemini: {"is_target_item": true, "is_broken": false, "is_liquid": true, "detected_make": "Suzuki", "detected_model": "Swift", "detected_year": 2012, "detected_mileage_km": 150000, "detected_engine": "1.2i 69 kW 4x4", "condition_note": "Описание содержит ошибку парсинга (текст блокировки скриптов), но заголовок и характеристики указывают на полный привод и бензиновый двигатель 1.2. Цена продавца совпадает с медианой рынка.", "estimated_market_used_czk": 150000, "deal_score": 4, "summary_ru": "Suzuki Swift 1.2i 4x4 с полным приводом, год и пробег ориентировочные из-за сбоя в описании. Цена соответствует текущей рыночной медиане.", "check_and_bargain": "Проверить работу муфты полного привода, состояние подвески и наличие ржавчины на днище, торг 10000 Kč."}
+[02:07:37 +360s]   — не проходит критерии: score=4<7, price_ratio=0.95>0.75, saving=7100<15000
+[02:07:37 +360s]   → открываю лот: Suzuki Ignis, 1.3 i 69Kw 4x4 (69000 Kč)
+[02:07:41 +364s]   ответила модель: gemini-3.5-flash-lite (deal_score=1)
+[02:07:41 +364s]   Gemini: {"is_target_item": false, "is_broken": true, "is_liquid": false, "detected_make": "Suzuki", "detected_model": "Ignis", "detected_year": 0, "detected_mileage_km": 0, "detected_engine": "1.3 i 69Kw 4x4", "condition_note": "В тексте объявления содержится только системная ошибка парсинга (ошибка загрузки скрипта защиты Seznam CMP) вместо описания автомобиля.", "estimated_market_used_czk": 0, "deal_score": 1, "summary_ru": "⚠️ Ошибка объявления: в тексте отсутствует информация об автомобиле из-за технической блокировки страницы, оценить состояние невозможно.", "check_and_bargain": "Объявление технически недействительно, требуется запросить актуальное описание и фото у продавца."}
+[02:07:41 +364s]   — не проходит критерии: not_target_item, is_broken=true, not_liquid, score=1<7, no_market
+[02:07:42 +365s]   Sbazar [phrase=Suzuki Swift]: 4 лотов, новых: 1
+[02:07:42 +365s]   → открываю лот: Suzuki Swift, 1.6 100KW SPORT KEYLES GO (189900 Kč)
+[02:07:47 +370s]   ответила модель: gemini-3.5-flash-lite (deal_score=4)
+[02:07:47 +370s]   Gemini: {"is_target_item": true, "is_broken": false, "is_liquid": true, "detected_make": "Suzuki", "detected_model": "Swift Sport", "detected_year": 2012, "detected_mileage_km": 150000, "detected_engine": "1.6 100kW", "condition_note": "Sportovní verze s bezklíčovým vstupem, technický stav v textu kvůli chybě načtení není detailně popsán, ale vůz vypadá jako kompletní provozuschopný hot hatch.", "estimated_market_used_czk": 170000, "deal_score": 4, "summary_ru": "Suzuki Swift Sport 1.6 100kW z Brna za 189 900 Kč. Cena je lehce nad mediánem trhu pro běžné verze, ale u Sport verze odpovídá, nicméně prostor pro marži při nákupu do 200k je minimální.", "check_and_bargain": "Zkontrolovat korozi podvozku, stav převodovky a brzdy, tlačit cenu k 170 000 Kč kvůli vzdálenosti od Mladé Boleslavi."}
+[02:07:47 +370s]   — не проходит критерии: score=4<7, price_ratio=1.12>0.75, saving=-19900<15000
+[02:07:48 +371s]   Sbazar [phrase=Suzuki SX4]: 2 лотов, новых: 0
+[02:07:49 +372s]   Sbazar [phrase=Subaru]: 2 лотов, новых: 0
+[02:07:50 +373s]   Sbazar [phrase=Subaru Forester]: 5 лотов, новых: 0
+[02:07:51 +374s]   Sbazar [phrase=Subaru Impreza]: 6 лотов, новых: 0
+[02:07:52 +375s]   Sbazar [phrase=Mitsubishi]: 5 лотов, новых: 0
+[02:07:53 +375s]   Sbazar [phrase=Mitsubishi Lancer]: 1 лотов, новых: 0
+[02:07:54 +377s]   Sbazar [phrase=Mitsubishi Outlander]: 3 лотов, новых: 0
+[02:07:55 +378s]   Sbazar [phrase=Hyundai i30]: 5 лотов, новых: 0
+[02:07:56 +379s]   Sbazar [phrase=Hyundai i20]: 5 лотов, новых: 0
+[02:07:57 +380s]   Sbazar [phrase=Hyundai Tucson]: 2 лотов, новых: 1
+[02:07:57 +380s]   × Hyundai Tucson, 1.7CRDi 85kW TRIKOLOR PLUS: дубль по отпечатку
+[02:07:57 +380s]   Sbazar [phrase=Hyundai i40]: 2 лотов, новых: 0
+[02:07:58 +381s]   Sbazar [phrase=Kia Ceed]: 7 лотов, новых: 0
+[02:07:59 +382s]   Sbazar [phrase=Kia Rio]: 4 лотов, новых: 0
+[02:08:00 +383s]   Sbazar [phrase=Kia Sportage]: 4 лотов, новых: 3
+[02:08:00 +383s]   → открываю лот: Kia Sportage, 2.0 CVVT 4x2 Active, ČR (139900 Kč)
+[02:08:05 +387s]   ответила модель: gemini-3.5-flash-lite (deal_score=6)
+[02:08:05 +387s]   Gemini: {"is_target_item": true, "is_broken": false, "is_liquid": true, "detected_make": "Kia", "detected_model": "Sportage", "detected_year": 2010, "detected_mileage_km": 180000, "detected_engine": "2.0 CVVT", "condition_note": "Описание заблокировано антибот-защитой (ошибка CMP Seznam), но по цене и комплектации Active (4x2, ČR) это базовый бензиновый кроссовер в рабочем состоянии.", "estimated_market_used_czk": 160000, "deal_score": 6, "summary_ru": "Kia Sportage 2010 года с двигателем 2.0 CVVT за 139 900 крон. Цена ниже рыночной медианы, автомобиль обладает неплохой ликвидностью в Чехии.", "check_and_bargain": "Проверить состояние кузова на коррозию, работу полного/переднего привода и историю в системе Cebia, торг до 10-15 тысяч крон."}
+[02:08:05 +388s]   — не проходит критерии: score=6<7, price_ratio=0.87>0.75
+[02:08:05 +388s]   → открываю лот: HYUNDAI TUCSON KIA SPORTAGE ALU 18" 5X114,3 ET51 (13500 Kč)
+[02:08:09 +392s]   ответила модель: gemini-3.5-flash-lite (deal_score=1)
+[02:08:09 +392s]   Gemini: {"is_target_item": false, "is_broken": false, "is_liquid": false, "detected_make": "Hyundai", "detected_model": "Tucson", "detected_year": 0, "detected_mileage_km": 0, "detected_engine": "neznámý", "condition_note": "V inzerátu se prodávají pouze hliníková kola (ALU 18\" 5X114,3 ET51) na Hyundai Tucson nebo Kia Sportage, nikoliv celé auto.", "estimated_market_used_czk": 0, "deal_score": 1, "summary_ru": "⚠️ Это не автомобиль, а комплект колесных дисков (ALU 18\") для Hyundai Tucson / Kia Sportage. Перепродажа машин по этому объявлению невозможна.", "check_and_bargain": "Проверьте геометрию дисков и отсутствие трещин, торг уместен на месте."}
+[02:08:09 +392s]   — не проходит критерии: not_target_item, not_liquid, score=1<7, no_market
+[02:08:09 +392s]   → открываю лот: KIA SPORTAGE HYUNDAI TUCSON MAZDA CX-5 ALU 19" (13900 Kč)
+[02:08:13 +396s]   ответила модель: gemini-3.5-flash-lite (deal_score=1)
+[02:08:13 +396s]   Gemini: {"is_target_item": false, "is_broken": false, "is_liquid": false, "detected_make": "Hyundai", "detected_model": "Tucson", "detected_year": 0, "detected_mileage_km": 0, "detected_engine": "unknown", "condition_note": "В объявлении продаются только колесные диски (ALU 19\"), а не автомобиль. Описание заблокировано антибот-защитой Seznam CMP.", "estimated_market_used_czk": 0, "deal_score": 1, "summary_ru": "Под видом автомобиля продаются колесные диски R19, текст объявления поврежден из-за ошибки загрузки страницы.", "check_and_bargain": "Покупка автомобиля невозможна, предложение неактуально для перепродажи машин."}
+[02:08:13 +396s]   — не проходит критерии: not_target_item, not_liquid, score=1<7, no_market
+[02:08:13 +396s] Сводка: карточек=3860, не по цене=2707, новых=45, дублей=1, стоп-фильтр=9, пустых=0, выше медианы=0, Gemini=33 (ok=25), TG=6
+[02:08:13 +396s] Проход завершён за 396 с
