@@ -41,9 +41,16 @@ GEMINI_TIMEOUT = 25
 
 # --- Bazoš auto ---
 CAR_SEARCH_QUERIES = [
-    "Škoda Octavia", "Octavia 1.9", "Octavia 1.6 MPI", "Škoda Fabia", "Škoda Superb",
+    # Škoda (расширенный поиск по моделям и моторам)
+    "Škoda Octavia", "Octavia 1.9", "Octavia 2.0 TDI", "Octavia 1.6 MPI",
+    "Škoda Fabia", "Fabia 1.9 TDI", "Fabia 1.4",
+    "Škoda Superb", "Superb 2.0 TDI", "Superb 1.9 TDI",
+    "Škoda Yeti", "Škoda Roomster", "Škoda Rapid",
+    # Toyota
     "Toyota", "Toyota Corolla", "Toyota Auris", "Toyota Avensis", "Toyota Yaris", "Toyota Camry",
+    # Honda
     "Honda", "Honda Civic", "Honda Accord",
+    # Остальные ходовые марки
     "Volkswagen", "VW Golf", "VW Passat", "BMW", "Audi", "Mercedes",
     "Ford", "Ford Focus", "Renault", "Peugeot", "Hyundai i30", "Kia Ceed",
 ]
@@ -115,7 +122,7 @@ TITLE_ONLY_STOP_WORDS = [
 ]
 
 CAR_TITLE_MARKERS_RE = re.compile(
-    r"\b(?:škoda|skoda|octavia|fabia|superb|kodiaq|karoq|scala|kamiq|yeti|"
+    r"\b(?:škoda|skoda|octavia|fabia|superb|kodiaq|karoq|scala|kamiq|yeti|roomster|rapid|"
     r"toyota|corolla|auris|avensis|yaris|rav4|camry|hilux|proace|"
     r"honda|civic|accord|cr-v|crv|hr-v|hrv|jazz|"
     r"volkswagen|vw|golf|passat|tiguan|touran|polo|sharan|arteon|transporter|multivan|caddy|"
@@ -1910,8 +1917,14 @@ def dry_run():
     forget_price(st, "škoda|octavia|2020", {"id": "x", "price": 350000})
     check("перенос между корзинами", st["škoda|octavia|2020"]["prices"], [])
 
-    for q in ("Octavia 1.9", "Octavia 1.6 MPI", "Toyota Corolla", "Toyota Auris", "Toyota Avensis",
-              "Toyota Yaris", "Toyota Camry", "Honda Civic", "Honda Accord"):
+    for q in (
+        "Octavia 1.9", "Octavia 2.0 TDI", "Octavia 1.6 MPI",
+        "Škoda Fabia", "Fabia 1.9 TDI", "Fabia 1.4",
+        "Škoda Superb", "Superb 2.0 TDI", "Superb 1.9 TDI",
+        "Škoda Yeti", "Škoda Roomster", "Škoda Rapid",
+        "Toyota Corolla", "Toyota Auris", "Toyota Avensis",
+        "Toyota Yaris", "Toyota Camry", "Honda Civic", "Honda Accord",
+    ):
         check("запрос %s" % q, q in SBAZAR_SEARCH_KEYWORDS
               and "https://auto.bazos.cz/?hledat=%s" % quote_plus(q) in BAZOS_CATEGORY_URLS, True)
 
