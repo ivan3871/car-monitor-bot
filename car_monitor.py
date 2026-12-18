@@ -947,10 +947,11 @@ def _sbazar_json_ld(soup):
 
 
 SBAZAR_ERROR_RE = re.compile(
-    r"(?:seznam\s+cmp|chyba\s+na[čc][íi]t[áa]n[íi]|blokov[áa]n[íi]\s+(?:skript|reklam)|"
+    r"(?:seznam\s*cmp|cmp|chyba\s+na[čc][íi]t[áa]n[íi]|blokov[áa]n[íi]\s+(?:skript|reklam)|"
     r"povolte\s+javascript|enable\s+javascript|roz[šs][íi][řr]en[íi]\s+prohl[íi][žz]e[čc]e|"
-    r"anonymn[íi]\s+re[žz]im|vpn\s+nebo\s+proxy|nepoda[řr]ilo\s+se\s+na[čc][íi]st|"
-    r"zkuste\s+to\s+pros[íi]m\s+znovu|zabezpe[čc]en[íi]\s+prohl[íi][žz]e[čc]e|cloudflare|"
+    r"anonymn[íi]\s+re[žz]im|vpn\s+nebo\s+proxy|proxy|antivirus|"
+    r"nepoda[řr]ilo\s+se\s+na[čc][íi]st|zkuste\s+to\s+pros[íi]m\s+znovu|"
+    r"zabezpe[čc]en[íi]\s+prohl[íi][žz]e[čc]e|cloudflare|antibot|"
     r"nastaven[íi]\s+soukrom[íi]|souhlas\s+s\s+cookies)",
     re.I,
 )
@@ -1305,7 +1306,7 @@ PROMPT = """Ты — опытный чешский автодилер и пер�
 Локальная статистика цен и пробегов по базе: {local_stats}
 
 ВАЖНЫЕ ПРАВИЛА:
-1. Если продаётся НЕ целый автомобиль (запчасти, колёса/диски, аренда, лизинг, выкуп, переуступка) — ставь is_target_item = false.
+1. Если продаётся НЕ целый автомобиль (запчасти, колёса/диски, аренда, лизинг, выкуп, переуступка) — ставь is_target_item = false. Если в описании только ошибка загрузки страницы/заглушка, но название явно указывает на автомобиль — не ставь is_target_item = false только из-за битого описания.
 2. Если авто не на ходу, сильно битое, с мёртвым мотором/КПП или без документов (bez TP, v depozitu) — ставь is_broken = true и deal_score не выше 3.
 3. estimated_market_used_czk — реальная цена быстрой продажи живого б/у авто в Чехии на конец 2026 года (за сколько реально уйдёт за 1–4 недели) с учётом года и пробега.
 4. Оценка сделки (deal_score от 1 до 10):
@@ -1613,10 +1614,12 @@ def evaluate(conn, ad, prices):
     if not desc:
         snip = ad.get("snippet", "")
         desc = "" if (ad.get("source") == "sbazar" and is_sbazar_error_text(snip)) else snip
-    if ad.get("source") == "sbazar" and not desc.strip() and not (ad.get("year") and ad.get("mileage_km")):
-        STATS["empty_skip"] += 1
-        log("  × %s: Sbazar не отдал описание (заглушка/CMP), пропускаю без траты Gemini" % ad["title"][:50])
-        return True
+    if ad.get("source") == "sbazar":
+        desc_clean = desc.strip()
+        if is_sbazar_error_text(desc_clean) or (not desc_clean and not (ad.get("year") and ad.get("mileage_km"))):
+            STATS["empty_skip"] += 1
+            log("  × %s: Sbazar не отдал описание (заглушка/CMP), пропускаю без траты Gemini" % ad["title"][:50])
+            return True
 
     if is_too_empty_card(ad, desc):
         STATS["empty_skip"] += 1
