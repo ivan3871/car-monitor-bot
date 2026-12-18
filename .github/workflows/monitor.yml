@@ -1,4 +1,4 @@
-name: Monitor Cars (Bazos & Aukro)
+name: Monitor Cars (Bazos & Sbazar)
 
 on:
   schedule:
@@ -15,7 +15,7 @@ permissions:
 jobs:
   monitor:
     runs-on: ubuntu-latest
-    timeout-minutes: 10
+    timeout-minutes: 13
 
     steps:
       - name: Checkout repository
@@ -32,11 +32,11 @@ jobs:
           if [ -f requirements.txt ]; then
             pip install -r requirements.txt
           else
-            pip install requests beautifulsoup4 seleniumbase lxml
+            pip install requests beautifulsoup4
           fi
 
       - name: Run monitor script
-        run: timeout 480 python car_monitor.py
+        run: timeout 600 python car_monitor.py
         env:
           GEMINI_API_KEY: ${{ secrets.GEMINI_API_KEY }}
           TELEGRAM_BOT_TOKEN: ${{ secrets.TELEGRAM_BOT_TOKEN }}
