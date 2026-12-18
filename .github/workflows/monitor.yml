@@ -25,14 +25,22 @@ jobs:
         uses: actions/setup-python@v5
         with:
           python-version: '3.11'
-          cache: 'pip'
-          cache-dependency-path: 'car_monitor.py'
+
+      - name: Cache Python venv
+        id: cache-venv
+        uses: actions/cache@v4
+        with:
+          path: .venv
+          key: venv-${{ runner.os }}-py3.11-requests-bs4-v1
 
       - name: Install dependencies
-        run: pip install --prefer-binary requests beautifulsoup4
+        if: steps.cache-venv.outputs.cache-hit != 'true'
+        run: |
+          python -m venv .venv
+          .venv/bin/pip install --no-cache-dir --disable-pip-version-check --prefer-binary requests beautifulsoup4
 
       - name: Run monitor script
-        run: timeout 600 python car_monitor.py
+        run: timeout 600 .venv/bin/python car_monitor.py
         env:
           GEMINI_API_KEY: ${{ secrets.GEMINI_API_KEY }}
           TELEGRAM_BOT_TOKEN: ${{ secrets.TELEGRAM_BOT_TOKEN }}
