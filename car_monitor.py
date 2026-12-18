@@ -41,24 +41,24 @@ GEMINI_TIMEOUT = 35
 
 # --- Bazoš auto ---
 CAR_SEARCH_QUERIES = [
-    # Škoda (расширенный поиск по моделям и моторам)
+    # 1. Приоритет: Toyota
+    "Toyota", "Toyota Corolla", "Toyota Auris", "Toyota Avensis", "Toyota Yaris",
+    "Toyota Camry", "Toyota RAV4", "Toyota Prius",
+    # 2. Приоритет: Honda
+    "Honda", "Honda Civic", "Honda Accord", "Honda CR-V", "Honda Jazz",
+    # 3. Приоритет: Škoda
     "Škoda Octavia", "Octavia 1.9", "Octavia 2.0 TDI", "Octavia 1.6 MPI",
     "Škoda Fabia", "Fabia 1.9 TDI", "Fabia 1.4",
     "Škoda Superb", "Superb 2.0 TDI", "Superb 1.9 TDI",
     "Škoda Yeti", "Škoda Roomster", "Škoda Rapid",
-    # Японцы (максимальный охват до 200 000 Kč)
-    "Toyota", "Toyota Corolla", "Toyota Auris", "Toyota Avensis", "Toyota Yaris", "Toyota Camry",
-    "Toyota RAV4", "Toyota Prius",
-    "Honda", "Honda Civic", "Honda Accord", "Honda CR-V", "Honda Jazz",
+    # 4. Остальные марки (после приоритетных)
     "Mazda", "Mazda 3", "Mazda 6",
     "Nissan", "Nissan Qashqai",
     "Suzuki", "Suzuki Swift", "Suzuki SX4",
     "Subaru", "Subaru Forester", "Subaru Impreza",
     "Mitsubishi", "Mitsubishi Lancer", "Mitsubishi Outlander",
-    # Корейцы (максимальный охват до 200 000 Kč)
     "Hyundai i30", "Hyundai i20", "Hyundai Tucson", "Hyundai i40",
     "Kia Ceed", "Kia Rio", "Kia Sportage", "Kia Picanto",
-    # Остальные ходовые марки
     "Volkswagen", "VW Golf", "VW Passat", "BMW", "Audi", "Mercedes",
     "Ford", "Ford Focus", "Renault", "Peugeot",
 ]
@@ -1712,7 +1712,7 @@ def handle_new_ads(conn, new_ads, first_run, counter, prices):
 
 def run_cycle_bazos(conn, first_run, prices):
     counter = [FIRST_RUN_TEST_COUNT if first_run else 0]
-    start, cats = rotated(conn, "bazos_cursor", BAZOS_CATEGORY_URLS)
+    start, cats = 0, list(BAZOS_CATEGORY_URLS)
     started = 0
     try:
         for cat in cats:
@@ -1774,7 +1774,7 @@ def run_cycle_sbazar(conn, prices):
     targets = [("category_id=%s" % cid, {"category_id": cid, "limit": SBAZAR_CATEGORY_LIMIT}) for cid in SBAZAR_CATEGORY_IDS]
     targets += [("phrase=%s" % kw, {"phrase": kw, "limit": SBAZAR_SEARCH_LIMIT, "sort": "latest"}) for kw in SBAZAR_SEARCH_KEYWORDS]
 
-    start, ordered = rotated(conn, "sbazar_cursor", targets)
+    start, ordered = 0, list(targets)
     for index, (label, params) in enumerate(ordered):
         try:
             check_time_budget("sbazar")
