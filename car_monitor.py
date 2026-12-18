@@ -32,12 +32,12 @@ DB_PATH = os.path.join(BASE_DIR, "cars_seen.db")
 PRICES_PATH = os.path.join(BASE_DIR, "cars_prices.json")
 LOG_PATH = os.path.join(BASE_DIR, "last_run_cars.log")
 
-MAX_RUNTIME_SECONDS = 420
+MAX_RUNTIME_SECONDS = 540
 BAZOS_TIME_SHARE = 0.65  # доля лимита на Bazoš, остаток гарантирован Sbazar
 _PHASE_DEADLINE = [None]
 DRY_RUN = False
 REQUEST_TIMEOUT = 12
-GEMINI_TIMEOUT = 25
+GEMINI_TIMEOUT = 35
 
 # --- Bazoš auto ---
 CAR_SEARCH_QUERIES = [
@@ -195,21 +195,22 @@ USE_BRAND_PREFILTER = False
 
 # --- Gemini ---
 GEMINI_API_KEY = os.environ.get("GEMINI_API_KEY", "").strip()
+# Оставлены самые быстрые и стабильные модели; при необходимости можно расширить
 ALLOWED_GEMINI_MODELS = [
     "gemini-3.5-flash-lite",
-    "gemini-3-flash-preview",
-    "gemini-flash-latest",
     "gemini-3.1-flash-lite",
-    "gemini-3.1-flash-lite-preview",
+    "gemini-3-flash-preview",
 ]
 GEMINI_MODELS = list(ALLOWED_GEMINI_MODELS)
 GEMINI_MODEL_BLACKLIST = set()
 _MODEL_COOLDOWN = {}
-GEMINI_MIN_INTERVAL_SEC = 4.2
+GEMINI_MIN_INTERVAL_SEC = 3.5
 LAST_GEMINI_CALL_TS = 0.0
 GEMINI_COOLDOWN_SEC = 20
 GEMINI_DAILY_QUOTA_COOLDOWN_SEC = 6 * 3600
-GEMINI_MAX_CONSECUTIVE_429 = 3
+GEMINI_MAX_CONSECUTIVE_429 = 2
+GEMINI_MAX_MODELS_PER_AD = 2  # не тратим больше 2 моделей на один проблемный лот
+GEMINI_503_RETRY_DELAY = 2.5
 GEMINI_GLOBAL_COOLDOWN_SEC = 30
 _GEMINI_GLOBAL_COOLDOWN_UNTIL = [0.0]
 
@@ -1304,7 +1305,7 @@ PROMPT = """Ты — опытный чешский автодилер и пер�
    - скидка 25–35% — 7..8;
    - 9 или 10 ставь ТОЛЬКО если цена ниже рынка на 40%+ и чистая выгода от 25 000 Kč.
 5. ГОД ВЫПУСКА: срок техосмотра (STK, TK, emise — например «STK 4/2028») — это НЕ год выпуска. Даты сервиса, замены ГРМ или покупки — тоже не год выпуска. Бери rok výroby / r.v. / первую регистрацию или год модели из текста. Год выпуска не может быть позже 2026. Если он не указан и надёжно не определяется — detected_year = 0.
-6. ПРОБЕГ: бери реальные показания одометра («427000km», «427 000 km», «427 tis. km» = 427000). Интервалы замены и запас хода — не пробег. Если пробег не указан — detected_mileage_km = 0. Большой пробег снижает рыночную цену и ликвидность. При неизвестном годе или пробеге оценивай рынок осторожно и не ставь deal_score выше 7.
+6. ПРОБЕГ: бери реальные показания одометра («427000km», «427 000 km», «427 tis. km» = 427000). Интервалы замены и запас хода — не пробег. Если пробег не указан — detected_mileage_km = 0. Большой пробег снижает рыночную цену и ликвидность. При неизвестном годе или пробеге оценивай рынок осторожно и не ставь deal_score выше 7. Если года или пробега нет в тексте, просто укажи, что они не указаны в объявлении (не выдумывай ошибки сайта).
 7. МАРЖА: оценивай состояние по описанию (коррозия, ГРМ, DSG, DPF, турбина, срок STK). В check_and_bargain учти вероятные вложения и переоформление, чтобы выгода не съедалась ремонтом.
 Распознанные скриптом характеристики могут быть ошибочны: при расхождении верь описанию.
 8. СКАМ: если цена нереально низкая (в 3+ раза ниже рынка) и продавец уводит в WhatsApp/Telegram/email, запрещает звонить или просит предоплату — ставь deal_score не выше 3 и начни summary_ru с «⚠️ Возможен скам: ».
@@ -1320,7 +1321,7 @@ summary_ru — 1-2 предложения по-русски: модель, го�
 check_and_bargain — 1 короткая строка по-русски: на что смотреть при осмотре и какой торг закладывать."""
 
 
-def _post_gemini(model, prompt):
+def _post_gemini(model, prompt, retry_503=True):
     if _is_model_in_cooldown(model):
         return None, -1
     url = GEMINI_URL.format(model=model)
@@ -1372,6 +1373,11 @@ def _post_gemini(model, prompt):
         _set_model_cooldown(model, GEMINI_DAILY_QUOTA_COOLDOWN_SEC if daily else GEMINI_COOLDOWN_SEC)
         return None, 429
 
+    if r.status_code == 503 and retry_503:
+        log("  модель %s: HTTP 503 — короткий повтор через %.1f с" % (model, GEMINI_503_RETRY_DELAY))
+        time.sleep(GEMINI_503_RETRY_DELAY)
+        return _post_gemini(model, prompt, retry_503=False)
+
     log("  модель %s: HTTP %s" % (model, r.status_code))
     _set_model_cooldown(model, GEMINI_COOLDOWN_SEC)
     return None, r.status_code
@@ -1405,9 +1411,13 @@ def ask_gemini(ad, desc, prices):
 
     STATS["gemini_calls"] += 1
     consecutive_429 = 0
+    attempts = 0
     for model in GEMINI_MODELS:
+        if attempts >= GEMINI_MAX_MODELS_PER_AD:
+            break
         if model in GEMINI_MODEL_BLACKLIST or _is_model_in_cooldown(model):
             continue
+        attempts += 1
         data, status = _post_gemini(model, prompt)
         if isinstance(data, dict):
             STATS["gemini_ok"] += 1
