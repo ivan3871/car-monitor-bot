@@ -120,7 +120,7 @@ HARD_STOP_WORDS = [
 ]
 
 TITLE_ONLY_STOP_WORDS = [
-    "alu kola", "al kola",
+    "alu kola", "al kola", "alu disky", "al disky", "alu ráfky", "alu rafky", "litá kola", "lita kola",
     "motor", "převodovka", "prevodovka", "kola", "pneumatiky", "pneu",
     "disky", "ráfky", "rafky", "autorádio", "autoradio", "subwoofer",
     "blatník", "blatnik", "nárazník", "naraznik", "kapota", "dveře", "dvere",
@@ -1050,6 +1050,15 @@ def passes_prefilter(ad, max_price=None):
     if m:
         return False, "запчасти/аренда: «%s»" % m.group(0)
 
+    # Отсекаем объявления о колёсах/дисках вида "Alu VW ID4 5x112 19" или "Alu MERCEDES 5x112 19"
+    if re.search(r"\b(?:alu|al)\b[^\n]{0,35}\b(?:5x112|5x100|5x108|5x114(?:\.3)?|5x120|4x100|4x108)\b", title, re.I):
+        if not re.search(r"\b(?:tdi|tsi|tfsi|mpi|fsi|cdi|hdi|dci|crdi|vvt|vtec|gdi|d-?4d|stk|1\.\s*maj|rok|r\.v)\b", title, re.I):
+            return False, "диски/колёса в заголовке"
+
+    if re.match(r"^\s*(?:alu|al)\s+(?:vw|volkswagen|audi|bmw|mercedes(?:-benz)?|škoda|skoda|toyota|honda|ford|seat|opel|peugeot|renault)\b", title, re.I):
+        if not re.search(r"\b(?:tdi|tsi|tfsi|mpi|fsi|cdi|hdi|dci|crdi|vvt|vtec|gdi|d-?4d|octavia|fabia|superb|golf|passat|corolla|auris|avensis|civic|accord|focus|mondeo|stk|r\.v)\b", title, re.I):
+            return False, "диски/колёса по марке в заголовке"
+
     m_title = _TITLE_STOP_RE.search(title)
     if m_title:
         has_real_car_spec = bool(
@@ -1869,6 +1878,8 @@ def dry_run():
         ("Škoda Octavia na díly", "запчасти"),
         ("Motor 1.9 TDI na prodej", "запчасти"),
         ("4x alu kola 5x112 R17", "запчасти"),
+        ("Alu VW ID4 5x112 19", "диски"),
+        ("Alu MERCEDES 5x112 19", "диски"),
         ("Auto nepojízdné, vrak", "не на ходу"),
         ("Pronájem vozu Praha", "аренда"),
     ]
