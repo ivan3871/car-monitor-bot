@@ -66,6 +66,8 @@ BAZOS_CATEGORY_URLS = ["https://auto.bazos.cz/"] + [
     "https://auto.bazos.cz/?hledat=%s" % quote_plus(q) for q in CAR_SEARCH_QUERIES
 ]
 BAZOS_PAGES_PER_CATEGORY = 2
+# Поиск по марке/модели: если на 1-й странице нет новых лотов, 2-ю не грузим
+BAZOS_SKIP_PAGE2_IF_NO_NEW = True
 
 # --- Sbazar auto (JSON REST API) ---
 SBAZAR_ENABLED = True
@@ -113,16 +115,12 @@ HARD_STOP_WORDS = [
     "poptávám", "poptavka", "koupím", "koupim", "sháním", "shanim",
     "autokřeslo", "autosedačka", "autosedacka",
     "střešní box", "stresni box", "nosič kol", "nosic kol",
-    "sada kol", "zimní sada", "zimni sada", "letní sada", "letni sada",
-    "plechové disky", "plechove disky",
     "motocykl", "motorka", "skútr", "skutr", "chopper", "enduro", "čtyřkolka", "ctyrkolka",
     "cb 600f", "cb600f", "hornet", "cbr", "gsx-r", "gsxr", "yzf", "mt-07", "mt-09",
 ]
 
 TITLE_ONLY_STOP_WORDS = [
-    "alu kola", "al kola", "alu disky", "al disky", "alu ráfky", "alu rafky", "litá kola", "lita kola",
-    "motor", "převodovka", "prevodovka", "kola", "pneumatiky", "pneu",
-    "disky", "ráfky", "rafky", "autorádio", "autoradio", "subwoofer",
+    "motor", "převodovka", "prevodovka", "autorádio", "autoradio", "subwoofer",
     "blatník", "blatnik", "nárazník", "naraznik", "kapota", "dveře", "dvere",
     "světlomety", "svetlomety", "světla", "svetla", "výfuk", "vyfuk",
     "tlumiče", "tlumice", "brzdy", "spojka", "turbo", "turbodmychadlo",
@@ -235,7 +233,7 @@ AD_HREF_RE = re.compile(r"/inzerat/(\d+)")
 PRICE_RE = re.compile(r"(\d{1,3}(?:[\s\u00a0.]\d{3})+|\d+)(?:[.,]\d{1,2})?\s*(?:Kč|CZK)", re.I)
 
 YEAR_RE = re.compile(r"\b(19[89]\d|20[0-2]\d)\b")
-MIN_YEAR, MAX_YEAR = 1980, 2026
+MIN_YEAR, MAX_YEAR = 1980, 2027
 
 _MONTHS = (r"(?:led(?:en|na|nu)|[úu]nora?|b[řr]ez(?:en|na|nu)|dub(?:en|na|nu)|kv[ěe]t(?:en|na|nu)|"
            r"[čc]erv(?:en|na|nu|enec|ence|enci)|srp(?:en|na|nu)|z[áa][řr][íi]|[řr][íi]j(?:en|na|nu)|"
@@ -1034,6 +1032,54 @@ def is_too_empty_card(ad, desc=""):
     return False
 
 
+# ------------------------- КОЛЁСА / ДИСКИ -------------------------
+WHEELS_MAX_PRICE_CZK = 45000  # дороже отдельный комплект колёс почти не бывает: считаем, что это авто
+
+_WHEEL_WORDS = (r"(?:kol[ay]?|disk[yůu]?|r[áa]fk[yůu]?|pneu(?:matik[ya]?)?|alu|elektron[yů]?|"
+                r"(?:zimn[íi]|letn[íi])\s+sad[au]|sad[au]\s+kol)")
+WHEEL_WORD_RE = re.compile(r"(?<!\w)" + _WHEEL_WORDS + r"(?!\w)", re.I)
+# заголовок НАЧИНАЕТСЯ с колёс: «4x alu…», «Zimní sada…», «Prodám disky…», «R18 …»
+WHEEL_LEAD_RE = re.compile(
+    r"^\W*(?:(?:prod[áa]m|nab[íi]z[íi]m|nov[éáaý]|origin[áa]ln[íi]|orig\.?|sada|komplet|zimn[íi]|letn[íi]|"
+    r"celoro[čc]n[íi]|plechov[éáa]|lit[áé]|hlin[íi]kov[éáa]|4\s*[x×]|4\s*ks)\W+)*"
+    r"(?:(?:al|r\s?1[3-9]|r\s?2[01])(?!\w)|" + _WHEEL_WORDS + r"(?!\w))",
+    re.I,
+)
+# размер, разболтовка, вылет
+WHEEL_SPEC_RE = re.compile(
+    r"(?<!\w)(?:r\s?(?:1[3-9]|2[01])|[45]\s?[x×]\s?(?:98|100|105|108|110|112|114(?:[.,]3)?|115|120)|"
+    r"et\s?\d{2}|\d{3}/\d{2}\s?z?r\s?\d{2})(?!\w)",
+    re.I,
+)
+# признаки целого автомобиля (кузов не считаем: «диски с Octavia combi»)
+CAR_EVIDENCE_RE = re.compile(
+    r"(?<!\w)(?:stk|r\.\s?v\.?|rok\s+v[ýy]roby|\d{2,3}\s*kw|tdi|tsi|tfsi|mpi|fsi|cdi|hdi|dci|crdi|vtec|"
+    r"manu[áa]l\w*|automat\w*|dsg|p[řr]evodovk\w*|motor\w*|tachometr\w*|klimatizace)(?!\w)",
+    re.I,
+)
+CAR_MIN_MILEAGE_KM = 30000  # «najeto 5 000 km» бывает и у шин
+
+
+def has_car_evidence(text):
+    km, _ = extract_mileage(text)
+    return bool(CAR_EVIDENCE_RE.search(text)) or bool(km and km >= CAR_MIN_MILEAGE_KM)
+
+
+def is_wheels_only(title, desc, price, full_desc=False):
+    """True, только если это отдельные колёса/диски/шины, а не авто с комплектом в подарок."""
+    if price and price > WHEELS_MAX_PRICE_CZK:
+        return False
+    if WHEEL_LEAD_RE.search(title):
+        return True
+    # «Octavia …, zimní kola»: по обрезанному сниппету не судим, ждём полное описание
+    if CAR_TITLE_MARKERS_RE.search(title) and not full_desc:
+        return False
+    text = title + " | " + (desc or "")
+    if has_car_evidence(text):
+        return False
+    return bool(WHEEL_WORD_RE.search(title) or (WHEEL_SPEC_RE.search(text) and WHEEL_WORD_RE.search(text)))
+
+
 def passes_prefilter(ad, max_price=None):
     max_price = MAX_PRICE_CZK if max_price is None else max_price
     if ad.get("price") is None:
@@ -1051,14 +1097,8 @@ def passes_prefilter(ad, max_price=None):
     if m:
         return False, "запчасти/аренда: «%s»" % m.group(0)
 
-    # Отсекаем объявления о колёсах/дисках вида "Alu VW ID4 5x112 19" или "Alu MERCEDES 5x112 19"
-    if re.search(r"\b(?:alu|al)\b[^\n]{0,35}\b(?:5x112|5x100|5x108|5x114(?:\.3)?|5x120|4x100|4x108)\b", title, re.I):
-        if not re.search(r"\b(?:tdi|tsi|tfsi|mpi|fsi|cdi|hdi|dci|crdi|vvt|vtec|gdi|d-?4d|stk|1\.\s*maj|rok|r\.v)\b", title, re.I):
-            return False, "диски/колёса в заголовке"
-
-    if re.match(r"^\s*(?:alu|al)\s+(?:vw|volkswagen|audi|bmw|mercedes(?:-benz)?|škoda|skoda|toyota|honda|ford|seat|opel|peugeot|renault)\b", title, re.I):
-        if not re.search(r"\b(?:tdi|tsi|tfsi|mpi|fsi|cdi|hdi|dci|crdi|vvt|vtec|gdi|d-?4d|octavia|fabia|superb|golf|passat|corolla|auris|avensis|civic|accord|focus|mondeo|stk|r\.v)\b", title, re.I):
-            return False, "диски/колёса по марке в заголовке"
+    if is_wheels_only(title, snippet, ad["price"]):
+        return False, "отдельные колёса/диски/шины"
 
     m_title = _TITLE_STOP_RE.search(title)
     if m_title:
@@ -1291,7 +1331,7 @@ def _safe_json_load(text):
 # ----------------------------- GEMINI -----------------------------
 PROMPT = """Ты — опытный чешский автодилер и перекупщик с многолетним опытом на Bazoš.cz и Sbazar.cz.
 Проанализируй текстовое объявление о продаже автомобиля. Определи ТОЧНУЮ марку, модель, год, пробег, мотор и состояние.
-Оцени адекватную рыночную цену живого б/у автомобиля в Чехии в декабре 2026 года с учётом года, пробега и состояния.
+Оцени адекватную рыночную цену живого б/у автомобиля в Чехии по состоянию на 2027 год с учётом года, пробега и состояния.
 Бюджет покупки — до {max_price} Kč, нужна реальная маржа при перепродаже.
 
 Объявление:
@@ -1308,17 +1348,18 @@ PROMPT = """Ты — опытный чешский автодилер и пер�
 ВАЖНЫЕ ПРАВИЛА:
 1. Если продаётся НЕ целый автомобиль (запчасти, колёса/диски, аренда, лизинг, выкуп, переуступка) — ставь is_target_item = false. Если в описании только ошибка загрузки страницы/заглушка, но название явно указывает на автомобиль — не ставь is_target_item = false только из-за битого описания.
 2. Если авто не на ходу, сильно битое, с мёртвым мотором/КПП или без документов (bez TP, v depozitu) — ставь is_broken = true и deal_score не выше 3.
-3. estimated_market_used_czk — реальная цена быстрой продажи живого б/у авто в Чехии на конец 2026 года (за сколько реально уйдёт за 1–4 недели) с учётом года и пробега.
+3. estimated_market_used_czk — реальная цена быстрой продажи живого б/у авто в Чехии в 2027 году (за сколько реально уйдёт за 1–4 недели) с учётом года и пробега.
 4. Оценка сделки (deal_score от 1 до 10):
    - скидка меньше 15% от рынка — 1..4;
    - скидка 15–25% — 5..6;
    - скидка 25–35% — 7..8;
    - 9 или 10 ставь ТОЛЬКО если цена ниже рынка на 40%+ и чистая выгода от 25 000 Kč.
-5. ГОД ВЫПУСКА: срок техосмотра (STK, TK, emise — например «STK 4/2028») — это НЕ год выпуска. Даты сервиса, замены ГРМ или покупки — тоже не год выпуска. Бери rok výroby / r.v. / первую регистрацию или год модели из текста. Год выпуска не может быть позже 2026. Если он не указан и надёжно не определяется — detected_year = 0.
+5. ГОД ВЫПУСКА: срок техосмотра (STK, TK, emise — например «STK 4/2028») — это НЕ год выпуска. Даты сервиса, замены ГРМ или покупки — тоже не год выпуска. Бери rok výroby / r.v. / первую регистрацию или год модели из текста. Год выпуска не может быть позже 2027. Если он не указан и надёжно не определяется — detected_year = 0.
 6. ПРОБЕГ: бери реальные показания одометра («427000km», «427 000 km», «427 tis. km» = 427000). Интервалы замены и запас хода — не пробег. Если пробег не указан — detected_mileage_km = 0. Большой пробег снижает рыночную цену и ликвидность. При неизвестном годе или пробеге оценивай рынок осторожно и не ставь deal_score выше 7. Если года или пробега нет в тексте, просто укажи, что они не указаны в объявлении (не выдумывай ошибки сайта).
 7. МАРЖА: оценивай состояние по описанию (коррозия, ГРМ, DSG, DPF, турбина, срок STK). В check_and_bargain учти вероятные вложения и переоформление, чтобы выгода не съедалась ремонтом.
 Распознанные скриптом характеристики могут быть ошибочны: при расхождении верь описанию.
 8. СКАМ: если цена нереально низкая (в 3+ раза ниже рынка) и продавец уводит в WhatsApp/Telegram/email, запрещает звонить или просит предоплату — ставь deal_score не выше 3 и начни summary_ru с «⚠️ Возможен скам: ».
+9. КОЛЁСА В КОМПЛЕКТЕ: если продаётся целый автомобиль и к нему идут «zimní kola v ceně», «druhá sada kol zdarma», запасной комплект дисков или шин — это нормальный бонус. Не снижай за это deal_score, не считай объявление продажей колёс и не ставь is_target_item = false.
 
 Верни СТРОГО JSON без пояснений и без markdown:
 {{"is_target_item": bool, "is_broken": bool, "is_liquid": bool,
@@ -1635,6 +1676,13 @@ def evaluate(conn, ad, prices):
         update_prices(prices, ad)
         save_prices(prices)
 
+    if is_wheels_only(ad["title"], desc, ad["price"], full_desc=bool(html)):
+        STATS["prefilter_skip"] += 1
+        log("  × %s: по описанию это отдельные колёса" % ad["title"][:50])
+        forget_price(prices, price_key(ad), ad)
+        save_prices(prices)
+        return True
+
     ok_med, med_reason = passes_median_prefilter(prices, ad)
     if not ok_med:
         STATS["median_skip"] += 1
@@ -1712,12 +1760,14 @@ def handle_new_ads(conn, new_ads, first_run, counter, prices):
 
 def run_cycle_bazos(conn, first_run, prices):
     counter = [FIRST_RUN_TEST_COUNT if first_run else 0]
-    start, cats = 0, list(BAZOS_CATEGORY_URLS)
-    started = 0
+    # главная лента (свежие объявления) — всегда первой, ротируются только поисковые запросы
+    queries = BAZOS_CATEGORY_URLS[1:]
+    start, ordered = rotated(conn, "bazos_cursor", queries)
+    cats = BAZOS_CATEGORY_URLS[:1] + ordered
+    done = 0  # сколько поисковых запросов пройдено полностью
     try:
         for cat in cats:
             check_time_budget("bazos")
-            started += 1
             for page in range(1, BAZOS_PAGES_PER_CATEGORY + 1):
                 check_time_budget("bazos")
 
@@ -1741,6 +1791,8 @@ def run_cycle_bazos(conn, first_run, prices):
                     STATS["cards_total"] += total
                     if total == 0:
                         log("  ⚠ лотов: 0")
+                        if BAZOS_SKIP_PAGE2_IF_NO_NEW:
+                            break
                         continue
                 except (RateLimited, TimeBudgetExceeded):
                     raise
@@ -1758,8 +1810,19 @@ def run_cycle_bazos(conn, first_run, prices):
                 new_ads = [a for a in ads if not db_is_seen(conn, a["id"])]
                 log("  карточек: %d, подходит по цене: %d, новых: %d" % (total, len(ads), len(new_ads)))
                 handle_new_ads(conn, new_ads, first_run, counter, prices)
+
+                if (BAZOS_SKIP_PAGE2_IF_NO_NEW and page == 1 and not new_ads
+                        and "/?hledat=" in cat):
+                    log("  новых на стр.1 нет — стр.2 пропускаю")
+                    break
+
+            # handle_new_ads мог прерваться по времени: такой запрос не считаем пройденным
+            check_time_budget("bazos")
+            if cat != BAZOS_CATEGORY_URLS[0]:
+                done += 1
     finally:
-        save_cursor(conn, "bazos_cursor", (start + started) % len(BAZOS_CATEGORY_URLS))
+        if queries:
+            save_cursor(conn, "bazos_cursor", (start + done) % len(queries))
 
 
 def run_cycle_sbazar(conn, prices):
@@ -1774,7 +1837,7 @@ def run_cycle_sbazar(conn, prices):
     targets = [("category_id=%s" % cid, {"category_id": cid, "limit": SBAZAR_CATEGORY_LIMIT}) for cid in SBAZAR_CATEGORY_IDS]
     targets += [("phrase=%s" % kw, {"phrase": kw, "limit": SBAZAR_SEARCH_LIMIT, "sort": "latest"}) for kw in SBAZAR_SEARCH_KEYWORDS]
 
-    start, ordered = 0, list(targets)
+    start, ordered = rotated(conn, "sbazar_cursor", targets)
     for index, (label, params) in enumerate(ordered):
         try:
             check_time_budget("sbazar")
@@ -1785,7 +1848,8 @@ def run_cycle_sbazar(conn, prices):
             log("⛔ Sbazar: %d ошибок подряд — прекращаю обход Sbazar" % SBAZAR_ERR[0])
             return
 
-        save_cursor(conn, "sbazar_cursor", (start + index + 1) % len(targets))
+        # курсор = текущий запрос: при обрыве следующий прогон начнёт с него
+        save_cursor(conn, "sbazar_cursor", (start + index) % len(targets))
         time.sleep(random.uniform(*SBAZAR_DELAY))
         try:
             r = session.get(
@@ -1827,6 +1891,8 @@ def run_cycle_sbazar(conn, prices):
         new_ads = [a for a in ads if not db_is_seen(conn, a["id"])]
         log("  Sbazar [%s]: %d лотов, новых: %d" % (label, len(ads), len(new_ads)))
         handle_new_ads(conn, new_ads, sbazar_first, counter, prices)
+        check_time_budget("sbazar")
+        save_cursor(conn, "sbazar_cursor", (start + index + 1) % len(targets))
 
 
 def log_summary():
@@ -1885,12 +1951,26 @@ def dry_run():
         ("Alu MERCEDES 5x112 19", "диски"),
         ("Auto nepojízdné, vrak", "не на ходу"),
         ("Pronájem vozu Praha", "аренда"),
+        ("Zimní sada Octavia R16", "колёса"),
+        ("Pneu 225/45 R17", "шины"),
     ]
     for title, _ in stop_cases:
         passed, _ = passes_prefilter({"title": title, "snippet": "", "price": 20000})
         if passed:
             log("  ❌ стоп-фильтр не сработал для: %s" % title)
             ok = False
+
+    for title, desc, price in (
+        ("Škoda Octavia, zimní kola v ceně", "najeto 210 000 km, STK 2028", 30000),
+        ("Toyota Yaris + letní sada", "1.3 benzín, manuál, druhá sada kol zdarma", 40000),
+        ("Honda Civic alu kola", "", 90000),
+    ):
+        if is_wheels_only(title, desc, price, full_desc=True):
+            log("  ❌ авто с колёсами принято за колёса: %s" % title)
+            ok = False
+    if not is_wheels_only("Octavia R17 5x112 ET49", "Prodám alu disky, pneu najeto 5 000 km", 12000, full_desc=True):
+        log("  ❌ колёса с моделью в заголовке не отсеяны")
+        ok = False
 
     if not is_too_empty_card({"source": "sbazar", "title": "Prodám levně", "snippet": ""}):
         log("  ❌ пустая карточка Sbazar не отсеялась")
