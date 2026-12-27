@@ -392,6 +392,25 @@ def save_cursor(conn, key, value):
     conn.commit()
 
 
+def next_cursor(start, done, started, total):
+    """Курсор после прогона. Если запросы запускались, он всегда сдвигается хотя бы на 1."""
+    if not started:
+        return start
+    nxt = (start + done) % total
+    return nxt if nxt != start else (start + 1) % total
+
+
+def log_rotation_start(name, start, labels):
+    log("Ротация %s: старт с %d/%d «%s»" % (name, start + 1, len(labels), labels[start]))
+
+
+def save_rotation(conn, name, key, start, done, started, labels):
+    nxt = next_cursor(start, done, started, len(labels))
+    save_cursor(conn, key, nxt)
+    log("Ротация %s: пройдено %d, курсор %d → %d, следующий старт «%s»%s" % (
+        name, done, start + 1, nxt + 1, labels[nxt], " (dry-run, не сохранён)" if DRY_RUN else ""))
+
+
 def db_count(conn):
     return conn.execute("SELECT COUNT(*) FROM seen").fetchone()[0]
 
@@ -1065,6 +1084,31 @@ def has_car_evidence(text):
     return bool(CAR_EVIDENCE_RE.search(text)) or bool(km and km >= CAR_MIN_MILEAGE_KM)
 
 
+# явные признаки колёс в заголовке: для Sbazar режем ещё до открытия карточки
+STRONG_WHEEL_TITLE_RE = re.compile(
+    r"(?<!\w)(?:(?:alu|al)\s+(?:disk\w*|kol[ay])|disk[yůu]|(?:zimn[íi]|letn[íi])\s+(?:sad[au]|kol[ay])|"
+    r"pneu(?:matik\w*)?|r\s?(?:1[6-9]|2[01])|et\s?\d{2}|rozte[čc]\w*)(?!\w)"
+    r"|(?<![\w.,])(?:1[4-9]|2[0-2])\s?(?:['’\"″”]|palc\w*)",
+    re.I,
+)
+# «zimní kola v ceně», «druhá sada kol zdarma» — похоже на бонус к машине, проверяем по описанию
+WHEEL_BONUS_RE = re.compile(
+    r"(?<!\w)(?:(?:kol[ay]?|pneu\w*|disk[yůu]|sad[au](?:\s+kol)?)\s+(?:v\s+cen[ěe]|zdarma|nav[íi]c)|druh[áéou]\s+sad[au])(?!\w)",
+    re.I,
+)
+
+
+def is_sbazar_wheel_card(ad):
+    """Колёса/диски по заголовку и сниппету: карточку Sbazar можно не открывать."""
+    title, price = ad.get("title") or "", ad.get("price")
+    if ad.get("source") != "sbazar" or not price or price > WHEELS_MAX_PRICE_CZK:
+        return False
+    if not STRONG_WHEEL_TITLE_RE.search(title):
+        return False
+    text = title + " | " + (ad.get("snippet") or "")
+    return not (has_car_evidence(text) or WHEEL_BONUS_RE.search(text))
+
+
 def is_wheels_only(title, desc, price, full_desc=False):
     """True, только если это отдельные колёса/диски/шины, а не авто с комплектом в подарок."""
     if price and price > WHEELS_MAX_PRICE_CZK:
@@ -1097,7 +1141,7 @@ def passes_prefilter(ad, max_price=None):
     if m:
         return False, "запчасти/аренда: «%s»" % m.group(0)
 
-    if is_wheels_only(title, snippet, ad["price"]):
+    if is_sbazar_wheel_card(ad) or is_wheels_only(title, snippet, ad["price"]):
         return False, "отдельные колёса/диски/шины"
 
     m_title = _TITLE_STOP_RE.search(title)
@@ -1765,9 +1809,14 @@ def run_cycle_bazos(conn, first_run, prices):
     start, ordered = rotated(conn, "bazos_cursor", queries)
     cats = BAZOS_CATEGORY_URLS[:1] + ordered
     done = 0  # сколько поисковых запросов пройдено полностью
+    started = 0
+    labels = list(CAR_SEARCH_QUERIES)
+    log_rotation_start("Bazoš", start, labels)
     try:
         for cat in cats:
             check_time_budget("bazos")
+            if cat != BAZOS_CATEGORY_URLS[0]:
+                started += 1
             for page in range(1, BAZOS_PAGES_PER_CATEGORY + 1):
                 check_time_budget("bazos")
 
@@ -1820,9 +1869,9 @@ def run_cycle_bazos(conn, first_run, prices):
             check_time_budget("bazos")
             if cat != BAZOS_CATEGORY_URLS[0]:
                 done += 1
+                save_cursor(conn, "bazos_cursor", (start + done) % len(queries))
     finally:
-        if queries:
-            save_cursor(conn, "bazos_cursor", (start + done) % len(queries))
+        save_rotation(conn, "Bazoš", "bazos_cursor", start, done, started, labels)
 
 
 def run_cycle_sbazar(conn, prices):
@@ -1838,61 +1887,69 @@ def run_cycle_sbazar(conn, prices):
     targets += [("phrase=%s" % kw, {"phrase": kw, "limit": SBAZAR_SEARCH_LIMIT, "sort": "latest"}) for kw in SBAZAR_SEARCH_KEYWORDS]
 
     start, ordered = rotated(conn, "sbazar_cursor", targets)
-    for index, (label, params) in enumerate(ordered):
-        try:
+    labels = [label for label, _ in targets]
+    log_rotation_start("Sbazar", start, labels)
+    done = started = 0
+    try:
+        for index, (label, params) in enumerate(ordered):
+            try:
+                check_time_budget("sbazar")
+            except TimeBudgetExceeded as e:
+                log("⏱ %s — Sbazar остановлен" % e)
+                return
+            if SBAZAR_ERR[0] >= SBAZAR_MAX_CONSECUTIVE_ERRORS:
+                log("⛔ Sbazar: %d ошибок подряд — прекращаю обход Sbazar" % SBAZAR_ERR[0])
+                return
+
+            # всё до текущего запроса пройдено: сохраняем на случай, если процесс убьют
+            done = index
+            save_cursor(conn, "sbazar_cursor", (start + done) % len(targets))
+            started += 1
+            time.sleep(random.uniform(*SBAZAR_DELAY))
+            try:
+                r = session.get(
+                    SBAZAR_API_URL,
+                    params=params,
+                    timeout=REQUEST_TIMEOUT,
+                    headers={"Accept": "application/json", "Referer": SBAZAR_BASE, "User-Agent": HEADERS["User-Agent"]},
+                )
+            except Exception as e:
+                log("  ✗ Sbazar API (%s): %s" % (label, type(e).__name__))
+                SBAZAR_ERR[0] += 1
+                continue
+
+            if r.status_code != 200:
+                log("  ✗ Sbazar API (%s): HTTP %s" % (label, r.status_code))
+                SBAZAR_ERR[0] += 1
+                continue
+
+            try:
+                items = _sbazar_extract_items(r.json())
+            except Exception:
+                SBAZAR_ERR[0] += 1
+                continue
+
+            if items is None:
+                SBAZAR_ERR[0] += 1
+                continue
+
+            SBAZAR_ERR[0] = 0
+            STATS["cards_total"] += len(items)
+            ads = [ad for ad in (_sbazar_item_to_ad(it) for it in items) if ad]
+            for a in ads:
+                update_prices(prices, a)
+            if ads:
+                save_prices(prices)
+            ads = [a for a in ads if a["price"] <= MAX_PRICE_CZK]
+            STATS["price_filtered"] += (len(items) - len(ads))
+
+            new_ads = [a for a in ads if not db_is_seen(conn, a["id"])]
+            log("  Sbazar [%s]: %d лотов, новых: %d" % (label, len(ads), len(new_ads)))
+            handle_new_ads(conn, new_ads, sbazar_first, counter, prices)
             check_time_budget("sbazar")
-        except TimeBudgetExceeded as e:
-            log("⏱ %s — Sbazar остановлен" % e)
-            return
-        if SBAZAR_ERR[0] >= SBAZAR_MAX_CONSECUTIVE_ERRORS:
-            log("⛔ Sbazar: %d ошибок подряд — прекращаю обход Sbazar" % SBAZAR_ERR[0])
-            return
-
-        # курсор = текущий запрос: при обрыве следующий прогон начнёт с него
-        save_cursor(conn, "sbazar_cursor", (start + index) % len(targets))
-        time.sleep(random.uniform(*SBAZAR_DELAY))
-        try:
-            r = session.get(
-                SBAZAR_API_URL,
-                params=params,
-                timeout=REQUEST_TIMEOUT,
-                headers={"Accept": "application/json", "Referer": SBAZAR_BASE, "User-Agent": HEADERS["User-Agent"]},
-            )
-        except Exception as e:
-            log("  ✗ Sbazar API (%s): %s" % (label, type(e).__name__))
-            SBAZAR_ERR[0] += 1
-            continue
-
-        if r.status_code != 200:
-            log("  ✗ Sbazar API (%s): HTTP %s" % (label, r.status_code))
-            SBAZAR_ERR[0] += 1
-            continue
-
-        try:
-            items = _sbazar_extract_items(r.json())
-        except Exception:
-            SBAZAR_ERR[0] += 1
-            continue
-
-        if items is None:
-            SBAZAR_ERR[0] += 1
-            continue
-
-        SBAZAR_ERR[0] = 0
-        STATS["cards_total"] += len(items)
-        ads = [ad for ad in (_sbazar_item_to_ad(it) for it in items) if ad]
-        for a in ads:
-            update_prices(prices, a)
-        if ads:
-            save_prices(prices)
-        ads = [a for a in ads if a["price"] <= MAX_PRICE_CZK]
-        STATS["price_filtered"] += (len(items) - len(ads))
-
-        new_ads = [a for a in ads if not db_is_seen(conn, a["id"])]
-        log("  Sbazar [%s]: %d лотов, новых: %d" % (label, len(ads), len(new_ads)))
-        handle_new_ads(conn, new_ads, sbazar_first, counter, prices)
-        check_time_budget("sbazar")
-        save_cursor(conn, "sbazar_cursor", (start + index + 1) % len(targets))
+            done = index + 1
+    finally:
+        save_rotation(conn, "Sbazar", "sbazar_cursor", start, done, started, labels)
 
 
 def log_summary():
@@ -1968,6 +2025,20 @@ def dry_run():
         if is_wheels_only(title, desc, price, full_desc=True):
             log("  ❌ авто с колёсами принято за колёса: %s" % title)
             ok = False
+    wheel_ad = {"source": "sbazar", "title": "BMW X2:U10,17'alu disky,zimní Pirelli, 832, černé",
+                "price": 24000, "snippet": ""}
+    if passes_prefilter(wheel_ad)[0]:
+        log("  ❌ колёса Sbazar не отсеяны до открытия карточки")
+        ok = False
+    for title, snippet in (("Škoda Octavia, zimní kola v ceně", ""), ("BMW X1 18' alu disky", "najeto 250 000 km, STK")):
+        if not passes_prefilter({"source": "sbazar", "title": title, "snippet": snippet, "price": 40000})[0]:
+            log("  ❌ авто с колёсами отсеяно на Sbazar: %s" % title)
+            ok = False
+    for args, want in (((0, 0, 0, 5), 0), ((0, 0, 1, 5), 1), ((2, 5, 5, 5), 3), ((2, 2, 3, 5), 4)):
+        if next_cursor(*args) != want:
+            log("  ❌ next_cursor%s != %d" % (args, want))
+            ok = False
+
     if not is_wheels_only("Octavia R17 5x112 ET49", "Prodám alu disky, pneu najeto 5 000 km", 12000, full_desc=True):
         log("  ❌ колёса с моделью в заголовке не отсеяны")
         ok = False
